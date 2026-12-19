@@ -95,7 +95,15 @@
     "cipher_hex_buddha": "电码：十六进制",
     "cipher_hex_qingwu": "电码：十六进制",
     "cipher_radical_five": "电码：拆字字序",
-    "cipher_radical_guichao": "电码：拆字字序"
+    "cipher_radical_guichao": "电码：拆字字序",
+    "fw_terminal": "第四面墙：终端已登记",
+    "fw_visit": "第四面墙：访问次数提示",
+    "fw_away": "第四面墙：切屏记录",
+    "fw_copy": "第四面墙：复制记录",
+    "fw_capture": "第四面墙：截图/菜单记录",
+    "fw_resize": "第四面墙：终端配置变更",
+    "fw_search_echo": "第四面墙：搜索回显",
+    "fw_late": "第四面墙：深夜时间"
   },
   "reserved": {
     "puzzle": {
@@ -1419,5 +1427,66 @@
       "别停在这里。",
       "页面好像也在等你。"
     ]
+  },
+  "fourthWall": {
+    "terminal": {
+      "prefix": "QWV-",
+      "digits": 4
+    },
+    "visitor": {
+      "default": "访客",
+      "min": 2,
+      "max": 12,
+      "blocked": [
+        "归巢礼",
+        "周予安",
+        "沈听松",
+        "松伯",
+        "LISTEN",
+        "QW-SL-0031"
+      ]
+    },
+    "status": "终端：{terminal} · 未列入户籍",
+    "texts": {
+      "terminalNew": "检测到新终端接入。编号 {terminal}。",
+      "visitSecond": "这是你第 {count} 次打开青梧云枢。",
+      "away": "你刚才离开了 {seconds} 秒。",
+      "copy": "已复制 {chars} 个字符。档案已同步。",
+      "capture": "截图/菜单动作已记录。",
+      "resize": "终端配置变更。",
+      "searchEcho": "你搜过「{term}」。该条目已归档。",
+      "lateNight": "这个点，周予安也还在线。",
+      "xiaowuGreet": "{name}，请问有什么可以帮您？",
+      "tingsongList": "你不在名单里。但你在看名单。",
+      "tingsongAway": "你刚才切出去了。",
+      "editorTime": "你那边现在是晚上。青梧镇停在 2019-05-12。"
+    },
+    "characters": [
+      {
+        "id": "ops",
+        "name": "运维",
+        "text": "检测到新终端接入。编号 {terminal}。"
+      },
+      {
+        "id": "xiaowu",
+        "name": "小梧",
+        "text": "{name}，请问有什么可以帮您？"
+      },
+      {
+        "id": "tingsong",
+        "name": "听松",
+        "text": "你不在名单里。但你在看名单。"
+      },
+      {
+        "id": "editor",
+        "name": "编辑部",
+        "text": "你那边现在是晚上。青梧镇停在 2019-05-12。"
+      }
+    ],
+    "limits": {
+      "awayPerSession": 2,
+      "capturePerSession": 1
+    },
+    "reducedMotion": "static"
   }
 }

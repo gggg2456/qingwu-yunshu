@@ -1,11 +1,11 @@
 {
   "name": "青梧云枢",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "phase": 5,
-  "builtAt": "2026-12-19T13:18:28+0800",
+  "builtAt": "2026-12-19T15:49:59+0800",
   "offline": true,
   "dependencies": [],
-  "dataFingerprint": "26fdfc4ae13c46f01dadbdf2e20bfbcdd0854772fba58944c37cc5ca81d24188",
+  "dataFingerprint": "ff283e6552d56c2c62a86e3d89063447ec915d0da2ae857f48b3bec28d9bea1f",
   "counts": {
     "sites": 14,
     "pages": 60,
@@ -16,12 +16,12 @@
   },
   "files": {
     "index.html": {
-      "bytes": 512792,
-      "sha256": "e7e9dbde698a621fa1fef641c90f95ba2ae0dd20f93eb90fb49bfeecc87cad18"
+      "bytes": 525116,
+      "sha256": "806c44004baeb4fb9258f8d13ad6f2fcd77e6ace6a6bcfea27bc106b165375c9"
     },
     "qingwu-yunshu.bundle.js": {
-      "bytes": 479766,
-      "sha256": "397f9f532b0bf1ecf2210e748c4582d635f50c8337a1920d8fbc57138338c34c"
+      "bytes": 492090,
+      "sha256": "1c5429c13134a706d5ed59a00c165effe45261ed76ae12407adb5d6e39d5870a"
     }
   }
 }

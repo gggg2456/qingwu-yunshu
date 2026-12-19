@@ -281,6 +281,263 @@
 
   function onPointerMove() { /* 遗像保持静态，不做瞳孔/遮罩叠加 */ }
 
+
+  /* ---------------- 第四面墙 / 平台在看你 ---------------- */
+
+  var FW = { terminal: 'QWV-0000', name: '访客', env: {}, visits: 0, session: { away: 0, capture: 0 } };
+  var fwPending = [];
+  var fwHiddenAt = 0;
+
+  function fwConfig() {
+    return (QW.Data && QW.Data.rules && QW.Data.rules.fourthWall) || null;
+  }
+
+  function fwHash(text) {
+    var h = 2166136261;
+    for (var i = 0; i < text.length; i += 1) {
+      h ^= text.charCodeAt(i);
+      h = (h * 16777619) >>> 0;
+    }
+    return ('00000000' + h.toString(16).toUpperCase()).slice(-8);
+  }
+
+  function fwDetectEnv() {
+    var ua = String(navigator.userAgent || '');
+    var os = '未知系统';
+    if (/Windows NT 10/.test(ua)) os = 'Windows 10/11';
+    else if (/Windows/.test(ua)) os = 'Windows';
+    else if (/Android/.test(ua)) os = 'Android';
+    else if (/iPhone|iPad/.test(ua)) os = 'iOS';
+    else if (/Mac OS X/.test(ua)) os = 'macOS';
+    else if (/Linux/.test(ua)) os = 'Linux';
+    var browser = '未知浏览器';
+    if (/Edg\//.test(ua)) browser = 'Edge';
+    else if (/Chrome\//.test(ua)) browser = 'Chrome';
+    else if (/Firefox\//.test(ua)) browser = 'Firefox';
+    else if (/Safari\//.test(ua)) browser = 'Safari';
+    var tz = '未知时区';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || tz; } catch (err) { /* noop */ }
+    var env = {
+      os: os, browser: browser, language: navigator.language || '未知',
+      timezone: tz, screen: (screen.width || 0) + 'x' + (screen.height || 0),
+      dpr: Number(global.devicePixelRatio || 1)
+    };
+    if (typeof navigator.hardwareConcurrency === 'number') env.cores = navigator.hardwareConcurrency;
+    return env;
+  }
+
+  function fwTerminal(env) {
+    var cfg = fwConfig() || { terminal: { prefix: 'QWV-', digits: 4 } };
+    var prefix = (cfg.terminal && cfg.terminal.prefix) || 'QWV-';
+    var digits = (cfg.terminal && cfg.terminal.digits) || 4;
+    var stored = null;
+    try { stored = global.localStorage.getItem('qw_terminal_id'); } catch (err) { stored = null; }
+    if (stored && stored.indexOf(prefix) === 0) return stored;
+    var seed = [env.os, env.browser, env.language, env.timezone, env.screen, env.dpr, env.cores || ''].join('|');
+    var id = prefix + fwHash(seed).slice(0, digits);
+    try { global.localStorage.setItem('qw_terminal_id', id); } catch (err) { /* noop */ }
+    return id;
+  }
+
+  function fwValidName(value) {
+    var cfg = fwConfig() || {};
+    var rules = cfg.visitor || {};
+    var name = String(value || '').trim();
+    var min = rules.min || 2, max = rules.max || 12;
+    if (name.length < min || name.length > max) return null;
+    var blocked = rules.blocked || [];
+    for (var i = 0; i < blocked.length; i += 1) {
+      if (name.toLowerCase() === String(blocked[i]).toLowerCase()) return null;
+    }
+    return name;
+  }
+
+  function fwReadName() {
+    var cfg = fwConfig() || {};
+    var fallback = (cfg.visitor && cfg.visitor.default) || '访客';
+    var injection = global.__QW_USER__;
+    if (injection) {
+      var validInjected = fwValidName(injection);
+      if (validInjected) return validInjected;
+    }
+    try {
+      var param = new URLSearchParams(global.location.search).get('u');
+      var validParam = fwValidName(param);
+      if (validParam) return validParam;
+    } catch (err) { /* noop */ }
+    try {
+      var stored = fwValidName(global.localStorage.getItem('qw_visitor_name'));
+      if (stored) return stored;
+    } catch (err) { /* noop */ }
+    return fallback;
+  }
+
+  function fwText(key, vars) {
+    var cfg = fwConfig();
+    var text = (cfg && cfg.texts && cfg.texts[key]) || '';
+    if (!text) return '';
+    var tokens = fwTokens();
+    text = text.replace(/\{terminal\}/g, tokens.terminal).replace(/\{name\}|\{称呼\}/g, tokens.name);
+    Object.keys(vars || {}).forEach(function (k) {
+      text = text.split('{' + k + '}').join(String(vars[k]));
+    });
+    return text;
+  }
+
+  function fwTokens() { return { terminal: FW.terminal, name: FW.name }; }
+
+  function fwMessageOpen() {
+    var bar = messageBar();
+    return !!(bar && !bar.hidden);
+  }
+
+  function fwNotify(text) {
+    if (!text) return;
+    if (fwMessageOpen()) { fwPending.push(text); return; }
+    showMessage('系统记录', text);
+    setFlag('fw_notice', Date.now());
+  }
+
+  function fwDrain() {
+    if (!fwPending.length) return;
+    var next = fwPending.shift();
+    showMessage('系统记录', next);
+  }
+
+  function fwVisitCount() {
+    var count = 0;
+    try {
+      count = parseInt(global.localStorage.getItem('qw_visit_count') || '0', 10) || 0;
+      count += 1;
+      var now = String(Date.now());
+      global.localStorage.setItem('qw_visit_count', String(count));
+      if (!global.localStorage.getItem('qw_first_visit')) global.localStorage.setItem('qw_first_visit', now);
+      global.localStorage.setItem('qw_last_visit', now);
+    } catch (err) { /* noop */ }
+    return count;
+  }
+
+  function fwStatus() {
+    var bar = document.getElementById('qw-sitebar');
+    if (!bar) return;
+    var old = document.getElementById('qw-terminal');
+    if (old) old.remove();
+    bar.appendChild(QW.Renderer.el('span', { class: 'tag', id: 'qw-terminal',
+      text: '终端：' + FW.terminal + ' · 未列入户籍' }));
+  }
+
+  function fwSearchEcho() {
+    var state = QW.State.getState();
+    var last = state.searchHistory && state.searchHistory.length
+      ? state.searchHistory[state.searchHistory.length - 1] : null;
+    if (!last || state.flags.fw_search_echo) return;
+    var term = typeof last === 'string' ? last : last.q;
+    if (!term) return;
+    setFlag('fw_search_echo', true);
+    fwNotify(fwText('searchEcho', { term: term }));
+  }
+
+  function fwSessionAdd(key, limit) {
+    if (FW.session[key] >= limit) return false;
+    FW.session[key] += 1;
+    return true;
+  }
+
+  function fwListen() {
+    var cfg = fwConfig() || {};
+    var limitAway = (cfg.limits && cfg.limits.awayPerSession) || 2;
+    var limitCapture = (cfg.limits && cfg.limits.capturePerSession) || 1;
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) { fwHiddenAt = Date.now(); return; }
+      if (!fwHiddenAt) return;
+      var seconds = Math.round((Date.now() - fwHiddenAt) / 1000);
+      fwHiddenAt = 0;
+      if (seconds >= 1 && fwSessionAdd('away', limitAway)) {
+        setFlag('fw_away', true);
+        fwNotify(fwText('away', { seconds: seconds }));
+      }
+    });
+
+    document.addEventListener('copy', function () {
+      var text = '';
+      try { text = String(global.getSelection() ? global.getSelection().toString() : ''); } catch (err) { /* noop */ }
+      setFlag('fw_copy', true);
+      fwNotify(fwText('copy', { chars: text.length }));
+    });
+
+    var capture = function () {
+      if (!fwSessionAdd('capture', limitCapture)) return;
+      setFlag('fw_capture', true);
+      fwNotify(fwText('capture'));
+    };
+    document.addEventListener('contextmenu', capture);
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'PrintScreen' || event.code === 'PrintScreen') capture();
+    });
+
+    var resizeTimer = null;
+    global.addEventListener('resize', function () {
+      if (resizeTimer) global.clearTimeout(resizeTimer);
+      resizeTimer = global.setTimeout(function () {
+        if (!QW.State.getState().flags.fw_resize) {
+          setFlag('fw_resize', true);
+          fwNotify(fwText('resize'));
+        }
+      }, 400);
+    });
+
+    global.addEventListener('pagehide', function () {
+      try {
+        var level = QW.State.getState().flags.stall_level || 0;
+        var max = parseInt(global.localStorage.getItem('qw_max_stall') || '0', 10) || 0;
+        if (level > max) global.localStorage.setItem('qw_max_stall', String(level));
+      } catch (err) { /* noop */ }
+    });
+  }
+
+  function fwBoot() {
+    var env = fwDetectEnv();
+    FW.env = env;
+    FW.terminal = fwTerminal(env);
+    FW.name = fwReadName();
+    FW.visits = fwVisitCount();
+    setFlag('fw_terminal', FW.terminal);
+    fwListen();
+
+    if (FW.visits >= 2) {
+      setFlag('fw_visit', true);
+      fwNotify(fwText('visitSecond', { count: FW.visits }));
+    }
+    fwNotify(fwText('terminalNew'));
+    fwNotify(fwText('xiaowuGreet'));
+
+    var hour = new Date().getHours();
+    if (hour >= 23 || hour < 5) {
+      setFlag('fw_late', true);
+      fwNotify(fwText('lateNight'));
+      fwNotify(fwText('editorTime'));
+    }
+  }
+
+  function fwAfterRender() {
+    fwStatus();
+    fwSearchEcho();
+    if (QW.State.getState().flags.hidden_unlocked && !QW.State.getState().flags.fw_tingsong) {
+      setFlag('fw_tingsong', true);
+      fwNotify(fwText('tingsongList'));
+    }
+  }
+
+  function fwSaveVisitor(value) {
+    var name = fwValidName(value);
+    if (!name) return false;
+    FW.name = name;
+    try { global.localStorage.setItem('qw_visitor_name', name); } catch (err) { /* noop */ }
+    setFlag('fw_name', true);
+    return true;
+  }
+
   /* ---------------- 开场五画面 ---------------- */
 
   var introIndex = 0;
@@ -507,6 +764,19 @@
       submitPuzzle(form);
       return;
     }
+    if (form.id === 'qw-visitor-form') {
+      event.preventDefault();
+      var input = form.querySelector('input[name="visitor"]');
+      var msg = form.querySelector('.pf-message');
+      if (fwSaveVisitor(input ? input.value : '')) {
+        if (msg) msg.textContent = '已登记。';
+        fwNotify(fwText('xiaowuGreet'));
+      } else if (msg) {
+        msg.textContent = '没有结果';
+      }
+      return;
+    }
+
     var isSearch = form.id === 'qw-search-form' || form.dataset.pageSearch;
     if (!isSearch) return;
     event.preventDefault();
@@ -538,7 +808,7 @@
       event.preventDefault();
       var cb = messageClose;
       hideMessage();
-      if (cb) cb();
+      if (cb) cb(); else fwDrain();
       return;
     }
 
@@ -623,6 +893,7 @@
 
   function onRendered(page, locked) {
     clearTimers();
+    fwAfterRender();
     resetStall();
     checkMessages();
     applyAnomalyHooks(page);
@@ -763,6 +1034,7 @@
       QW.Search.rebuild();
       QW.Renderer.mountChrome();
       wireEvents();
+      fwBoot();
       QW.Router.start();
       QW.debug.ready = true;
       document.documentElement.dataset.boot = 'ok';
@@ -788,6 +1060,7 @@
   QW.App = {
     toast: toast,
     boot: boot,
+    fourthWall: { tokens: fwTokens, saveVisitor: fwSaveVisitor, notify: fwNotify },
     onRendered: onRendered,
     openFavorites: openFavorites,
     closeFavorites: closeFavorites

@@ -12,7 +12,9 @@
 """
 
 import argparse
+import getpass
 import http.server
+import json
 import os
 import socket
 import socketserver
@@ -46,6 +48,31 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Cache-Control", "no-store, max-age=0")
         self.send_header("X-Content-Type-Options", "nosniff")
         super().end_headers()
+
+    def do_GET(self):
+        path = self.path.split("?")[0]
+        if path in ("/", "/index.html"):
+            try:
+                with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as fh:
+                    html = fh.read()
+                user = ""
+                try:
+                    user = getpass.getuser()
+                except Exception:
+                    user = ""
+                if user:
+                    inject = "<script>window.__QW_USER__=%s;</script>\n" % json.dumps(user, ensure_ascii=False)
+                    html = html.replace("</head>", inject + "</head>", 1)
+                body = html.encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+                return
+            except Exception:
+                pass
+        super().do_GET()
 
     def log_message(self, fmt, *args):
         sys.stdout.write("  %s\n" % (fmt % args))

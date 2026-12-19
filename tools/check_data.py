@@ -45,7 +45,7 @@ SITE_IDS = ["home", "gov", "forum", "wechat", "tourism", "clinic", "police",
             "noodle", "university", "meteo", "traffic", "water", "power", "hidden"]
 RULE_KINDS = {"merge", "password", "login", "query", "search", "choice", "reply"}
 BLOCK_TYPES = {"lead", "para", "notice", "quote", "list", "table", "links", "divider",
-               "meta", "screen", "portrait", "form", "choice", "comments", "attachments", "figure"}
+               "meta", "screen", "portrait", "form", "choice", "comments", "attachments", "figure", "visitor"}
 BOARD_TERMS = ["线索板", "可合并", "现在可以试", "clue-board", "qw-board", "board-hint"]
 OPS_WORDS = ["点击", "点一下", "输入", "前往", "请", "尝试", "选择", "提交", "返回", "按"]
 SPOILER_WORDS = ["献祭", "替身名单", "松伯", "听松洞", "青梧井"]
@@ -791,6 +791,52 @@ def check_ciphers(clues):
     else:
         ok("10 类电码各 ≥2 处来源 · 共 %d 条电码线索" % sum(groups.values()))
 
+
+FW_OPS = ["搜索", "尝试", "建议", "下一步", "需查询", "档案还在", "请解密", "答案", "提示"]
+
+
+def check_fourth_wall(rules, pages):
+    fw = rules.get("fourthWall")
+    if not fw:
+        err("rules.json 缺少 fourthWall 配置")
+        return
+    for key in ("terminal", "visitor", "status", "texts", "characters", "limits", "reducedMotion"):
+        if key not in fw:
+            err("fourthWall 缺少 " + key)
+    texts = list((fw.get("texts") or {}).values()) + [c.get("text", "") for c in fw.get("characters") or []]
+    blob = " ".join(texts)
+    hits = [w for w in FW_OPS if w in blob]
+    if hits:
+        err("第四面墙文案含解谜操作词：%s" % hits)
+    if "{terminal}" not in fw.get("status", ""):
+        err("状态行缺少终端占位")
+    if len(fw.get("characters") or []) < 4:
+        err("第四面墙角色不足 4 个")
+
+    app = open(os.path.join(ROOT, "app.js"), encoding="utf-8").read()
+    for token in ("QWV-", "fwTerminal", "fwHash", "__QW_USER__", "URLSearchParams", "qw_visitor_name", "qw_visit_count"):
+        if token not in app:
+            err("app.js 缺少第四面墙实现：" + token)
+    if "prefersReducedMotion" not in app or "reducedMotion" not in fw:
+        err("缺少 reduced-motion 分支")
+
+    banned_api = ["getUserMedia", "mediaDevices", "geolocation", "Notification.requestPermission", "navigator.permissions"]
+    source = ""
+    for rel in ("app.js", "renderer.js", "router.js", "state.js", "engine.js", "index.html"):
+        source += open(os.path.join(ROOT, rel), encoding="utf-8").read()
+    api_hits = [token for token in banned_api if token in source]
+    if api_hits:
+        err("出现真实权限 API：%s" % api_hits)
+    if "http://" in source.replace("http://127.0.0.1", "") or "https://" in source.replace("https://api.github.com", ""):
+        err("源码含外部链接")
+
+    ending = next((p for p in pages if p.get("id") == "ending-4"), None)
+    ending_text = page_text(ending) if ending else ""
+    if "{称呼}" not in ending_text and "{terminal}" not in ending_text:
+        err("结局四名单未使用称呼/终端占位")
+    if not hits and not api_hits:
+        ok("第四面墙：终端/称呼/时间/访问计数/localStorage，无权限 API 与外链")
+
 def check_docs(rules):
     roadmap = os.path.join(ROOT, "docs", "结局路线图-剧透版.md")
     if os.path.exists(roadmap):
@@ -867,6 +913,7 @@ def main():
         check_comments(pages)
         check_portrait_clean(pages)
         check_clean_ui(pages)
+        check_fourth_wall(rules, pages)
         check_ciphers(clues_doc.get("clues") or [])
         check_rules(rules, pages, clue_ids)
         check_reachability(pages, rules)

@@ -1,6 +1,6 @@
 version: 1
 summary: { total: 102, passed: 17, failed: 0, skipped: 85 }
-note: "v0.5 验收快照（2026-12-19 v0.5.4 电码扩容后）。check_data 全过、dist 指纹 26fdfc4a…；14/60/45/31/5/1；10 类电码各≥2 来源；无案卷/收藏数字/免责声明/需查询/1963/档案指路；浏览器项仍受 headless Edge 限制标 SKIPPED，未虚报。"
+note: "v0.5 验收快照（2026-12-19 v0.5.5 第四面墙后）。check_data 全过、dist 指纹 ff283e65…；14/60/45/31/5/1；第四面墙终端/称呼/本地记录已接入；无案卷/收藏数字/免责声明；浏览器项仍受 headless Edge 限制标 SKIPPED，未虚报。截图 24–26 未生成。"
 checks:
   - {id: P0-01, name: "骨架文件齐全", result: PASS, evidence: "tools/check_data.py --files"}
   - {id: P0-02, name: "数据/规则/指纹/文档校验", result: PASS, evidence: "tools/check_data.py → RESULT PASS"}

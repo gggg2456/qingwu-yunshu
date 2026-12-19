@@ -36,9 +36,19 @@
     });
   }
 
+  function fillTokens(text) {
+    var src = String(text === null || text === undefined ? '' : text);
+    var fw = QW.FourthWall;
+    if (!fw || !fw.tokens) return src;
+    var tok = fw.tokens();
+    return src
+      .replace(/\{称呼\}|\{name\}/g, tok.name)
+      .replace(/\{terminal\}/g, tok.terminal);
+  }
+
   function richText(text) {
     var frag = document.createDocumentFragment();
-    var source = String(text === null || text === undefined ? '' : text);
+    var source = fillTokens(text);
     var parts = source.split('**');
     parts.forEach(function (part, index) {
       if (part === '') return;
@@ -372,6 +382,21 @@
         el('p', { class: 'fp-title', text: block.title || '表单占位' }),
         el('p', { class: 'fp-note', text: block.note || '本页表单只做展示，不提交任何数据。' })
       ]);
+    }
+    if (type === 'visitor') {
+      var vform = el('form', { class: 'blk visitor-form', id: 'qw-visitor-form' }, [
+        el('p', { class: 'pf-title', text: '称呼（选填）' }),
+        el('label', { class: 'pf-row', for: 'qw-visitor-input' }, [
+          el('span', { class: 'pf-label', text: '称呼' }),
+          el('input', { id: 'qw-visitor-input', name: 'visitor', type: 'text',
+                        maxlength: '12', autocomplete: 'off', placeholder: '两个字到十二个字' })
+        ]),
+        el('div', { class: 'pf-actions' }, [
+          el('button', { class: 'btn solid', type: 'submit', text: '保存' })
+        ]),
+        el('p', { class: 'pf-message', role: 'status', 'aria-live': 'polite' })
+      ]);
+      return vform;
     }
     if (type === 'choice') return renderChoiceBlock(block);
 
