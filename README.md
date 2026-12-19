@@ -1,4 +1,4 @@
-# 青梧云枢 · Qingwu Cloud Hub（v0.5.0）
+# 青梧云枢 · Qingwu Cloud Hub（v0.5.6）
 
 一个纯前端、可离线运行的**虚拟政务平台解谜游戏**。14 个站点、60 个页面、25 条线索、5 个结局，没有后端、没有第三方库、没有外部资源。**没有线索板**：靠搜索、收藏夹和页面里的暗示推进。
 
@@ -92,7 +92,7 @@ python tools/smoke_p4.py
 - 最多两周目，不存在三周目。
 - `verify.py` 依赖 Windows + Microsoft Edge；CI 只跑构建与 `check_data.py`。
 - 改 `data/*.json` 后必须重新 `python tools/build.py`，否则 `check_data.py` 会因指纹不一致报错。
-- 截图 16–19 已生成；20、25 需人工补拍；24 已生成但未目检，26 需重拍。
+- 截图 16–19 已生成；24（第四面墙）与 26（结局四名单）已生成，待目检；20、25 需人工补拍。
 - 所有剧情、单位、人名、档案号均为虚构。
 
 ## 剧透
@@ -118,3 +118,5 @@ python tools/smoke_p4.py
 - 访问次数、首次/最近访问、最长停滞、终端编号只存本机；切屏、复制、右键、截图键、缩放只做轻量记录，不阻止操作。
 - `python serve.py` 启动的本地页面可选择注入本机用户名（仅本机渲染，不进仓库、不上传）；GitHub Pages 上没有该变量，自动降级为「访客 / 终端编号」。
 - `prefers-reduced-motion` 下只保留静态文本，无闪烁与动画。
+
+- GitHub 网络受限时可能通过 API 提交，导致本地与远端哈希分叉；恢复后先 `git branch backup-local`，再 `git fetch origin && git reset --hard origin/main`，不要强推。

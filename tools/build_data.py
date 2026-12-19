@@ -30,7 +30,8 @@ def read_json(name):
 
 
 def canonical(obj):
-    return json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    text = json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return text.replace("{terminal}", "\\u007bterminal\\u007d").replace("{称呼}", "\\u007b称呼\\u007d")
 
 
 def main():

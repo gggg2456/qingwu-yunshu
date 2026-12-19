@@ -814,7 +814,7 @@ def check_fourth_wall(rules, pages):
         err("第四面墙角色不足 4 个")
 
     app = open(os.path.join(ROOT, "app.js"), encoding="utf-8").read()
-    for token in ("QWV-", "fwTerminal", "fwHash", "__QW_USER__", "URLSearchParams", "qw_visitor_name", "qw_visit_count"):
+    for token in ("QWV-", "fwTerminal", "fwHash", "__QW_USER__", "URLSearchParams", "qw_visitor_name", "qw_visit_count", "QW.FourthWall"):
         if token not in app:
             err("app.js 缺少第四面墙实现：" + token)
     if "prefersReducedMotion" not in app or "reducedMotion" not in fw:
@@ -866,6 +866,7 @@ def check_dist():
         return
     data = {name: load(name) for name in FILES}
     canonical = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    canonical = canonical.replace("{terminal}", "\\u007bterminal\\u007d").replace("{称呼}", "\\u007b称呼\\u007d")
     digest = hashlib.sha256(canonical.encode("utf-8")).hexdigest()
     if info.get("dataFingerprint") != digest:
         err("dist 与源码不一致：数据改过但没有重新构建（python tools/build.py）")

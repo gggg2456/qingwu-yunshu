@@ -538,6 +538,8 @@
     return true;
   }
 
+  QW.FourthWall = { tokens: fwTokens, saveVisitor: fwSaveVisitor, notify: fwNotify };
+
   /* ---------------- 开场五画面 ---------------- */
 
   var introIndex = 0;

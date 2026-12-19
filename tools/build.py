@@ -31,7 +31,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
 DATA = os.path.join(ROOT, "data")
 
-VERSION = "0.5.5"
+VERSION = "0.5.6"
 PHASE = 5
 DATA_FILES = ["sites", "pages", "clues", "rules", "intro", "portraits"]
 JS_FILES = ["state.js", "renderer.js", "search.js", "engine.js", "router.js", "app.js"]
@@ -55,6 +55,7 @@ def main():
             payload[name] = json.load(fh)
 
     data_json = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    data_json = data_json.replace("{terminal}", "\\u007bterminal\\u007d").replace("{称呼}", "\\u007b称呼\\u007d")
     data_fingerprint = sha256_text(data_json)
 
     js_parts = []

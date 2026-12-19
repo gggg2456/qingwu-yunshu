@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-boot="pending"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f1e9">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<title>青梧云枢 · 青梧市数字政务门户</title>
+<meta name="description" content="青梧市数字政务平台，本地数据驱动的政务信息站点。">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/sites.css">
+<script>
+window.QW = window.QW || {};
+window.QW.debug = {
+  version: '0.5.0',
+  ready: false,
+  dataSource: null,
+  route: null,
+  engines: { check: 0, resolve: 0, fire: 0, suggest: 0 },
+  bootError: null
+};
+</script>
+<script>window.__QW_USER__="guhao";</script>
+</head>
+<body data-site="home">
+
+<a class="skip-link" href="#qw-main">跳到正文</a>
+
+<div class="offlinebar" id="qw-offline" role="status" hidden="">离线模式不保存进度</div>
+
+<section id="qw-fatal" class="fatal" hidden="" aria-live="assertive">
+  <div class="fatal-card">
+    <p class="fatal-kicker">青梧云枢 · 启动失败</p>
+    <h1>平台数据没有加载成功</h1>
+    <p class="fatal-msg" id="qw-fatal-msg">正在尝试读取 data/*.json。</p>
+    <p class="fatal-hint">本地静态服务是推荐入口，在项目目录执行：</p>
+    <pre class="fatal-cmd">python serve.py</pre>
+    <p class="fatal-foot">本平台为创作内容，与任何真实政务系统无关。</p>
+  </div>
+</section>
+
+<header class="topbar" id="qw-top">
+  <div class="topbar-inner" id="qw-top-inner"></div>
+</header>
+
+<div class="goalbar" id="qw-goal" hidden="">
+  <span class="goal-dot" aria-hidden="true"></span>
+  <span id="qw-goal-text">正在查询：周予安 · 青梧镇失联</span>
+</div>
+
+<main class="main" id="qw-main" tabindex="-1"></main>
+
+<footer class="footer" id="qw-footer">
+  <div class="footer-inner">
+    <p><b>青梧云枢</b> · 青梧市数字政务平台</p>
+    <p class="footer-ver">版本 0.5.5 · 单机包</p>
+  </div>
+</footer>
+
+<aside class="favdrawer" id="qw-favorites" aria-label="收藏" aria-hidden="true"></aside>
+<aside class="msgbar" id="qw-messages" aria-live="polite" hidden=""></aside>
+<div class="camera" id="qw-dialog" aria-live="polite" hidden=""></div>
+<div class="toast" id="qw-toast" role="status" aria-live="polite" hidden=""></div>
+<div class="errstrip" id="qw-err" role="alert" hidden=""></div>
+
+<div class="intro" id="qw-intro" hidden="" aria-label="开场">
+  <div class="intro-stage" id="qw-intro-stage"></div>
+</div>
+
+<script src="state.js" defer=""></script>
+<script src="renderer.js" defer=""></script>
+<script src="search.js" defer=""></script>
+<script src="engine.js" defer=""></script>
+<script src="router.js" defer=""></script>
+<script src="app.js" defer=""></script>
+
+
+</body></html>

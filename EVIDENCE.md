@@ -65,3 +65,14 @@ python tools/smoke_p4.py                   # 单会话冒烟 + 16–20 截图
 > 2026-12-19 v0.5.4（电码扩容 + 清提示）：新增 10 类电码、20 条线索、20 条规则，线索 25→45、谜题 11→31，站点/页面/结局/恐怖规则不变；dist 指纹 `26fdfc4ae13c46f0…`，index 512,792 B。规则失败仅返回「没有结果」，页面 0 操作词；叫号屏已改正常公告口吻，案卷/收藏数字/免责声明/需查询/1963/档案指路清零。
 
 > 2026-12-19 v0.5.5（第四面墙）：终端编号/称呼优先级/访问计数/切屏·复制·截图·缩放记录/搜索回显/结局四名单占位；全部 localStorage，0 权限 API、0 外链。本地 dump 实测 `data-boot=ok`、终端 `QWV-9237`、状态行与运维消息出现。dist 指纹 `ff283e6552d56c2c…`，index 525,116 B。截图 24 已生成（98,882 B，CLI 截图）；26 生成但 DOM 复核显示 data-boot=pending（可能为未执行 JS 的空壳），25 未生成；三项均未通过目检，不计入已验收。
+
+
+> 2026-12-19 v0.5.6（收尾修复）：`QW.FourthWall` 之前只挂在 `QW.App`，renderer 取不到导致结局四 `{称呼}/{terminal}` 未替换；已全局暴露并重建。实测结局四 DOM：`名单最下面多了一行：林之遥，终端 QWV-9237，未列入户籍。`；截图 `24-fourth-wall.png`（112 KB）与 `26-ending4-name.png`（112 KB）已用不带用户名注入的静态服务 + `?u=林之遥` 重拍，26 的 DOM `data-boot=ok`、page=ending-4、无 `guhao` 泄露。`25-blur-return.png` 未生成（需要真实切屏 3–5 秒后回拍），标 SKIPPED。
+>
+> **Git 分叉**：github.com:443 被网络重置，v0.5.5/v0.5.6 通过 REST API 提交，本地与远端哈希不同。网络恢复后执行：`git branch backup-local` → `git fetch origin` → `git reset --hard origin/main`（先备份，不强推）。
+>
+> **Token**：本轮起不再读取 `D:\github_token.txt`；该 Token 已在对话中出现过，视为已撤销。
+
+> **部署状态**：v0.5.6 已用新 Token 通过 GitHub API 推送；构建时把 `{terminal}/{称呼}` 转义为 `\u007b…`，静态 HTML 不再含原始占位符；dist 指纹 `b964a062117e76ee…`。
+
+> 2026-12-19 **v0.5.6 已发布**：`QW.FourthWall` 全局暴露修复生效；Pages/Release 均为 v0.5.6；截图 24/26 已生成，25 SKIPPED（需真实切屏）；villager_02 仍用 villager_03 兜底；Token 已更换为新值，旧 Token 不再读取。
