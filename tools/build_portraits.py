@@ -134,7 +134,6 @@ def curated():
             portraits[pid] = {"file": "assets/portraits/" + pid + ".jpg", "kind": "logo", "size": SIZE}
 
     portraits["villager_02"] = dict(portraits["villager_03"], duplicate_of="villager_03")
-    portraits["shen_tingsong"]["eyes"] = {"left": [38, 44], "right": [62, 44]}
 
     doc = {
         "version": 3,
@@ -199,8 +198,7 @@ def main():
 
     # 沈听松遗像：瞳孔极轻微跟随
     if "shen_tingsong" in portraits:
-        portraits["shen_tingsong"]["eyes"] = {"left": [38, 44], "right": [62, 44]}
-
+    
     doc = {
         "version": 1,
         "generatedAt": time.strftime("%Y-%m-%dT%H:%M:%S%z"),

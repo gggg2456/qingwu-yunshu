@@ -5,17 +5,7 @@
   "portraits": {
     "shen_tingsong": {
       "file": "assets/portraits/shen_tingsong.jpg",
-      "size": 320,
-      "eyes": {
-        "left": [
-          38,
-          44
-        ],
-        "right": [
-          62,
-          44
-        ]
-      }
+      "size": 320
     },
     "zhou_yuan": {
       "file": "assets/portraits/zhou_yuan.jpg",

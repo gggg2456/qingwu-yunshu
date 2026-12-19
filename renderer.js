@@ -311,25 +311,14 @@
     if (type === 'portrait') {
       var src = portraitSrc(block.portrait);
       var meta = portraitMeta(block.portrait);
-      var eyes = meta.eyes;
       var figure = el('figure', {
         class: 'blk portrait', 'data-portrait': block.portrait || '1',
         'data-portrait-id': block.portrait || ''
       });
       if (src) {
-        var frame = el('div', { class: 'portrait-photo' }, [
+        figure.appendChild(el('div', { class: 'portrait-photo' }, [
           el('img', { src: src, alt: block.caption || '', loading: 'lazy' })
-        ]);
-        if (eyes && eyes.left && eyes.right) {
-          ['left', 'right'].forEach(function (side) {
-            var point = eyes[side];
-            frame.appendChild(el('span', {
-              class: 'eye-pupil', 'aria-hidden': 'true',
-              style: 'left:' + point[0] + '%;top:' + point[1] + '%;'
-            }, [el('span', { class: 'pupil' })]));
-          });
-        }
-        figure.appendChild(frame);
+        ]));
       }
       figure.appendChild(el('figcaption', null, [
         el('b', { text: block.caption || '存档照片' }),

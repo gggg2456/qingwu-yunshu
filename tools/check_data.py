@@ -698,6 +698,39 @@ def check_comments(pages):
     else:
         ok("评论绑定页面：%d 页有评论、%d 种头像、无跨页复用" % (len(seen), len(all_avatars)))
 
+
+def check_portrait_clean(pages):
+    renderer = open(os.path.join(ROOT, "renderer.js"), encoding="utf-8").read()
+    css = open(os.path.join(ROOT, "styles", "base.css"), encoding="utf-8").read()
+    problems = []
+    for token in ("eye-pupil", "pupil", "portrait-face", "ellipse", "canvas"):
+        if token in renderer:
+            problems.append("renderer 含 " + token)
+    if ".pupil" in css or ".eye-pupil" in css:
+        problems.append("CSS 仍含瞳孔样式")
+    block = ""
+    i = css.find(".portrait-photo{")
+    if i >= 0:
+        block = css[i:i + 220]
+        if "border:" in block and "border:0" not in block:
+            problems.append("遗像容器有边框")
+    else:
+        problems.append("缺少 .portrait-photo 样式")
+    if ".portrait figcaption" not in css:
+        problems.append("遗像文字缺少不裁切样式")
+    mapping = json.load(open(os.path.join(DATA, "portraits.json"), encoding="utf-8"))
+    if any("eyes" in item for item in mapping["portraits"].values()):
+        problems.append("portraits.json 仍含 eyes")
+    obit = next((p for p in pages if p.get("id") == "wechat-obituary"), None)
+    portrait = next((b for b in (obit or {}).get("blocks", []) if b.get("type") == "portrait"), None)
+    if not portrait or portrait.get("portrait") != "shen_tingsong":
+        problems.append("讣告遗像未绑定 shen_tingsong")
+    if portrait and portrait.get("note"):
+        problems.append("遗像仍有说明行")
+    if problems:
+        err("遗像叠加/容器问题：%s" % problems[:5])
+    else:
+        ok("遗像无瞳孔/黑斑叠加，容器无边框，文字不裁切")
 def check_docs(rules):
     roadmap = os.path.join(ROOT, "docs", "结局路线图-剧透版.md")
     if os.path.exists(roadmap):
@@ -772,6 +805,7 @@ def main():
         sites = check_sites(sites_doc, pages)
         check_pages(pages_doc, sites, clue_ids)
         check_comments(pages)
+        check_portrait_clean(pages)
         check_rules(rules, pages, clue_ids)
         check_reachability(pages, rules)
         check_intro(intro)

@@ -281,24 +281,7 @@
 
   /* ---------------- 遗像 ---------------- */
 
-  function onPointerMove(event) {
-    if (prefersReducedMotion()) return;
-    var target = event.target;
-    if (!target || target.nodeType !== 1) return;
-    var portrait = target.closest ? target.closest('[data-portrait]') : null;
-    if (!portrait) return;
-    var frame = portrait.querySelector('.portrait-frame') || portrait;
-    var rect = frame.getBoundingClientRect();
-    if (!rect.width || !rect.height) return;
-    var x = (event.clientX - rect.left) / rect.width - 0.5;
-    var y = (event.clientY - rect.top) / rect.height - 0.5;
-    var dx = Math.max(-1, Math.min(1, x * 2)) * 1.5;
-    var dy = Math.max(-1, Math.min(1, y * 2)) * 1.2;
-    Array.prototype.forEach.call(portrait.querySelectorAll('.pupil'), function (pupil) {
-      pupil.style.transform = 'translate(' + dx.toFixed(2) + 'px,' + dy.toFixed(2) + 'px)';
-    });
-    portrait.setAttribute('data-gaze', dx.toFixed(2) + ',' + dy.toFixed(2));
-  }
+  function onPointerMove() { /* 遗像保持静态，不做瞳孔/遮罩叠加 */ }
 
   /* ---------------- 开场五画面 ---------------- */
 
@@ -455,9 +438,6 @@
       var visits = Number(global.sessionStorage.getItem('qw-obituary-visits') || 0);
       global.sessionStorage.setItem('qw-obituary-visits', String(visits + 1));
       if (visits >= 1) {
-        Array.prototype.forEach.call(document.querySelectorAll('.pupil'), function (pupil) {
-          pupil.style.transform = '';
-        });
         flagOnce('anomaly_eyes_reset');
       }
     }
@@ -789,12 +769,6 @@
     document.addEventListener('submit', onSubmit);
     document.addEventListener('click', onClick);
     document.addEventListener('keydown', onKeyDown);
-    document.addEventListener('mousemove', onPointerMove);
-    document.addEventListener('mouseleave', function () {
-      Array.prototype.forEach.call(document.querySelectorAll('.pupil'), function (pupil) {
-        pupil.style.transform = '';
-      });
-    }, true);
     QW.State.subscribe(function (state, kind) {
       if (kind === 'flags' || kind === 'clue') {
         autoFavoriteHidden();

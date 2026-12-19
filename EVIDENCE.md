@@ -2,7 +2,8 @@
 
 **结论：静态验收全绿；人像已接入（11 张原始照片压缩为 13 个映射，其中 1 个文字标识、1 个复用）；
 
-> 2026-12-19 已发布：仓库 https://github.com/gggg2456/qingwu-yunshu · Pages https://gggg2456.github.io/qingwu-yunshu/ · Release https://github.com/gggg2456/qingwu-yunshu/releases/tag/v0.5.0（资产 `qingwu-yunshu-v0.5.0.zip`，506,323 B）· Actions run 50443688939 已 success，Pages HTTP 200 且标题命中。浏览器检查仍受本机 headless Edge 连续会话挂起限制，P0-EXEC.yml 如实标 SKIPPED。**
+> 2026-12-19 已发布：仓库 https://github.com/gggg2456/qingwu-yunshu · Pages https://gggg2456.github.io/qingwu-yunshu/ · Release https://github.com/gggg2456/qingwu-yunshu/releases/tag/v0.5.0（资产 `qingwu-yunshu-v0.5.0.zip`，506,323 B）· Actions run 50443688939 已 success，Pages HTTP 200 且标题命中。
+> 2026-12-19 v0.5.1（评论穿帮修复）：评论只保留 5 个语义页面（forum-neighbor / wechat-obituary / forum-market / noodle-review / police-lost），其余 55 页移除通用评论区改为官方附件/图；0 处重复评论文本；dist 指纹 `3fa96363a5e07424…`，index 500,402 B，zip `qingwu-yunshu-v0.5.1.zip` 506,859 B；Actions 50445183366 success；Release v0.5.1 已上传；Pages HTTP 200。**Token 仍保存在 `D:\github_token.txt`，发布完成，请尽快撤销该 Token。**浏览器检查仍受本机 headless Edge 连续会话挂起限制，P0-EXEC.yml 如实标 SKIPPED。**
 
 > 2026-12-19 二次收口（虚拟人像 + 界面清理 + 恐怖指引整合）实测：
 > - `check_data.py` **RESULT PASS**，新增断言全过：0 穿帮词、搜索占位「搜索青梧云枢」、无眼睛说明、时间线一致（1958 生 / 1963 病历 / 2019 殉职 / 享年 61）、异常名词化、messages/stall 结构合法。

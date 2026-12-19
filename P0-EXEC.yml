@@ -1,6 +1,6 @@
 version: 1
 summary: { total: 102, passed: 17, failed: 0, skipped: 85 }
-note: "v0.5 验收快照（2026-12-19 人像按 ID 接入后）。check_data 全过、dist 指纹 2e22cd03…；13 个 ID（villager_02 用 villager_03 兜底）；浏览器项仍受 headless Edge 限制标 SKIPPED，未虚报。"
+note: "v0.5 验收快照（2026-12-19 v0.5.1 评论绑定修复后）。check_data 全过、dist 指纹 3fa96363…；评论仅 5 个语义页面、0 通用/重复；人像 13 映射；浏览器项仍受 headless Edge 限制标 SKIPPED，未虚报。"
 checks:
   - {id: P0-01, name: "骨架文件齐全", result: PASS, evidence: "tools/check_data.py --files"}
   - {id: P0-02, name: "数据/规则/指纹/文档校验", result: PASS, evidence: "tools/check_data.py → RESULT PASS"}
