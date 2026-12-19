@@ -92,7 +92,7 @@ python tools/smoke_p4.py
 - 最多两周目，不存在三周目。
 - `verify.py` 依赖 Windows + Microsoft Edge；CI 只跑构建与 `check_data.py`。
 - 改 `data/*.json` 后必须重新 `python tools/build.py`，否则 `check_data.py` 会因指纹不一致报错。
-- 截图 16–19 已生成；20（开场画面）需人工补拍后目检。
+- 截图 16–19 已生成；20、25 需人工补拍；24 已生成但未目检，26 需重拍。
 - 所有剧情、单位、人名、档案号均为虚构。
 
 ## 剧透
