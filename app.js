@@ -145,8 +145,6 @@
     if (!node) return;
     node.textContent = '';
     node.appendChild(QW.Renderer.renderFavorites(QW.State.getState()));
-    var count = document.getElementById('qw-fav-count');
-    if (count) count.textContent = String(QW.State.getState().favorites.length);
   }
 
   function openFavorites() {
@@ -459,28 +457,6 @@
     }, 10000);
   }
 
-  function updateProgress() {
-    var state = QW.State.getState();
-    var flags = state.flags || {};
-    var total = 0;
-    Object.keys(flags).forEach(function (key) { if (flags[key] && key.indexOf('anomaly_') === 0) total += 1; });
-    var num = document.getElementById('qw-progress-num');
-    if (num) num.textContent = String(total);
-    return total;
-  }
-
-  function toggleStatusLine() {
-    var line = document.getElementById('qw-status');
-    if (!line) return;
-    if (!line.hidden) { line.hidden = true; return; }
-    var flags = QW.State.getState().flags || {};
-    var last = '';
-    Object.keys(flags).forEach(function (key) { if (flags[key] && key.indexOf('anomaly_') === 0) last = key; });
-    line.textContent = '案卷 ' + updateProgress() + ' 项 · 最近：' + (last || '无');
-    line.hidden = false;
-    flagOnce('anomaly_progress');
-  }
-
   /* ---------------- 谜题交互 ---------------- */
 
   function handleActResult(result, messageNode) {
@@ -589,7 +565,6 @@
 
     if (id === 'qw-fav-btn') { favoritesOpen() ? closeFavorites() : openFavorites(); return; }
     if (id === 'qw-fav-close') { closeFavorites(); return; }
-    if (id === 'qw-progress') { toggleStatusLine(); return; }
     if (id === 'qw-back') { event.preventDefault(); QW.Router.back(); return; }
 
     var choiceId = btn.getAttribute ? btn.getAttribute('data-choice') : null;
@@ -652,7 +627,6 @@
     checkMessages();
     applyAnomalyHooks(page);
     autoFavoriteHidden();
-    updateProgress();
     if (locked) {
       lockTimer = global.setTimeout(function () {
         var foot = document.getElementById('qw-lock-foot');
@@ -772,8 +746,7 @@
     QW.State.subscribe(function (state, kind) {
       if (kind === 'flags' || kind === 'clue') {
         autoFavoriteHidden();
-        updateProgress();
-      }
+          }
     });
     global.addEventListener('error', function (event) {
       if (!QW.debug.ready) return;

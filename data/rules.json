@@ -72,11 +72,30 @@
     "anomaly_lock_hint": "锁页停留 30 秒",
     "anomaly_favorites": "收藏夹多出一条",
     "anomaly_ending": "结局页面异常",
-    "anomaly_progress": "查看过进度",
     "anomaly_cursor": "光标异常",
     "anomaly_date": "首页日期短暂异常",
     "messages_seen": "已读消息",
-    "stall_level": "停滞提示等级"
+    "stall_level": "停滞提示等级",
+    "cipher_morse_later": "电码：摩斯扩展",
+    "cipher_morse_listen": "电码：摩斯扩展",
+    "cipher_t9_qingwu": "电码：九键拼音",
+    "cipher_t9_tingsong": "电码：九键拼音",
+    "cipher_caesar_ting": "电码：凯撒移位",
+    "cipher_caesar_shen": "电码：凯撒移位",
+    "cipher_pigpen_shen": "电码：图形密码",
+    "cipher_pigpen_ting": "电码：图形密码",
+    "cipher_suzhou_0512": "电码：苏州码子",
+    "cipher_suzhou_account": "电码：苏州码子",
+    "cipher_rail_guichao": "电码：栅栏换位",
+    "cipher_rail_2347": "电码：栅栏换位",
+    "cipher_time_qwsl": "电码：时间戳密码",
+    "cipher_time_date": "电码：时间戳密码",
+    "cipher_dots_a000": "电码：点阵水位",
+    "cipher_dots_five": "电码：点阵水位",
+    "cipher_hex_buddha": "电码：十六进制",
+    "cipher_hex_qingwu": "电码：十六进制",
+    "cipher_radical_five": "电码：拆字字序",
+    "cipher_radical_guichao": "电码：拆字字序"
   },
   "reserved": {
     "puzzle": {
@@ -510,6 +529,686 @@
       "failure": {
         "message": "公众号没有回应。也许需要一句更短的话。"
       }
+    },
+    {
+      "id": "cipher_morse_later",
+      "kind": "query",
+      "label": "旧广播后台",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "LATER"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "旧广播后台记录已归档。",
+        "setFlags": {
+          "cipher_morse_later": true
+        },
+        "addClue": "qw-clue-morse-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_morse_listen",
+      "kind": "query",
+      "label": "停水通知回执",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "LISTEN"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "回执编号已登记。",
+        "setFlags": {
+          "cipher_morse_listen": true
+        },
+        "addClue": "qw-clue-morse-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_t9_qingwu",
+      "kind": "query",
+      "label": "集市电话簿",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "QINGWU"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "电话簿页码已对上。",
+        "setFlags": {
+          "cipher_t9_qingwu": true
+        },
+        "addClue": "qw-clue-t9-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_t9_tingsong",
+      "kind": "query",
+      "label": "失物登记簿",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "TINGSONG"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "登记簿已归档。",
+        "setFlags": {
+          "cipher_t9_tingsong": true
+        },
+        "addClue": "qw-clue-t9-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_caesar_ting",
+      "kind": "query",
+      "label": "村规抄本",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "TINGSONG"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "抄本页码已对上。",
+        "setFlags": {
+          "cipher_caesar_ting": true
+        },
+        "addClue": "qw-clue-caesar-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_caesar_shen",
+      "kind": "query",
+      "label": "论文脚注",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "SHEN"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "脚注已归档。",
+        "setFlags": {
+          "cipher_caesar_shen": true
+        },
+        "addClue": "qw-clue-caesar-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_pigpen_shen",
+      "kind": "query",
+      "label": "石刻拓片",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "SHEN"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "拓片已入档。",
+        "setFlags": {
+          "cipher_pigpen_shen": true
+        },
+        "addClue": "qw-clue-pigpen-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_pigpen_ting",
+      "kind": "query",
+      "label": "水位图",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "TINGSONG"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "水位记录已归档。",
+        "setFlags": {
+          "cipher_pigpen_ting": true
+        },
+        "addClue": "qw-clue-pigpen-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_suzhou_0512",
+      "kind": "query",
+      "label": "菜单旧价",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "0512"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "旧价已核。",
+        "setFlags": {
+          "cipher_suzhou_0512": true
+        },
+        "addClue": "qw-clue-suzhou-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_suzhou_account",
+      "kind": "query",
+      "label": "站务账本",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "20190512"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "账本已归档。",
+        "setFlags": {
+          "cipher_suzhou_account": true
+        },
+        "addClue": "qw-clue-suzhou-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_rail_guichao",
+      "kind": "query",
+      "label": "广播稿",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "GUICHAO"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "广播稿已归位。",
+        "setFlags": {
+          "cipher_rail_guichao": true
+        },
+        "addClue": "qw-clue-rail-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_rail_2347",
+      "kind": "query",
+      "label": "公告字序",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "2347"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "公告时间已登记。",
+        "setFlags": {
+          "cipher_rail_2347": true
+        },
+        "addClue": "qw-clue-rail-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_time_qwsl",
+      "kind": "query",
+      "label": "阅读原文",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "QWSL0031"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "参数已归档。",
+        "setFlags": {
+          "cipher_time_qwsl": true
+        },
+        "addClue": "qw-clue-timecode-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_time_date",
+      "kind": "query",
+      "label": "预警页脚",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "20190512"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "页脚已登记。",
+        "setFlags": {
+          "cipher_time_date": true
+        },
+        "addClue": "qw-clue-timecode-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_dots_a000",
+      "kind": "query",
+      "label": "叫号屏点阵",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "A000"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "点阵已记录。",
+        "setFlags": {
+          "cipher_dots_a000": true
+        },
+        "addClue": "qw-clue-dots-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_dots_five",
+      "kind": "query",
+      "label": "水位桩",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "5"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "水位已登记。",
+        "setFlags": {
+          "cipher_dots_five": true
+        },
+        "addClue": "qw-clue-dots-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_hex_buddha",
+      "kind": "query",
+      "label": "阅读原文",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "BUDDHA"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "参数已归档。",
+        "setFlags": {
+          "cipher_hex_buddha": true
+        },
+        "addClue": "qw-clue-hex-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_hex_qingwu",
+      "kind": "query",
+      "label": "附件头",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "QINGWU"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "附件已登记。",
+        "setFlags": {
+          "cipher_hex_qingwu": true
+        },
+        "addClue": "qw-clue-hex-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_radical_five",
+      "kind": "query",
+      "label": "匾额",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "FIVE"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "匾额已抄录。",
+        "setFlags": {
+          "cipher_radical_five": true
+        },
+        "addClue": "qw-clue-radical-b"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
+    },
+    {
+      "id": "cipher_radical_guichao",
+      "kind": "query",
+      "label": "乡贤事迹",
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "登记码",
+            "type": "text",
+            "placeholder": "登记码"
+          }
+        ],
+        "answers": {
+          "code": "GUICHAO"
+        },
+        "match": "equals",
+        "normalize": {
+          "code": "alnum"
+        },
+        "submit": "登记"
+      },
+      "success": {
+        "message": "事迹已归档。",
+        "setFlags": {
+          "cipher_radical_guichao": true
+        },
+        "addClue": "qw-clue-radical-a"
+      },
+      "failure": {
+        "message": "没有结果"
+      },
+      "when": {}
     }
   ],
   "endingRules": [
@@ -716,9 +1415,9 @@
     "repeatEvery": 60,
     "maxRepeats": 3,
     "texts": [
-      "沈听松的档案还在卫生院。",
-      "听松洞的刻痕和讣告都对得上。",
-      "青梧井、松伯、替身名单，三条线还没接上。"
+      "系统记录到你在这一页停留很久。",
+      "别停在这里。",
+      "页面好像也在等你。"
     ]
   }
 }

@@ -50,7 +50,7 @@ BOARD_TERMS = ["线索板", "可合并", "现在可以试", "clue-board", "qw-bo
 OPS_WORDS = ["点击", "点一下", "输入", "前往", "请", "尝试", "选择", "提交", "返回", "按"]
 SPOILER_WORDS = ["献祭", "替身名单", "松伯", "听松洞", "青梧井"]
 MEDIA_TYPES = {"comments", "attachments", "figure"}
-EXPECTED = {"sites": 14, "pages": 60, "clues": 25, "endings": 5, "horror": 1}
+EXPECTED = {"sites": 14, "pages": 60, "clues": 45, "puzzleRules": 31, "endings": 5, "horror": 1}
 
 errors = []
 notes = []
@@ -354,7 +354,7 @@ def check_rules(rules, pages, clue_ids):
                       "anomaly_history", "anomaly_autofill", "anomaly_title", "anomaly_invert",
                       "anomaly_log_tail", "anomaly_eyes_reset", "anomaly_404",
                       "anomaly_placeholder", "anomaly_lock_hint", "anomaly_favorites",
-                      "anomaly_ending", "anomaly_progress", "anomaly_cursor", "anomaly_date"]
+                      "anomaly_ending", "anomaly_cursor", "anomaly_date"]
     for key in required_flags:
         if key not in flags:
             err("flags 缺少 %s" % key)
@@ -392,6 +392,10 @@ def check_rules(rules, pages, clue_ids):
             err("%s 未设置 %s_reached" % (rid, rid))
     if seen != {"ending_%d" % i for i in range(1, 6)}:
         err("结局 id 不完整：%s" % sorted(seen))
+
+    puzzles = rules.get("puzzleRules") or []
+    if len(puzzles) != EXPECTED["puzzleRules"]:
+        err("谜题规则应为 %d 条，实际 %d" % (EXPECTED["puzzleRules"], len(puzzles)))
 
     horror = rules.get("horrorRules") or []
     if len(horror) != EXPECTED["horror"]:
@@ -731,6 +735,62 @@ def check_portrait_clean(pages):
         err("遗像叠加/容器问题：%s" % problems[:5])
     else:
         ok("遗像无瞳孔/黑斑叠加，容器无边框，文字不裁切")
+
+UI_BANNED = ["案卷", "anomaly_progress", "本地数据表", "未连接任何", "不连接任何", "需查询", "档案还在"]
+
+
+def check_clean_ui(pages):
+    blob = ""
+    for rel in ("renderer.js", "app.js", "index.html"):
+        path = os.path.join(ROOT, rel)
+        if os.path.exists(path):
+            blob += open(path, encoding="utf-8").read()
+    page_text_all = " ".join(page_text(p) for p in pages)
+    rules_doc = json.load(open(os.path.join(DATA, "rules.json"), encoding="utf-8"))
+    stall_text = " ".join(((rules_doc.get("stall") or {}).get("texts") or []))
+    hits = [word for word in UI_BANNED if word in blob or word in page_text_all or word in stall_text]
+    if hits:
+        err("仍含开发/免责/提示词：%s" % "、".join(hits))
+    if "qw-fav-count" in blob or "qw-progress" in blob or "qw-status" in blob:
+        err("仍含收藏数字/案卷入口")
+    if "本页内容来自本地数据表" in blob or "不连接任何真实业务系统" in blob:
+        err("页脚免责声明仍存在")
+
+    clinic = next((p for p in pages if p.get("id") == "clinic-queue"), None)
+    if not clinic:
+        err("找不到 clinic-queue 页面")
+        return
+    text = page_text(clinic)
+    for bad in ("不连接", "屏幕右下角", "需查询", "1963", "没有连接任何系统"):
+        if bad in text:
+            err("叫号屏仍含：%s" % bad)
+    screen = next((b for b in clinic["blocks"] if b.get("type") == "screen"), None)
+    if not screen or screen.get("label") != "门诊叫号屏" or screen.get("line") != "当前：A-000" or screen.get("foot") != "下一个：你":
+        err("叫号屏内容不是「门诊叫号屏 / 当前：A-000 / 下一个：你」")
+    link_labels = [i.get("label") for b in clinic["blocks"] if b.get("type") == "links" for i in b.get("items", [])]
+    if "历史病历" not in link_labels:
+        err("缺少「历史病历」入口")
+    if clinic.get("updatedAt") == "2026-05-20" and "2019" in text:
+        err("叫号屏更新时间与正文 2019 冲突")
+    if not hits:
+        ok("UI 清理：无案卷/免责/需查询/不连接，叫号屏内容与入口正确")
+
+
+CIPHER_KEYS = ["morse", "t9", "caesar", "pigpen", "suzhou", "rail", "timecode", "dots", "hex", "radical"]
+
+
+def check_ciphers(clues):
+    groups = {}
+    for clue in clues:
+        key = clue.get("cipher")
+        if key:
+            groups[key] = groups.get(key, 0) + 1
+    missing = [k for k in CIPHER_KEYS if groups.get(k, 0) < 2]
+    if missing:
+        err("电码类型缺少至少 2 处来源：%s" % missing)
+    else:
+        ok("10 类电码各 ≥2 处来源 · 共 %d 条电码线索" % sum(groups.values()))
+
 def check_docs(rules):
     roadmap = os.path.join(ROOT, "docs", "结局路线图-剧透版.md")
     if os.path.exists(roadmap):
@@ -806,6 +866,8 @@ def main():
         check_pages(pages_doc, sites, clue_ids)
         check_comments(pages)
         check_portrait_clean(pages)
+        check_clean_ui(pages)
+        check_ciphers(clues_doc.get("clues") or [])
         check_rules(rules, pages, clue_ids)
         check_reachability(pages, rules)
         check_intro(intro)

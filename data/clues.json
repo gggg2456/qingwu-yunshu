@@ -276,6 +276,226 @@
         "档案",
         "捐赠"
       ]
+    },
+    {
+      "id": "qw-clue-morse-a",
+      "sourcePageId": "meteo-rain",
+      "title": "摩斯扩展（一）",
+      "text": "旧广播第 47 号磁带盒内侧刻着一段摩斯：.-.. .- - . .-.（LATER）。",
+      "tags": [
+        "电码",
+        "摩斯扩展"
+      ],
+      "cipher": "morse"
+    },
+    {
+      "id": "qw-clue-morse-b",
+      "sourcePageId": "water-notice",
+      "title": "摩斯扩展（二）",
+      "text": "停水通知背面补了三段摩斯：.-.. .. ... / - . -. / .-.. .- - . .-.。",
+      "tags": [
+        "电码",
+        "摩斯扩展"
+      ],
+      "cipher": "morse"
+    },
+    {
+      "id": "qw-clue-t9-a",
+      "sourcePageId": "forum-market",
+      "title": "九键拼音（一）",
+      "text": "二手帖联系电话：7464 98，摊主说按九键读。",
+      "tags": [
+        "电码",
+        "九键拼音"
+      ],
+      "cipher": "t9"
+    },
+    {
+      "id": "qw-clue-t9-b",
+      "sourcePageId": "police-lost",
+      "title": "九键拼音（二）",
+      "text": "失物登记电话：8464 7664，值班表背面也写了一遍。",
+      "tags": [
+        "电码",
+        "九键拼音"
+      ],
+      "cipher": "t9"
+    },
+    {
+      "id": "qw-clue-caesar-a",
+      "sourcePageId": "gov-archive",
+      "title": "凯撒移位（一）",
+      "text": "旧村规抄本每字母后移三位：W L Q J V R Q J。",
+      "tags": [
+        "电码",
+        "凯撒移位"
+      ],
+      "cipher": "caesar"
+    },
+    {
+      "id": "qw-clue-caesar-b",
+      "sourcePageId": "university-lin-report",
+      "title": "凯撒移位（二）",
+      "text": "论文脚注有一行后移三位的字母：WLQJVRQJ。",
+      "tags": [
+        "电码",
+        "凯撒移位"
+      ],
+      "cipher": "caesar"
+    },
+    {
+      "id": "qw-clue-pigpen-a",
+      "sourcePageId": "tourism-ting-song",
+      "title": "图形密码（一）",
+      "text": "石刻上是井字格：左上 / 右上 / 左下三个符号，旁注「三笔成姓」。",
+      "tags": [
+        "电码",
+        "图形密码"
+      ],
+      "cipher": "pigpen"
+    },
+    {
+      "id": "qw-clue-pigpen-b",
+      "sourcePageId": "water-quality",
+      "title": "图形密码（二）",
+      "text": "水位图四个方位标了 上 / 左 / 下 / 右，顺序与石刻相反。",
+      "tags": [
+        "电码",
+        "图形密码"
+      ],
+      "cipher": "pigpen"
+    },
+    {
+      "id": "qw-clue-suzhou-a",
+      "sourcePageId": "noodle-review",
+      "title": "苏州码子（一）",
+      "text": "菜单旧价用苏州码子：〡 〢 〣 〤 〥，对应 1 到 5。",
+      "tags": [
+        "电码",
+        "苏州码子"
+      ],
+      "cipher": "suzhou"
+    },
+    {
+      "id": "qw-clue-suzhou-b",
+      "sourcePageId": "home-siteops",
+      "title": "苏州码子（二）",
+      "text": "站务账本页脚：〥 〡 〢，旁边注「旧户号尾数」。",
+      "tags": [
+        "电码",
+        "苏州码子"
+      ],
+      "cipher": "suzhou"
+    },
+    {
+      "id": "qw-clue-rail-a",
+      "sourcePageId": "wechat-broadcast",
+      "title": "栅栏换位（一）",
+      "text": "旧广播稿按两栏交错：G I C A / U H O，朗读时上下交替。",
+      "tags": [
+        "电码",
+        "栅栏换位"
+      ],
+      "cipher": "rail"
+    },
+    {
+      "id": "qw-clue-rail-b",
+      "sourcePageId": "gov-notice-homing",
+      "title": "栅栏换位（二）",
+      "text": "公告标题的字序被打乱：巢 / 归 / 礼。",
+      "tags": [
+        "电码",
+        "栅栏换位"
+      ],
+      "cipher": "rail"
+    },
+    {
+      "id": "qw-clue-timecode-a",
+      "sourcePageId": "wechat-article-homing",
+      "title": "时间戳密码（一）",
+      "text": "阅读原文参数：t=2347&d=20190512，末尾还有 vis=0。",
+      "tags": [
+        "电码",
+        "时间戳密码"
+      ],
+      "cipher": "timecode"
+    },
+    {
+      "id": "qw-clue-timecode-b",
+      "sourcePageId": "meteo-rain",
+      "title": "时间戳密码（二）",
+      "text": "预警页脚：能见度 0，坐标碎片 31°17′N 118°22′E。",
+      "tags": [
+        "电码",
+        "时间戳密码"
+      ],
+      "cipher": "timecode"
+    },
+    {
+      "id": "qw-clue-dots-a",
+      "sourcePageId": "clinic-queue",
+      "title": "点阵水位（一）",
+      "text": "叫号屏黑框右下角有 3×3 点阵，亮点在 第 1 行第 1 列。",
+      "tags": [
+        "电码",
+        "点阵水位"
+      ],
+      "cipher": "dots"
+    },
+    {
+      "id": "qw-clue-dots-b",
+      "sourcePageId": "tourism-weather",
+      "title": "点阵水位（二）",
+      "text": "洞口水位桩刻着 五点，从下往上数。",
+      "tags": [
+        "电码",
+        "点阵水位"
+      ],
+      "cipher": "dots"
+    },
+    {
+      "id": "qw-clue-hex-a",
+      "sourcePageId": "wechat-article-zhouyuan",
+      "title": "十六进制（一）",
+      "text": "阅读原文参数是一串十六进制：62 75 64 64 68 61。",
+      "tags": [
+        "电码",
+        "十六进制"
+      ],
+      "cipher": "hex"
+    },
+    {
+      "id": "qw-clue-hex-b",
+      "sourcePageId": "university-archive",
+      "title": "十六进制（二）",
+      "text": "附件头六个字节：42 55 44 44 48 41。",
+      "tags": [
+        "电码",
+        "十六进制"
+      ],
+      "cipher": "hex"
+    },
+    {
+      "id": "qw-clue-radical-a",
+      "sourcePageId": "tourism-oldtown",
+      "title": "拆字字序（一）",
+      "text": "古寺匾额：赐福其序有五，住持说「序在字里」。",
+      "tags": [
+        "电码",
+        "拆字字序"
+      ],
+      "cipher": "radical"
+    },
+    {
+      "id": "qw-clue-radical-b",
+      "sourcePageId": "forum-thread-homing",
+      "title": "拆字字序（二）",
+      "text": "乡贤事迹拆字：其 / 序 / 有 / 五，四字各取一半。",
+      "tags": [
+        "电码",
+        "拆字字序"
+      ],
+      "cipher": "radical"
     }
   ]
 }

@@ -121,11 +121,8 @@
       el('button', { class: 'btn', id: 'qw-back', type: 'button', title: '返回上一页' }, '← 返回'),
       el('button', {
         class: 'btn', id: 'qw-fav-btn', type: 'button',
-        'aria-controls': 'qw-favorites', 'aria-expanded': 'false'
-      }, [document.createTextNode('收藏'), el('span', { class: 'pill', id: 'qw-fav-count', text: '0' })]),
-      el('button', { class: 'btn ghost', id: 'qw-progress', type: 'button', title: '状态' }, [
-        document.createTextNode('案卷 '), el('span', { id: 'qw-progress-num', text: '0' })
-      ])
+        'aria-controls': 'qw-favorites', 'aria-expanded': 'false', text: '收藏'
+      })
     ]);
 
     var inner = el('div', { class: 'topbar-inner' }, [brand, form, actions]);
@@ -137,9 +134,9 @@
       .sort(function (a, b) { return (a.navOrder || 0) - (b.navOrder || 0); })
       .forEach(function (site) {
         nav.appendChild(el('a', {
-          href: '#/' + site.id, title: site.name + ' · ' + site.urlLabel,
+          href: '#/' + site.id, title: site.name,
           'data-site-nav': site.id, text: site.shortName || site.name
-        }, [el('em', { text: site.id })]));
+        }));
       });
 
     var sitebar = el('div', { class: 'sitebar', id: 'qw-sitebar' });
@@ -172,11 +169,6 @@
         ]);
       }
     }
-    var count = document.getElementById('qw-fav-count');
-    if (count) {
-      var state = QW.State ? QW.State.getState() : { favorites: [] };
-      count.textContent = String((state.favorites || []).length);
-    }
   }
 
   /* ---------------- 页面模板 ---------------- */
@@ -198,7 +190,7 @@
       page.subtitle ? el('p', { class: 'page-sub', text: page.subtitle }) : null,
       el('p', { class: 'page-meta' }, [
         el('span', { text: '更新于 ' + (page.updatedAt || '—') }),
-        el('span', { text: '来源 ' + site.urlLabel }),
+        el('span', { text: '来源 ' + site.name }),
       ])
     ]));
 
@@ -217,7 +209,6 @@
       el('a', { href: '#/' + site.id, text: '← 回到' + site.name }),
       el('a', { href: '#/', text: '门户首页' }),
       favButton,
-      el('span', { text: '本页内容来自本地数据表，未连接任何真实业务系统。' })
     ]));
 
     return article;
@@ -296,8 +287,13 @@
     if (type === 'meta') {
       var dl = el('dl', { class: 'blk kv' });
       (block.items || []).forEach(function (item) {
+        var value = item.v;
+        if (item.k === '来源') {
+          var source = data().siteById(value);
+          if (source) value = source.name;
+        }
         dl.appendChild(el('dt', { text: item.k }));
-        dl.appendChild(el('dd', { text: item.v }));
+        dl.appendChild(el('dd', { text: value }));
       });
       return dl;
     }

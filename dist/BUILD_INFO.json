@@ -1,27 +1,27 @@
 {
   "name": "青梧云枢",
-  "version": "0.5.2",
+  "version": "0.5.4",
   "phase": 5,
-  "builtAt": "2026-12-19T13:09:08+0800",
+  "builtAt": "2026-12-19T13:18:28+0800",
   "offline": true,
   "dependencies": [],
-  "dataFingerprint": "9ae1417fd666c2e3439ca2e5c8c349bad6221f3d5e71f7de49b6b93c12543a7e",
+  "dataFingerprint": "26fdfc4ae13c46f01dadbdf2e20bfbcdd0854772fba58944c37cc5ca81d24188",
   "counts": {
     "sites": 14,
     "pages": 60,
-    "clues": 25,
-    "puzzleRules": 11,
+    "clues": 45,
+    "puzzleRules": 31,
     "endingRules": 5,
     "horrorRules": 1
   },
   "files": {
     "index.html": {
-      "bytes": 497767,
-      "sha256": "65e62fecb367b7a508a71e515055decad5e58e72b6fef7151430f5a617baba93"
+      "bytes": 512792,
+      "sha256": "e7e9dbde698a621fa1fef641c90f95ba2ae0dd20f93eb90fb49bfeecc87cad18"
     },
     "qingwu-yunshu.bundle.js": {
-      "bytes": 464356,
-      "sha256": "11cd111cf87c3904e11466850e0e4de0a2d80fb502c05ab4a0ed8906f291ee16"
+      "bytes": 479766,
+      "sha256": "397f9f532b0bf1ecf2210e748c4582d635f50c8337a1920d8fbc57138338c34c"
     }
   }
 }

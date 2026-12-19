@@ -167,8 +167,8 @@
               "v": "0.2.0 · 谜题链与结局一"
             },
             {
-              "k": "数据来源",
-              "v": "本地数据表 sites / pages / clues / rules"
+              "k": "归档",
+              "v": "站内资料"
             },
             {
               "k": "运行方式",
@@ -554,7 +554,19 @@
               "meta": "政务公开 · 归档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "公告标题的字序被打乱：**巢 / 归 / 礼**。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_rail_2347",
+          "title": "公告字序"
         }
+      ],
+      "clues": [
+        "qw-clue-rail-b"
       ]
     },
     {
@@ -1211,7 +1223,19 @@
               "meta": "论坛 · 只读"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "乡贤事迹拆字：**其 / 序 / 有 / 五**，四字各取一半。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_radical_guichao",
+          "title": "乡贤事迹"
         }
+      ],
+      "clues": [
+        "qw-clue-radical-b"
       ]
     },
     {
@@ -1382,7 +1406,19 @@
               "meta": "公众号 · 存档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "阅读原文参数是一串十六进制：**62 75 64 64 68 61**。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_hex_buddha",
+          "title": "阅读原文"
         }
+      ],
+      "clues": [
+        "qw-clue-hex-a"
       ]
     },
     {
@@ -1467,7 +1503,19 @@
               "meta": "公众号 · 存档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "阅读原文参数：**t=2347&d=20190512**，末尾还有 **vis=0**。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_time_qwsl",
+          "title": "阅读原文"
         }
+      ],
+      "clues": [
+        "qw-clue-timecode-a"
       ]
     },
     {
@@ -1915,7 +1963,19 @@
               "meta": "文旅 · 归档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "古寺匾额：**赐福其序有五**，住持说「序在字里」。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_radical_five",
+          "title": "匾额"
         }
+      ],
+      "clues": [
+        "qw-clue-radical-a"
       ]
     },
     {
@@ -1939,7 +1999,8 @@
       "updatedAt": "2026-03-20",
       "clues": [
         "qw-clue-morse-lis",
-        "qw-clue-noodle-pass"
+        "qw-clue-noodle-pass",
+        "qw-clue-pigpen-a"
       ],
       "blocks": [
         {
@@ -2025,6 +2086,15 @@
               "meta": "文旅 · 归档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "石刻上是井字格：**左上 / 右上 / 左下**三个符号，旁注「三笔成姓」。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_pigpen_shen",
+          "title": "石刻拓片"
         }
       ]
     },
@@ -2998,7 +3068,19 @@
               "meta": "社会学系 · 存档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "论文脚注有一行后移三位的字母：**WLQJVRQJ**。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_caesar_shen",
+          "title": "论文脚注"
         }
+      ],
+      "clues": [
+        "qw-clue-caesar-b"
       ]
     },
     {
@@ -3833,7 +3915,29 @@
               "hint": "首页"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "旧广播第 47 号磁带盒内侧刻着一段摩斯：**.-.. .- - . .-.**（LATER）。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_morse_later",
+          "title": "旧广播后台"
+        },
+        {
+          "type": "para",
+          "text": "预警页脚：能见度 **0**，坐标碎片 **31°17′N 118°22′E**。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_time_date",
+          "title": "预警页脚"
         }
+      ],
+      "clues": [
+        "qw-clue-morse-a",
+        "qw-clue-timecode-b"
       ]
     },
     {
@@ -4271,9 +4375,21 @@
               "meta": "归档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "停水通知背面补了三段摩斯：**.-.. .. ...** / **- . -.** / **.-.. .- - . .-.**。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_morse_listen",
+          "title": "停水通知回执"
         }
       ],
-      "clue": "qw-clue-water-cut"
+      "clue": "qw-clue-water-cut",
+      "clues": [
+        "qw-clue-morse-b"
+      ]
     },
     {
       "id": "water-quality",
@@ -4344,7 +4460,19 @@
               "meta": "归档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "水位图四个方位标了 **上 / 左 / 下 / 右**，顺序与石刻相反。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_pigpen_ting",
+          "title": "水位图"
         }
+      ],
+      "clues": [
+        "qw-clue-pigpen-b"
       ]
     },
     {
@@ -4728,9 +4856,21 @@
               "hint": "同一只表"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "二手帖联系电话：**7464 98**，摊主说按九键读。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_t9_qingwu",
+          "title": "集市电话簿"
         }
       ],
-      "clue": "qw-clue-market-watch"
+      "clue": "qw-clue-market-watch",
+      "clues": [
+        "qw-clue-t9-a"
+      ]
     },
     {
       "id": "home-siteops",
@@ -4806,9 +4946,21 @@
               "hint": "说明"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "站务账本页脚：**〥 〡 〢**，旁边注「旧户号尾数」。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_suzhou_account",
+          "title": "站务账本"
         }
       ],
-      "clue": "qw-clue-siteops-log"
+      "clue": "qw-clue-siteops-log",
+      "clues": [
+        "qw-clue-suzhou-b"
+      ]
     },
     {
       "id": "home-about",
@@ -4833,7 +4985,7 @@
         },
         {
           "type": "para",
-          "text": "页面内容来自**本地数据表**，不连接任何真实业务系统，也不申请任何真实权限。"
+          "text": "页面内容为**站内资料**，不涉及任何真实业务与权限。"
         },
         {
           "type": "para",
@@ -4951,7 +5103,19 @@
               "meta": "政务公开 · 归档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "旧村规抄本每字母后移三位：**W L Q J V R Q J**。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_caesar_ting",
+          "title": "村规抄本"
         }
+      ],
+      "clues": [
+        "qw-clue-caesar-a"
       ]
     },
     {
@@ -4970,26 +5134,22 @@
         "门诊",
         "2019"
       ],
-      "updatedAt": "2026-05-20",
+      "updatedAt": "2019-05-12",
       "blocks": [
         {
           "type": "lead",
-          "text": "门诊叫号屏只显示当前号码与下一个号码，**不连接** 任何叫号系统。"
+          "text": "门诊叫号屏位于一楼大厅，显示当前号码与下一位就诊者。"
         },
         {
           "type": "para",
           "text": "屏幕上现在显示 **A-000**，值班护士说这台机器从 **2019 年** 起就没换过号。"
         },
         {
-          "type": "para",
-          "text": "屏幕右下角有一行小字，写着「下一个：你」。"
-        },
-        {
           "type": "meta",
           "items": [
             {
-              "k": "更新于",
-              "v": "2026-05-20"
+              "k": "归档于",
+              "v": "2019-05-12"
             },
             {
               "k": "来源",
@@ -5010,17 +5170,17 @@
               "hint": "返回"
             },
             {
-              "label": "历史病历（需查询）",
+              "label": "历史病历",
               "to": "clinic-record",
-              "hint": "1963 年"
+              "hint": "门诊病历"
             }
           ]
         },
         {
           "type": "screen",
           "label": "门诊叫号屏",
-          "line": "下一个：你",
-          "foot": "屏幕静态显示，没有连接任何系统。"
+          "line": "当前：A-000",
+          "foot": "下一个：你"
         },
         {
           "type": "attachments",
@@ -5030,9 +5190,21 @@
               "meta": "卫生院 · 门诊"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "叫号屏黑框右下角有 3×3 点阵，亮点在 **第 1 行第 1 列**。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_dots_a000",
+          "title": "叫号屏点阵"
         }
       ],
-      "clue": "qw-clue-clinic-queue"
+      "clue": "qw-clue-clinic-queue",
+      "clues": [
+        "qw-clue-dots-a"
+      ]
     },
     {
       "id": "tourism-weather",
@@ -5103,7 +5275,19 @@
               "meta": "文旅 · 归档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "洞口水位桩刻着 **五点**，从下往上数。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_dots_five",
+          "title": "水位桩"
         }
+      ],
+      "clues": [
+        "qw-clue-dots-b"
       ]
     },
     {
@@ -5175,7 +5359,19 @@
               "meta": "公众号 · 存档"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "旧广播稿按两栏交错：**G I C A / U H O**，朗读时上下交替。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_rail_guichao",
+          "title": "广播稿"
         }
+      ],
+      "clues": [
+        "qw-clue-rail-a"
       ]
     },
     {
@@ -5275,9 +5471,21 @@
               "hint": "游客视角"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "菜单旧价用苏州码子：**〡 〢 〣 〤 〥**，对应 1 到 5。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_suzhou_0512",
+          "title": "菜单旧价"
         }
       ],
-      "clue": "qw-clue-noodle-review"
+      "clue": "qw-clue-noodle-review",
+      "clues": [
+        "qw-clue-suzhou-a"
+      ]
     },
     {
       "id": "police-lost",
@@ -5359,7 +5567,19 @@
               "hint": "同一只表"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "失物登记电话：**8464 7664**，值班表背面也写了一遍。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_t9_tingsong",
+          "title": "失物登记簿"
         }
+      ],
+      "clues": [
+        "qw-clue-t9-b"
       ]
     },
     {
@@ -5436,9 +5656,21 @@
               "hint": "需要检索"
             }
           ]
+        },
+        {
+          "type": "para",
+          "text": "附件头六个字节：**42 55 44 44 48 41**。"
+        },
+        {
+          "type": "form",
+          "rule": "cipher_hex_qingwu",
+          "title": "附件头"
         }
       ],
-      "clue": "qw-clue-university-donate"
+      "clue": "qw-clue-university-donate",
+      "clues": [
+        "qw-clue-hex-b"
+      ]
     }
   ]
 }
