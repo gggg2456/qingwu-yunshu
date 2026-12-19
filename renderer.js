@@ -342,10 +342,19 @@
       list.appendChild(el('p', { class: 'comments-title', text: '评论' }));
       (block.items || []).forEach(function (item) {
         var avatarSrc = portraitSrc(item.avatar);
-        list.appendChild(el('div', { class: 'comment' }, [
-          avatarSrc ? el('img', { class: 'avatar', src: avatarSrc, alt: '', loading: 'lazy' }) : null,
+        var black = item.tone === 'black';
+        var cls = 'comment' + (item.pinned ? ' pinned' : '');
+        var meta = (item.author || '匿名') + ' · ' + (item.time || '');
+        if (item.ip) meta += ' · IP ' + item.ip;
+        list.appendChild(el('div', { class: cls, 'data-comment-flag': item.flag || '' }, [
+          avatarSrc ? el('img', {
+            class: 'avatar' + (black ? ' avatar-black' : ''), src: avatarSrc, alt: '', loading: 'lazy'
+          }) : null,
           el('div', { class: 'comment-body' }, [
-            el('p', { class: 'comment-meta', text: (item.author || '匿名') + ' · ' + (item.time || '') }),
+            el('p', { class: 'comment-meta' }, [
+              el('span', { text: meta }),
+              item.pinned ? el('span', { class: 'pin', text: '置顶' }) : null
+            ]),
             el('p', { class: 'comment-text', text: item.text || '' })
           ])
         ]));

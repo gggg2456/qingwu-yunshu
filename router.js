@@ -163,6 +163,19 @@
     if (resolved.kind === 'page' && resolved.page.onVisit && resolved.page.onVisit.setFlags) {
       QW.State.setFlags(resolved.page.onVisit.setFlags);
     }
+    if (resolved.kind === 'page') {
+      (resolved.page.blocks || []).forEach(function (block) {
+        if (block && block.type === 'comments') {
+          (block.items || []).forEach(function (item) {
+            if (item && item.flag) {
+              var patch = {};
+              patch[item.flag] = true;
+              QW.State.setFlags(patch);
+            }
+          });
+        }
+      });
+    }
     runEngines(route, resolved);
   }
 

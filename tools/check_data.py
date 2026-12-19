@@ -646,6 +646,58 @@ def check_messages(rules):
     if not missing:
         ok("异常名词化 + 消息/停滞数据结构合法")
 
+
+def check_comments(pages):
+    seen = {}
+    problems = []
+    all_avatars = set()
+    for page in pages:
+        for block in page.get("blocks", []):
+            if block.get("type") != "comments":
+                continue
+            pid = page.get("id")
+            items = block.get("items") or []
+            if block.get("pageId") != pid:
+                problems.append("%s 评论未绑定 pageId" % pid)
+            if not items:
+                problems.append("%s 评论区为空" % pid)
+            texts = tuple((item.get("text") or "").strip() for item in items)
+            if any(not text for text in texts):
+                problems.append("%s 有空白评论" % pid)
+            key = "||".join(texts)
+            if key in seen:
+                problems.append("%s 与 %s 评论完全相同" % (pid, seen[key]))
+            else:
+                seen[key] = pid
+            avatars = [item.get("avatar") or "" for item in items]
+            if any(not a for a in avatars):
+                problems.append("%s 有评论缺少头像" % pid)
+            all_avatars.update(a for a in avatars if a)
+            if len(items) >= 2 and len(set(avatars)) < 2:
+                problems.append("%s 评论头像全部相同" % pid)
+
+    whitelist = {"你身后没人": "forum-neighbor", "老板别回头": "noodle-review"}
+    for page in pages:
+        for block in page.get("blocks", []):
+            if block.get("type") != "comments":
+                continue
+            for item in block.get("items") or []:
+                text = item.get("text") or ""
+                for phrase, only in whitelist.items():
+                    if phrase in text and page.get("id") != only:
+                        problems.append("异常评论「%s」出现在 %s" % (phrase, page.get("id")))
+
+    renderer = open(os.path.join(ROOT, "renderer.js"), encoding="utf-8").read()
+    if "DEFAULT_COMMENT" in renderer or "默认评论" in renderer:
+        problems.append("renderer 仍存在默认评论 fallback")
+
+    if problems:
+        err("评论区问题：%s" % problems[:6])
+    elif len(all_avatars) < 3:
+        err("评论头像种类过少：%d" % len(all_avatars))
+    else:
+        ok("评论绑定页面：%d 页有评论、%d 种头像、无跨页复用" % (len(seen), len(all_avatars)))
+
 def check_docs(rules):
     roadmap = os.path.join(ROOT, "docs", "结局路线图-剧透版.md")
     if os.path.exists(roadmap):
@@ -719,6 +771,7 @@ def main():
         clue_ids = check_clues(clues_doc, pages, rules)
         sites = check_sites(sites_doc, pages)
         check_pages(pages_doc, sites, clue_ids)
+        check_comments(pages)
         check_rules(rules, pages, clue_ids)
         check_reachability(pages, rules)
         check_intro(intro)

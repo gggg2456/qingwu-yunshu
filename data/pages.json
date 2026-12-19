@@ -177,19 +177,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -260,19 +252,11 @@
           "note": "选择会直接推进结局。第一阶段只做结局一。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -344,19 +328,11 @@
           "text": "第一周目结束。二周目与其余结局尚未开放。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -466,19 +442,11 @@
           "text": "系统维护时间：每周三 22:00—23:00。维护期间页面可浏览，登记类业务暂停。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "zhou_yuan"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "zhou_yuan"
+              "label": "公告附件（PDF）",
+              "meta": "政务公开 · 归档"
             }
           ]
         }
@@ -579,19 +547,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "zhou_yuan"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "zhou_yuan"
+              "label": "公告附件（PDF）",
+              "meta": "政务公开 · 归档"
             }
           ]
         }
@@ -698,19 +658,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "zhou_yuan"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "zhou_yuan"
+              "label": "公告附件（PDF）",
+              "meta": "政务公开 · 归档"
             }
           ]
         }
@@ -822,19 +774,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "zhou_yuan"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "zhou_yuan"
+              "label": "公告附件（PDF）",
+              "meta": "政务公开 · 归档"
             }
           ]
         }
@@ -951,19 +895,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_02"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_02"
+              "label": "版务记录",
+              "meta": "论坛 · 只读"
             }
           ]
         }
@@ -1060,17 +996,57 @@
           "items": [
             {
               "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_02"
+              "time": "3 天前",
+              "ip": "青梧镇",
+              "avatar": "villager_03",
+              "text": "周予安最后一条动态停在 5 月 12 日，之后再没上线。"
+            },
+            {
+              "author": "阿禾",
+              "time": "3 天前",
+              "ip": "青梧镇",
+              "avatar": "villager_01",
+              "text": "她不是说去市里开会吗？怎么一点消息都没有。"
+            },
+            {
+              "author": "老井",
+              "time": "2 天前",
+              "ip": "后山",
+              "avatar": "villager_04",
+              "text": "别乱猜，等人回来自己说。"
             },
             {
               "author": "匿名",
+              "time": "2 天前",
+              "ip": "未知",
+              "avatar": "xiaowu_avatar",
+              "text": "她走之前查过归巢礼的名单。"
+            },
+            {
+              "author": "小吴",
               "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_02"
+              "ip": "蒲草巷",
+              "avatar": "noodle_customer_01",
+              "text": "那天她来面馆，坐最里面那张桌子。"
+            },
+            {
+              "author": "陈二",
+              "time": "昨天",
+              "ip": "镇东",
+              "avatar": "villager_02",
+              "text": "派出所去家里问过了，门一直锁着。"
+            },
+            {
+              "author": "南塘",
+              "time": "1 小时前",
+              "ip": "听松洞",
+              "avatar": "song_bo",
+              "text": "你身后没人。",
+              "tone": "black",
+              "flag": "anomaly_comment_black"
             }
-          ]
+          ],
+          "pageId": "forum-neighbor"
         }
       ]
     },
@@ -1149,19 +1125,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_02"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_02"
+              "label": "版务记录",
+              "meta": "论坛 · 只读"
             }
           ]
         }
@@ -1236,19 +1204,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_02"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_02"
+              "label": "版务记录",
+              "meta": "论坛 · 只读"
             }
           ]
         }
@@ -1335,19 +1295,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "qingwu_publish"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "qingwu_publish"
+              "label": "推文备份",
+              "meta": "公众号 · 存档"
             }
           ]
         }
@@ -1423,19 +1375,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "qingwu_publish"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "qingwu_publish"
+              "label": "推文备份",
+              "meta": "公众号 · 存档"
             }
           ]
         }
@@ -1516,19 +1460,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "qingwu_publish"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "qingwu_publish"
+              "label": "推文备份",
+              "meta": "公众号 · 存档"
             }
           ]
         }
@@ -1637,18 +1573,35 @@
           "type": "comments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "qingwu_publish"
+              "author": "青梧镇东村",
+              "time": "3 月 3 日",
+              "ip": "青梧镇",
+              "avatar": "villager_01",
+              "text": "沈医生一路走好。"
+            },
+            {
+              "author": "李素芬",
+              "time": "3 月 3 日",
+              "ip": "镇东",
+              "avatar": "villager_02",
+              "text": "他救过很多人，1963 年那场病也是他自己扛过来的。"
             },
             {
               "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "qingwu_publish"
+              "time": "3 月 4 日",
+              "ip": "未知",
+              "avatar": "xiaowu_avatar",
+              "text": "讣告上的日期，和档案里对不上。"
+            },
+            {
+              "author": "阿禾",
+              "time": "3 月 5 日",
+              "ip": "青梧镇",
+              "avatar": "villager_03",
+              "text": "送别那天，后山的路封了。"
             }
-          ]
+          ],
+          "pageId": "wechat-obituary"
         }
       ],
       "onVisit": {
@@ -1757,19 +1710,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_01"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_01"
+              "label": "景区巡查记录",
+              "meta": "文旅 · 归档"
             }
           ]
         }
@@ -1872,19 +1817,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_01"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_01"
+              "label": "景区巡查记录",
+              "meta": "文旅 · 归档"
             }
           ]
         }
@@ -1971,19 +1908,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_01"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_01"
+              "label": "景区巡查记录",
+              "meta": "文旅 · 归档"
             }
           ]
         }
@@ -2089,19 +2018,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_01"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_01"
+              "label": "景区巡查记录",
+              "meta": "文旅 · 归档"
             }
           ]
         }
@@ -2189,19 +2110,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_04"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_04"
+              "label": "叫号屏截图",
+              "meta": "卫生院 · 门诊"
             }
           ]
         }
@@ -2319,19 +2232,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "villager_04"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "villager_04"
+              "label": "叫号屏截图",
+              "meta": "卫生院 · 门诊"
             }
           ]
         }
@@ -2433,19 +2338,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "cen_officer"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "cen_officer"
+              "label": "接处警登记（复印件）",
+              "meta": "警务室 · 归档"
             }
           ]
         }
@@ -2564,19 +2461,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "cen_officer"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "cen_officer"
+              "label": "接处警登记（复印件）",
+              "meta": "警务室 · 归档"
             }
           ]
         }
@@ -2675,19 +2564,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "noodle_customer_01"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "noodle_customer_02"
+              "label": "商户台账",
+              "meta": "面馆 · 后台"
             }
           ]
         }
@@ -2749,19 +2630,11 @@
           "text": "连续输错三次会锁 IP（本地环境不实现，请放心尝试）。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "noodle_customer_01"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "noodle_customer_02"
+              "label": "商户台账",
+              "meta": "面馆 · 后台"
             }
           ]
         }
@@ -2885,19 +2758,11 @@
           "cite": "日志最后一行 · 手写"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "noodle_customer_01"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "noodle_customer_02"
+              "label": "商户台账",
+              "meta": "面馆 · 后台"
             }
           ]
         }
@@ -3004,19 +2869,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "lin_liang"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "lin_liang"
+              "label": "田野报告附录",
+              "meta": "社会学系 · 存档"
             }
           ]
         }
@@ -3134,19 +2991,11 @@
           ]
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "lin_liang"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "lin_liang"
+              "label": "田野报告附录",
+              "meta": "社会学系 · 存档"
             }
           ]
         }
@@ -3222,19 +3071,11 @@
           "text": "这是本阶段能打开的最深的页面。再往下，没有内容。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "song_bo"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "song_bo"
+              "label": "监控截图",
+              "meta": "未登记 · 只读"
             }
           ]
         }
@@ -3306,19 +3147,11 @@
           "note": "一次选择，两条路。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -3388,19 +3221,11 @@
           "note": "目的地决定结局二或结局三/四。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -3472,19 +3297,11 @@
           "note": "第三项会把坐标发出去；另外两项都留在原地。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -3556,19 +3373,11 @@
           "text": "第二周目 · 结局二已记录。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -3640,19 +3449,11 @@
           "text": "第二周目 · 结局三已记录。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -3724,19 +3525,11 @@
           "text": "第二周目 · 结局四已记录（含挂机默认第二项）。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -3808,19 +3601,11 @@
           "text": "第二周目 · 结局五已记录。坐标页不会再有入口。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "xiaowu_avatar"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "xiaowu_avatar"
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -3891,19 +3676,11 @@
           "text": "彩蛋页 · 本地跳转 #/buddha，不请求任何外部内容。"
         },
         {
-          "type": "comments",
+          "type": "attachments",
           "items": [
             {
-              "author": "南塘",
-              "time": "三天前",
-              "text": "页面还在，但总觉得少了点什么。",
-              "avatar": "qingwu_publish"
-            },
-            {
-              "author": "匿名",
-              "time": "昨天",
-              "text": "你也是顺着一个链接找过来的吧。",
-              "avatar": "qingwu_publish"
+              "label": "推文备份",
+              "meta": "公众号 · 存档"
             }
           ]
         }
@@ -3957,17 +3734,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "值班员",
-              "time": "上周",
-              "text": "补拍的那几页，编号对不上。",
-              "avatar": "villager_03"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -3979,6 +3745,15 @@
               "label": "暴雨黄色预警",
               "to": "meteo-rain",
               "hint": "当前预警"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "页面附件",
+              "meta": "归档"
             }
           ]
         }
@@ -4041,17 +3816,6 @@
             {
               "label": "暴雨黄色预警（附件 2）",
               "meta": "图片 · 本地占位"
-            }
-          ]
-        },
-        {
-          "type": "comments",
-          "items": [
-            {
-              "author": "过路人",
-              "time": "2 小时前",
-              "text": "洞口已经拉了绳子。",
-              "avatar": "villager_03"
             }
           ]
         },
@@ -4126,23 +3890,6 @@
           "tone": "glitch"
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "档案室",
-              "time": "去年",
-              "text": "这页是补拍的，原件已经不在了。",
-              "avatar": "villager_03"
-            },
-            {
-              "author": "匿名",
-              "time": "3 天前",
-              "text": "那天没有下雨。",
-              "avatar": "villager_03"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -4207,17 +3954,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "南塘",
-              "time": "昨天",
-              "text": "末班车最近都没什么人。",
-              "avatar": "villager_03"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -4229,6 +3965,15 @@
               "label": "封路通知",
               "to": "traffic-road",
               "hint": "山区路段"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "页面附件",
+              "meta": "归档"
             }
           ]
         }
@@ -4291,17 +4036,6 @@
             {
               "label": "班车时刻与交接单（附件 2）",
               "meta": "图片 · 本地占位"
-            }
-          ]
-        },
-        {
-          "type": "comments",
-          "items": [
-            {
-              "author": "老乘客",
-              "time": "上周",
-              "text": "那天我在站台等到十一点，车没来。",
-              "avatar": "villager_03"
             }
           ]
         },
@@ -4370,17 +4104,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "护林员",
-              "time": "1 小时前",
-              "text": "今晚别上山。",
-              "avatar": "villager_03"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -4392,6 +4115,15 @@
               "label": "文旅：听松洞",
               "to": "tourism-ting-song",
               "hint": "景点页"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "页面附件",
+              "meta": "归档"
             }
           ]
         }
@@ -4444,17 +4176,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "蒲草巷",
-              "time": "前天",
-              "text": "水压这两天一直不稳。",
-              "avatar": "villager_02"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -4466,6 +4187,15 @@
               "label": "水质公示",
               "to": "water-quality",
               "hint": "季度报告"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "页面附件",
+              "meta": "归档"
             }
           ]
         }
@@ -4519,17 +4249,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "西街",
-              "time": "昨天",
-              "text": "停水那天我在洗菜，水没停。",
-              "avatar": "villager_02"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -4541,6 +4260,15 @@
               "label": "气象：2019-05-12",
               "to": "meteo-history",
               "hint": "同一天"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "页面附件",
+              "meta": "归档"
             }
           ]
         }
@@ -4594,17 +4322,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "匿名",
-              "time": "上周",
-              "text": "凌晨两点采样，谁在场？",
-              "avatar": "villager_02"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -4616,6 +4333,15 @@
               "label": "卫生院：门诊",
               "to": "site:clinic",
               "hint": "相关"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "页面附件",
+              "meta": "归档"
             }
           ]
         }
@@ -4668,17 +4394,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "养殖场",
-              "time": "3 天前",
-              "text": "电表又跳了。",
-              "avatar": "villager_01"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -4690,6 +4405,15 @@
               "label": "电表异常工单",
               "to": "power-meter",
               "hint": "反向读数"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "页面附件",
+              "meta": "归档"
             }
           ]
         }
@@ -4742,17 +4466,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "面馆",
-              "time": "前天",
-              "text": "周二上午没法营业了。",
-              "avatar": "villager_01"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -4764,6 +4477,15 @@
               "label": "气象：预警",
               "to": "meteo-rain",
               "hint": "顺延依据"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "页面附件",
+              "meta": "归档"
             }
           ]
         }
@@ -4821,17 +4543,6 @@
           "caption": "电表异常工单 #2019-0512 · 现场图",
           "note": "示意图，由页面样式绘制。",
           "tone": "glitch"
-        },
-        {
-          "type": "comments",
-          "items": [
-            {
-              "author": "抄表员",
-              "time": "去年",
-              "text": "那块表我到现在还记得。",
-              "avatar": "villager_01"
-            }
-          ]
         },
         {
           "type": "links",
@@ -4912,23 +4623,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "老广播员",
-              "time": "上个月",
-              "text": "那盘带子我亲手装过，不可能是空的。",
-              "avatar": "villager_02"
-            },
-            {
-              "author": "匿名",
-              "time": "前天",
-              "text": "勿播的意思是，播过。",
-              "avatar": "villager_02"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -4997,12 +4691,28 @@
           "type": "comments",
           "items": [
             {
-              "author": "版主",
+              "author": "阿禾",
+              "time": "前天",
+              "ip": "青梧镇",
+              "avatar": "villager_01",
+              "text": "那台旧风扇还在吗？想要。"
+            },
+            {
+              "author": "摊主",
+              "time": "前天",
+              "ip": "蒲草巷",
+              "avatar": "villager_04",
+              "text": "在，晚上来蒲草巷拿。"
+            },
+            {
+              "author": "小林",
               "time": "昨天",
-              "text": "失物帖先别删，有人来问过。",
-              "avatar": "villager_02"
+              "ip": "镇东",
+              "avatar": "villager_03",
+              "text": "失物帖先别删，有人来问过。"
             }
-          ]
+          ],
+          "pageId": "forum-market"
         },
         {
           "type": "links",
@@ -5083,17 +4793,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "匿名",
-              "time": "上周",
-              "text": "这条记录现在还在。",
-              "avatar": "xiaowu_avatar"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -5158,17 +4857,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "维护者",
-              "time": "长期",
-              "text": "仅供记录。",
-              "avatar": "xiaowu_avatar"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -5180,6 +4868,15 @@
               "label": "站务公告",
               "to": "home-siteops",
               "hint": "日志"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "站务记录",
+              "meta": "门户 · 只读"
             }
           ]
         }
@@ -5232,17 +4929,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "南塘",
-              "time": "上周",
-              "text": "登记表最后一栏是空的。",
-              "avatar": "zhou_yuan"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -5254,6 +4940,15 @@
               "label": "窗口人员公示",
               "to": "gov-directory",
               "hint": "档案室借调"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "公告附件（PDF）",
+              "meta": "政务公开 · 归档"
             }
           ]
         }
@@ -5307,17 +5002,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "候诊者",
-              "time": "今天",
-              "text": "等了半小时，一个号都没叫。",
-              "avatar": "villager_04"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -5334,9 +5018,18 @@
         },
         {
           "type": "screen",
-          "label": "门诊叫号",
+          "label": "门诊叫号屏",
           "line": "下一个：你",
           "foot": "屏幕静态显示，没有连接任何系统。"
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "叫号屏截图",
+              "meta": "卫生院 · 门诊"
+            }
+          ]
         }
       ],
       "clue": "qw-clue-clinic-queue"
@@ -5388,17 +5081,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "护林员",
-              "time": "今天",
-              "text": "洞里在刷一层东西。",
-              "avatar": "villager_01"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -5410,6 +5092,15 @@
               "label": "交通：封路",
               "to": "traffic-road",
               "hint": "后山路段"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "景区巡查记录",
+              "meta": "文旅 · 归档"
             }
           ]
         }
@@ -5462,17 +5153,6 @@
           ]
         },
         {
-          "type": "comments",
-          "items": [
-            {
-              "author": "老读者",
-              "time": "上周",
-              "text": "我听过这一版。",
-              "avatar": "qingwu_publish"
-            }
-          ]
-        },
-        {
           "type": "links",
           "items": [
             {
@@ -5484,6 +5164,15 @@
               "label": "论坛：广播归档",
               "to": "forum-broadcast",
               "hint": "磁带"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "推文备份",
+              "meta": "公众号 · 存档"
             }
           ]
         }
@@ -5540,12 +5229,37 @@
           "type": "comments",
           "items": [
             {
+              "author": "老周",
+              "time": "置顶",
+              "ip": "蒲草巷",
+              "avatar": "noodle_customer_02",
+              "text": "老板别回头。",
+              "pinned": true,
+              "flag": "anomaly_comment_pinned"
+            },
+            {
+              "author": "食客A",
+              "time": "2019-05-12",
+              "ip": "青梧镇",
+              "avatar": "noodle_customer_01",
+              "text": "牛肉面还是老味道，汤偏咸。"
+            },
+            {
+              "author": "食客B",
+              "time": "2024-11-02",
+              "ip": "镇东",
+              "avatar": "villager_01",
+              "text": "价格没涨，分量也够。"
+            },
+            {
               "author": "常客",
-              "time": "昨天",
-              "text": "灯还亮着，门没开。",
-              "avatar": "noodle_customer_01"
+              "time": "2026-02-28",
+              "ip": "蒲草巷",
+              "avatar": "noodle_customer_02",
+              "text": "老板娘说老板出门了，半个月没回。"
             }
-          ]
+          ],
+          "pageId": "noodle-review"
         },
         {
           "type": "links",
@@ -5615,12 +5329,21 @@
           "type": "comments",
           "items": [
             {
+              "author": "失主",
+              "time": "3 天前",
+              "ip": "青梧镇",
+              "avatar": "villager_02",
+              "text": "手表是什么牌子？"
+            },
+            {
               "author": "值班民警",
-              "time": "昨天",
-              "text": "没人来认领。",
-              "avatar": "cen_officer"
+              "time": "3 天前",
+              "ip": "警务室",
+              "avatar": "cen_officer",
+              "text": "表背刻了一个「松」字，本人带身份证来领。"
             }
-          ]
+          ],
+          "pageId": "police-lost"
         },
         {
           "type": "links",
@@ -5696,17 +5419,6 @@
             {
               "label": "档案室合作与捐档协议（附件 2）",
               "meta": "图片 · 本地占位"
-            }
-          ]
-        },
-        {
-          "type": "comments",
-          "items": [
-            {
-              "author": "系办",
-              "time": "上月",
-              "text": "协议原件不在系里。",
-              "avatar": "lin_liang"
             }
           ]
         },

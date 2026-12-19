@@ -31,7 +31,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
 DATA = os.path.join(ROOT, "data")
 
-VERSION = "0.5.0"
+VERSION = "0.5.1"
 PHASE = 5
 DATA_FILES = ["sites", "pages", "clues", "rules", "intro", "portraits"]
 JS_FILES = ["state.js", "renderer.js", "search.js", "engine.js", "router.js", "app.js"]
