@@ -1,0 +1,17 @@
+{
+  "group": "P4",
+  "generatedAt": "2026-12-19T09:40:07+0800",
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "P4-18",
+      "title": "五画面按序推进",
+      "ok": true,
+      "detail": "lock→chat→preview→loading→loading"
+    }
+  ]
+}

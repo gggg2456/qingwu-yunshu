@@ -1,0 +1,101 @@
+/* 青梧云枢 · 站点主题
+ * 每个站点一个强调色；body[data-site] 由路由切换。
+ */
+body[data-site="home"]{
+  --accent:#1f6f5c; --accent-2:#2f8a72; --wash:rgba(31,111,92,.07);
+  --ink:#15231e;
+}
+body[data-site="gov"]{
+  --accent:#1b5a8a; --accent-2:#2e7bb0; --wash:rgba(27,90,138,.07);
+  --ink:#132430;
+}
+body[data-site="forum"]{
+  --accent:#7a4a2b; --accent-2:#9a6238; --wash:rgba(122,74,43,.07);
+  --ink:#231b15;
+}
+body[data-site="wechat"]{
+  --accent:#1d7a4f; --accent-2:#2aa874; --wash:rgba(29,122,79,.07);
+  --ink:#15231c;
+}
+body[data-site="tourism"]{
+  --accent:#8a6a1f; --accent-2:#b58a2c; --wash:rgba(138,106,31,.08);
+  --ink:#231f14;
+}
+
+/* 站点在顶栏右下的水印条：域名标签 */
+.sitebar{
+  max-width:var(--max);margin:0 auto;padding:0 24px 8px;
+  display:flex;align-items:center;gap:10px;
+  font-size:11px;color:var(--faint);font-family:var(--mono);letter-spacing:.06em;
+}
+.sitebar .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block}
+.sitebar .tag{
+  border:1px solid var(--line-2);border-radius:10px;padding:0 7px;font-size:10px;color:var(--muted);
+  font-family:var(--sans);letter-spacing:.08em;
+}
+
+/* 政务站：更"公文"的排版 */
+body[data-site="gov"] .page{max-width:880px}
+body[data-site="gov"] .page h1{letter-spacing:.04em}
+
+/* 论坛站：帖子密度更高 */
+body[data-site="forum"] .page{max-width:820px}
+body[data-site="forum"] .page-kicker{color:var(--accent)}
+
+/* 公众号站：手机阅读框 */
+body[data-site="wechat"] .main{display:flex;justify-content:center}
+body[data-site="wechat"] .page{
+  max-width:430px;width:100%;padding:26px 22px 30px;border-radius:20px;
+  border-color:var(--line-2);box-shadow:0 16px 40px rgba(29,122,79,.12);
+}
+body[data-site="wechat"] .page h1{font-size:22px;line-height:1.45}
+body[data-site="wechat"] .page-search{display:none}
+body[data-site="wechat"] .crumbs{display:none}
+
+/* 文旅站：更宽的图册感 */
+body[data-site="tourism"] .page{max-width:900px;background:linear-gradient(180deg,#fdfbf5,#fbf8ef)}
+body[data-site="tourism"] .page h1{font-size:30px}
+body[data-site="tourism"] .blk.lead{font-size:17px;color:#3a3220}
+
+/* 门户首页：站点入口网格更醒目 */
+body[data-site="home"] .linkgrid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+
+/* ---------- 第二阶段新增站点 ---------- */
+
+body[data-site="clinic"]{
+  --accent:#0f6f6a; --accent-2:#2b9089; --wash:rgba(15,111,106,.07);
+  --ink:#102624;
+}
+body[data-site="clinic"] .page{border-top:3px solid var(--accent)}
+
+body[data-site="police"]{
+  --accent:#1c3f6e; --accent-2:#2f5f9c; --wash:rgba(28,63,110,.07);
+  --ink:#101c2b;
+}
+body[data-site="police"] .page{max-width:860px;border-top:3px solid var(--accent)}
+body[data-site="police"] .page-kicker{letter-spacing:.3em}
+
+body[data-site="noodle"]{
+  --accent:#8a4b1f; --accent-2:#a9632f; --wash:rgba(138,75,31,.08);
+  --ink:#2a1d13;
+}
+body[data-site="noodle"] .page{background:linear-gradient(180deg,#fffaf1,#fbf3e4)}
+
+body[data-site="university"]{
+  --accent:#3d4a8a; --accent-2:#5663a8; --wash:rgba(61,74,138,.07);
+  --ink:#171a2b;
+}
+body[data-site="university"] .page h1{letter-spacing:.02em}
+
+body[data-site="hidden"]{
+  --accent:#5f6b66; --accent-2:#7b8781; --wash:rgba(95,107,102,.08);
+  --ink:#1a1f1d;
+  filter:saturate(.55);
+}
+body[data-site="hidden"] .page{border-style:dashed;box-shadow:none}
+
+/* 锁页与结局页在窄屏下的留白 */
+@media (max-width:560px){
+  body[data-site="clinic"] .page,
+  body[data-site="police"] .page{padding:20px 16px 24px}
+}

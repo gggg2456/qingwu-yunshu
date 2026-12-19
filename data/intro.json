@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "screens": [
+    {
+      "screenId": "lock",
+      "headline": "未读消息",
+      "text": [
+        "2019-05-12 23:47",
+        "周予安：别来找我。"
+      ],
+      "buttonText": "打开",
+      "next": "chat",
+      "skipTo": "home",
+      "reducedMotionBehavior": "static",
+      "meta": {
+        "unread": 1,
+        "timestamp": "2019-05-12 23:47",
+        "sender": "周予安"
+      }
+    },
+    {
+      "screenId": "chat",
+      "headline": "聊天记录",
+      "text": [
+        "我到了。青梧镇比网上写的还安静。",
+        "他们说明天是归巢礼。不是表演。",
+        "别来找我。"
+      ],
+      "buttonText": "打开链接",
+      "next": "preview",
+      "skipTo": "home",
+      "reducedMotionBehavior": "static",
+      "link": {
+        "label": "青梧云枢 · 一网通办，一屏知镇"
+      },
+      "footnote": "她最后登录：2019-05-12 23:47",
+      "meta": {
+        "unread": 0,
+        "timestamp": "2019-05-12 23:46",
+        "sender": "周予安"
+      }
+    },
+    {
+      "screenId": "preview",
+      "headline": "链接预览",
+      "text": [
+        "青梧市数字政务门户"
+      ],
+      "buttonText": "打开",
+      "next": "loading",
+      "skipTo": "home",
+      "reducedMotionBehavior": "static",
+      "bullets": [
+        "归巢礼期间道路管制",
+        "山区道路临时维护",
+        "青梧面馆五周年"
+      ],
+      "footnote": "她留给你这个链接。没有别的。",
+      "meta": {
+        "unread": 0,
+        "timestamp": "",
+        "sender": ""
+      }
+    },
+    {
+      "screenId": "loading",
+      "headline": "青梧云枢",
+      "text": [
+        "正在连接青梧云枢"
+      ],
+      "buttonText": "继续",
+      "next": "home",
+      "skipTo": "home",
+      "reducedMotionBehavior": "no-progress",
+      "progress": 87,
+      "holdMs": 2000,
+      "meta": {
+        "unread": 0,
+        "timestamp": "",
+        "sender": ""
+      }
+    },
+    {
+      "screenId": "home",
+      "headline": "正在查询",
+      "text": [
+        "正在查询：周予安 · 青梧镇失联"
+      ],
+      "buttonText": "继续",
+      "next": null,
+      "skipTo": null,
+      "reducedMotionBehavior": "static",
+      "meta": {
+        "unread": 0,
+        "timestamp": "",
+        "sender": ""
+      }
+    }
+  ]
+}

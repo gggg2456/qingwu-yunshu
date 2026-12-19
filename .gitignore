@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 过程文件（不提交）
+.plan-mode/
+*.log
+
+# Release 资产（上传 GitHub Release，不入库）
+*.zip
+
+# 说明：verify-out/ 作为验收证据提交，不做忽略
+
+# 全自动发布补充
+assets/raw-portraits/
+github_token.txt

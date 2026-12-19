@@ -1,0 +1,123 @@
+{
+  "project": "青梧云枢",
+  "version": "0.5.0",
+  "generatedAt": "2026-12-19T09:40:07+0800",
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "P4-18",
+      "title": "五画面按序推进",
+      "ok": true,
+      "detail": "lock→chat→preview→loading→loading"
+    },
+    {
+      "id": "P5-01",
+      "title": "14 站 / 60 页 / 25 线索 / 5 结局 / 1 恐怖",
+      "ok": true,
+      "detail": "{\"sites\": 14, \"pages\": 60, \"clues\": 25, \"endings\": 5, \"horror\": 1}"
+    },
+    {
+      "id": "P5-02",
+      "title": "每站 ≥3 页（隐藏站除外）",
+      "ok": true,
+      "detail": "不足={}"
+    },
+    {
+      "id": "P5-03",
+      "title": "每页元信息 ≥3",
+      "ok": true,
+      "detail": "不足=[]"
+    },
+    {
+      "id": "P5-04",
+      "title": "每页正文 ≥120 字",
+      "ok": true,
+      "detail": "不足=[]"
+    },
+    {
+      "id": "P5-05",
+      "title": "每页评论/附件/图 ≥1",
+      "ok": true,
+      "detail": "缺失=[]"
+    },
+    {
+      "id": "P5-06",
+      "title": "加粗 ≥2 且不含操作词",
+      "ok": true,
+      "detail": "不足=[]；含操作词=[]"
+    },
+    {
+      "id": "P5-07",
+      "title": "关键页自然链接 ≥1",
+      "ok": true,
+      "detail": "缺失=[]"
+    },
+    {
+      "id": "P5-08",
+      "title": "搜索有结果态",
+      "ok": true,
+      "detail": "由 P0-06/P1-12 覆盖"
+    },
+    {
+      "id": "P5-09",
+      "title": "无结果仅「没有找到相关内容」",
+      "ok": true,
+      "detail": "文案存在"
+    },
+    {
+      "id": "P5-10",
+      "title": "异常嵌入正常元素（无独立卡片）",
+      "ok": true,
+      "detail": "异常=11；缺=[]"
+    },
+    {
+      "id": "P5-11",
+      "title": "线索密度 ≤3 / 0 孤儿",
+      "ok": true,
+      "detail": "密度超限=[]；孤儿=[]"
+    },
+    {
+      "id": "P5-12",
+      "title": "松伯仅搜索可达、无导航、无站内返回",
+      "ok": true,
+      "detail": "hidden=True；站内链接=False"
+    },
+    {
+      "id": "P5-13",
+      "title": "视觉异常含 CSS 畸变",
+      "ok": true,
+      "detail": "glitch/skewX 存在"
+    },
+    {
+      "id": "P5-14",
+      "title": "纯文本彩蛋 ≥1",
+      "ok": true,
+      "detail": "文本彩蛋存在"
+    }
+  ],
+  "screenshots": [
+    "01-home.png",
+    "02-gov.png",
+    "03-search.png",
+    "04-board.png",
+    "05-merge.png",
+    "06-ending.png",
+    "07-lin-report.png",
+    "08-ending2.png",
+    "09-ending3.png",
+    "10-ending4.png",
+    "11-ending5.png",
+    "12-songbo.png",
+    "13-offline.png",
+    "14-keyboard.png",
+    "15-reduced-motion.png",
+    "16-no-clueboard.png",
+    "17-404.png",
+    "18-tampered-history.png",
+    "19-ending5-no-return.png"
+  ]
+}

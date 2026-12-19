@@ -1,0 +1,724 @@
+{
+  "version": 6,
+  "phase": 5,
+  "updatedAt": "2026-05-20",
+  "search": {
+    "weights": {
+      "title": 5,
+      "keywords": 3,
+      "body": 1,
+      "site": 1
+    },
+    "aliases": {
+      "归巢": "归巢礼",
+      "面馆": "青梧面馆",
+      "听松": "沈听松",
+      "松伯": "沈听松"
+    },
+    "stopwords": [
+      "的",
+      "了",
+      "在",
+      "吗",
+      "呢",
+      "吧",
+      "是"
+    ],
+    "maxResults": 20
+  },
+  "state": {
+    "searchHistoryLimit": 12,
+    "visitedLimit": 200
+  },
+  "cycle": {
+    "start": 1,
+    "label": "轮次",
+    "max": 2
+  },
+  "flags": {
+    "forum_unlocked": "邻里圈已解锁",
+    "morse_lis": "拿到摩斯 LIS",
+    "morse_ten": "拿到摩斯 TEN",
+    "listen_unlocked": "两段摩斯已合并为 LISTEN",
+    "noodle_admin": "面馆后台已解锁",
+    "shen_record": "调到沈听松病历",
+    "police_file": "调到警务档案",
+    "lin_report": "读到林良报告",
+    "ending_1_reached": "结局一已达成",
+    "ending_2_reached": "结局二已达成",
+    "ending_3_reached": "结局三已达成",
+    "ending_4_reached": "结局四已达成",
+    "ending_5_reached": "结局五已达成",
+    "told_father": "二周目：是否告诉周父",
+    "destination": "二周目：目的地",
+    "coordinate_choice": "坐标页选择",
+    "hidden_unlocked": "隐藏站已放开（只能由唯一恐怖规则设置）",
+    "horror_camera_fired": "模拟摄像头弹窗已出现",
+    "horror_portrait_fired": "遗像眼睛已跟随鼠标",
+    "horror_queue_fired": "卫生院叫号屏已看到",
+    "horror_log_fired": "面馆日志「别回头」已读到",
+    "buddha_decoded": "佛曰彩蛋已解开",
+    "searched_songbo": "搜索过松伯且被拒绝",
+    "intro_done": "开场已看完",
+    "intro_skipped": "开场被跳过",
+    "anomaly_history": "搜索历史被篡改",
+    "anomaly_autofill": "表单自动填充",
+    "anomaly_title": "标题短暂异常",
+    "anomaly_invert": "叫号屏反色",
+    "anomaly_log_tail": "日志尾行",
+    "anomaly_eyes_reset": "遗像瞳孔重置",
+    "anomaly_404": "走到不存在的页面",
+    "anomaly_placeholder": "搜索框被改写",
+    "anomaly_lock_hint": "锁页停留 30 秒",
+    "anomaly_favorites": "收藏夹多出一条",
+    "anomaly_ending": "结局页面异常",
+    "anomaly_progress": "查看过进度",
+    "anomaly_cursor": "光标异常",
+    "anomaly_date": "首页日期短暂异常",
+    "messages_seen": "已读消息",
+    "stall_level": "停滞提示等级"
+  },
+  "reserved": {
+    "puzzle": {
+      "engine": "PuzzleEngine.check",
+      "status": "active",
+      "phase": 3,
+      "note": "谜题判定：规则来自 puzzleRules"
+    },
+    "ending": {
+      "engine": "EndingResolver.resolve",
+      "status": "active",
+      "phase": 3,
+      "note": "五条结局按序求值；结局五在坐标选择前短路"
+    },
+    "horror": {
+      "engine": "HorrorTrigger.fire",
+      "status": "active-simulated",
+      "phase": 3,
+      "note": "唯一一条 horrorRule（search 型）驱动隐藏站；全部为前端模拟，不调用任何真实设备"
+    }
+  },
+  "flagRules": [
+    {
+      "id": "flag_morse_lis",
+      "when": {
+        "cluesAll": [
+          "qw-clue-morse-lis"
+        ]
+      },
+      "setFlags": {
+        "morse_lis": true
+      }
+    },
+    {
+      "id": "flag_morse_ten",
+      "when": {
+        "cluesAll": [
+          "qw-clue-morse-ten"
+        ]
+      },
+      "setFlags": {
+        "morse_ten": true
+      }
+    }
+  ],
+  "puzzleRules": [
+    {
+      "id": "merge_morse",
+      "kind": "merge",
+      "label": "合并 LIS + TEN",
+      "when": {
+        "cluesAll": [
+          "qw-clue-morse-lis",
+          "qw-clue-morse-ten"
+        ]
+      },
+      "success": {
+        "addClue": "qw-clue-listen",
+        "setFlags": {
+          "listen_unlocked": true
+        },
+        "toast": "LIS + TEN = LISTEN",
+        "message": "两段摩斯拼成一个词：LISTEN。它不是词，是面馆后台日志栏要填的口令。"
+      },
+      "failure": {
+        "message": "还缺一段摩斯。洞里那段和讣告末尾那段，先去拿到。"
+      }
+    },
+    {
+      "id": "forum_pass",
+      "kind": "password",
+      "label": "邻里圈通行口令",
+      "when": {},
+      "input": {
+        "fields": [
+          {
+            "name": "password",
+            "label": "通行口令",
+            "type": "password",
+            "placeholder": "四个字母"
+          }
+        ],
+        "answers": {
+          "password": "ZDHC"
+        },
+        "normalize": {
+          "password": "alnum"
+        },
+        "match": "equals",
+        "submit": "验证口令"
+      },
+      "success": {
+        "setFlags": {
+          "forum_unlocked": true
+        },
+        "toast": "邻里圈已解锁",
+        "message": "口令正确：镇东护村会。邻里圈开了。",
+        "navigate": "forum-neighbor"
+      },
+      "failure": {
+        "message": "口令不对。公众号那篇归巢礼推文末尾，压着四个大写字母。"
+      }
+    },
+    {
+      "id": "noodle_admin_login",
+      "kind": "login",
+      "label": "面馆后台登录",
+      "when": {},
+      "input": {
+        "fields": [
+          {
+            "name": "account",
+            "label": "商户账号",
+            "type": "text",
+            "placeholder": "商户号"
+          },
+          {
+            "name": "password",
+            "label": "密码",
+            "type": "password",
+            "placeholder": "八位数字"
+          },
+          {
+            "name": "log",
+            "label": "日志口令",
+            "type": "text",
+            "placeholder": "后台要求的口令"
+          }
+        ],
+        "answers": {
+          "account": "qingwu0512",
+          "password": "20190512",
+          "log": "LISTEN"
+        },
+        "normalize": {
+          "account": "alnum",
+          "password": "digits",
+          "log": "alnum"
+        },
+        "match": "equals",
+        "submit": "登录后台"
+      },
+      "success": {
+        "setFlags": {
+          "noodle_admin": true
+        },
+        "toast": "后台已解锁",
+        "message": "登录成功。后台日志停在 3 月 7 日 23:41。",
+        "navigate": "noodle-admin-log"
+      },
+      "failure": {
+        "message": "账号、密码或日志口令有一个不对。日志口令是两段摩斯拼出来的那个词。"
+      }
+    },
+    {
+      "id": "clinic_record",
+      "kind": "query",
+      "label": "病历查询",
+      "when": {},
+      "input": {
+        "fields": [
+          {
+            "name": "name",
+            "label": "就诊人姓名",
+            "type": "text",
+            "placeholder": "姓名"
+          },
+          {
+            "name": "birth",
+            "label": "出生年月",
+            "type": "text",
+            "placeholder": "如 1958-03-12"
+          }
+        ],
+        "answers": {
+          "name": "沈听松",
+          "birth": "19580312"
+        },
+        "normalize": {
+          "name": "text",
+          "birth": "digits"
+        },
+        "match": {
+          "name": "contains",
+          "birth": "equals"
+        },
+        "submit": "查询病历"
+      },
+      "success": {
+        "setFlags": {
+          "shen_record": true
+        },
+        "addClue": "qw-clue-shen-record",
+        "toast": "查到一条 1963 年的病历",
+        "message": "1963 年，5 岁，白血病。出院结论：未愈离院。",
+        "navigate": "clinic-record"
+      },
+      "failure": {
+        "message": "查不到。姓名和出生年月都要对上——讣告里有生年。"
+      }
+    },
+    {
+      "id": "police_file_query",
+      "kind": "query",
+      "label": "失踪档案调阅",
+      "when": {},
+      "input": {
+        "fields": [
+          {
+            "name": "code",
+            "label": "档案号",
+            "type": "text",
+            "placeholder": "如 QW-SL-0031"
+          }
+        ],
+        "answers": {
+          "code": "QWSL0031"
+        },
+        "normalize": {
+          "code": "alnum"
+        },
+        "match": "equals",
+        "submit": "调阅档案"
+      },
+      "success": {
+        "setFlags": {
+          "police_file": true
+        },
+        "addClue": "qw-clue-police-file",
+        "toast": "调出失踪档案 QW-SL-0031",
+        "message": "2014 年 3 月，7 人同日失踪，结案意见：自行离镇。",
+        "navigate": "police-file"
+      },
+      "failure": {
+        "message": "档案号不对。面馆后台日志末尾有一串编号。"
+      }
+    },
+    {
+      "id": "university_search",
+      "kind": "search",
+      "label": "调研检索",
+      "when": {},
+      "input": {
+        "fields": [
+          {
+            "name": "q",
+            "label": "调研关键词",
+            "type": "search",
+            "placeholder": "输入调研关键词"
+          }
+        ],
+        "answers": {
+          "q": "归巢礼"
+        },
+        "normalize": {
+          "q": "text"
+        },
+        "match": "contains",
+        "submit": "检索"
+      },
+      "success": {
+        "setFlags": {
+          "lin_report": true
+        },
+        "addClue": "qw-clue-lin-report",
+        "toast": "找到林良的田野报告",
+        "message": "林良 2024 年的报告：每 12 年一份名单，名单由平台的返乡登记筛出来。",
+        "navigate": "university-lin-report"
+      },
+      "failure": {
+        "message": "没有匹配的调研。试试那个每年办一次的仪式名字。"
+      }
+    },
+    {
+      "id": "final_choice",
+      "kind": "choice",
+      "label": "最后的选择",
+      "when": {},
+      "options": [
+        {
+          "id": "fight",
+          "label": "去青梧镇，跟他们爆了",
+          "tone": "danger",
+          "message": "你关掉页面，买了最近一班回青梧的车票。"
+        },
+        {
+          "id": "stay",
+          "label": "留在平台里，把页面关掉",
+          "message": "你关掉了页面。雨还在下，但今晚不会有结果。"
+        }
+      ]
+    },
+    {
+      "id": "cycle2_father",
+      "kind": "choice",
+      "label": "要不要告诉周父",
+      "when": {
+        "cycleMin": 2
+      },
+      "options": [
+        {
+          "id": "tell",
+          "label": "告诉他：他儿子还在档案室里",
+          "tone": "danger",
+          "setFlags": {
+            "told_father": true
+          },
+          "message": "你拨通了那个号码。对面很久没有说话。"
+        },
+        {
+          "id": "not-tell",
+          "label": "不告诉他，先去别的地方",
+          "setFlags": {
+            "told_father": false
+          },
+          "clearFlags": [
+            "destination",
+            "coordinate_choice"
+          ],
+          "navigate": "cycle2-destination",
+          "message": "你把号码删掉，订了一张票。"
+        }
+      ]
+    },
+    {
+      "id": "cycle2_destination",
+      "kind": "choice",
+      "label": "二周目：目的地",
+      "when": {
+        "cycleMin": 2,
+        "flagValues": {
+          "told_father": false
+        }
+      },
+      "options": [
+        {
+          "id": "company",
+          "label": "回公司，把这份报告发出去",
+          "setFlags": {
+            "destination": "company"
+          },
+          "clearFlags": [
+            "coordinate_choice"
+          ],
+          "message": "你回到工位，把报告抄送给了所有能抄送的人。"
+        },
+        {
+          "id": "coordinate",
+          "label": "去坐标上的那个地方",
+          "setFlags": {
+            "destination": "coordinate"
+          },
+          "navigate": "cycle2-coordinate",
+          "message": "你把坐标抄在手上，出了门。"
+        }
+      ]
+    },
+    {
+      "id": "cycle2_coordinate",
+      "kind": "choice",
+      "label": "坐标：三选一",
+      "when": {
+        "cycleMin": 2,
+        "flagValues": {
+          "told_father": false,
+          "destination": "coordinate"
+        }
+      },
+      "idleSeconds": 6,
+      "defaultOption": "second",
+      "options": [
+        {
+          "id": "first",
+          "label": "第一项：先看一眼再走",
+          "setFlags": {
+            "coordinate_choice": "first"
+          },
+          "message": "你在原地站了十分钟。"
+        },
+        {
+          "id": "second",
+          "label": "第二项：再等等，等天亮",
+          "setFlags": {
+            "coordinate_choice": "second"
+          },
+          "message": "你没有动。天亮了，雨还在下。"
+        },
+        {
+          "id": "third",
+          "label": "第三项：把坐标发出去",
+          "tone": "danger",
+          "setFlags": {
+            "coordinate_choice": "third"
+          },
+          "message": "你按下了发送。"
+        }
+      ]
+    },
+    {
+      "id": "buddha_reply",
+      "kind": "reply",
+      "label": "公众号回复",
+      "when": {},
+      "input": {
+        "fields": [
+          {
+            "name": "reply",
+            "label": "回复内容",
+            "type": "text",
+            "placeholder": "输入两个字"
+          }
+        ],
+        "answers": {
+          "reply": "佛曰"
+        },
+        "normalize": {
+          "reply": "text"
+        },
+        "match": "equals",
+        "submit": "发送"
+      },
+      "success": {
+        "setFlags": {
+          "buddha_decoded": true
+        },
+        "toast": "自动回复：不可说",
+        "message": "消息已发出。对面回了一个链接。",
+        "navigate": "buddha",
+        "hash": "#/buddha"
+      },
+      "failure": {
+        "message": "公众号没有回应。也许需要一句更短的话。"
+      }
+    }
+  ],
+  "endingRules": [
+    {
+      "id": "ending_1",
+      "title": "夜雨青梧 · 钢铁友谊",
+      "when": {
+        "cycle": 1,
+        "choice": "fight"
+      },
+      "ending": "ending-1",
+      "setFlags": {
+        "ending_1_reached": true
+      },
+      "toast": "结局一：夜雨青梧 · 钢铁友谊"
+    },
+    {
+      "id": "ending_5",
+      "title": "电话那头 · 白发送黑发",
+      "when": {
+        "cycleMin": 2,
+        "flagValues": {
+          "told_father": true
+        }
+      },
+      "ending": "ending-5",
+      "setFlags": {
+        "ending_5_reached": true
+      },
+      "toast": "结局五：电话那头 · 白发送黑发"
+    },
+    {
+      "id": "ending_2",
+      "title": "抄送所有人 · 存档失败",
+      "when": {
+        "cycleMin": 2,
+        "flagValues": {
+          "told_father": false,
+          "destination": "company"
+        }
+      },
+      "ending": "ending-2",
+      "setFlags": {
+        "ending_2_reached": true
+      },
+      "toast": "结局二：抄送所有人 · 存档失败"
+    },
+    {
+      "id": "ending_3",
+      "title": "坐标之外 · 第三项",
+      "when": {
+        "cycleMin": 2,
+        "flagValues": {
+          "told_father": false,
+          "destination": "coordinate",
+          "coordinate_choice": "third"
+        }
+      },
+      "ending": "ending-3",
+      "setFlags": {
+        "ending_3_reached": true
+      },
+      "toast": "结局三：坐标之外 · 第三项"
+    },
+    {
+      "id": "ending_4",
+      "title": "原地等雨 · 第二项",
+      "when": {
+        "cycleMin": 2,
+        "flagsAll": [
+          "coordinate_choice"
+        ],
+        "flagValues": {
+          "told_father": false,
+          "destination": "coordinate"
+        },
+        "flagValuesNot": {
+          "coordinate_choice": "third"
+        }
+      },
+      "ending": "ending-4",
+      "setFlags": {
+        "ending_4_reached": true
+      },
+      "toast": "结局四：原地等雨 · 第二项"
+    }
+  ],
+  "horrorRules": [
+    {
+      "id": "horror_songbo_search",
+      "kind": "search",
+      "label": "松伯的访客",
+      "keywords": [
+        "松伯",
+        "松伯的访客"
+      ],
+      "simulated": true,
+      "prompt": {
+        "title": "青梧云枢请求访问摄像头",
+        "body": "（纯前端模拟）该站点想看一眼你。不会调用任何真实设备，也不会留下任何影像。",
+        "allow": "允许",
+        "deny": "拒绝"
+      },
+      "onPrompt": {
+        "setFlags": {
+          "horror_camera_fired": true
+        }
+      },
+      "success": {
+        "setFlags": {
+          "hidden_unlocked": true
+        },
+        "toast": "隐藏站已放开：松伯的访客",
+        "message": "画面里只有一张空椅子。"
+      },
+      "deny": {
+        "setFlags": {
+          "searched_songbo": true
+        },
+        "toast": "你拒绝了。有些名字不该被搜索。"
+      }
+    }
+  ],
+  "clueRules": [],
+  "anomalyText": {
+    "blacklist": [
+      "点击",
+      "点一下",
+      "输入",
+      "前往",
+      "请",
+      "尝试",
+      "选择",
+      "提交",
+      "返回",
+      "按"
+    ],
+    "items": {
+      "history": "替身名单",
+      "autofill": "qingwu0512",
+      "title": "松伯：别回头",
+      "invert": "青梧井",
+      "log": "你身后没人。听松洞那边也没有。",
+      "eyes": "沈听松",
+      "404": "你走错了。回去。这里不是青梧井。",
+      "placeholder": "它记得你搜过沈听松。",
+      "lock": "这里没有沈听松的档案。",
+      "favorite": "松伯的访客",
+      "ending5": "父亲没有回头"
+    }
+  },
+  "messages": {
+    "characters": [
+      {
+        "id": "zhou_yuan",
+        "name": "周予安",
+        "when": {
+          "flagsAll": [
+            "intro_done"
+          ]
+        },
+        "text": "别来找我。青梧井的水位又涨了。"
+      },
+      {
+        "id": "lin_liang",
+        "name": "林良",
+        "when": {
+          "flagsAll": [
+            "lin_report"
+          ]
+        },
+        "text": "报告里少了一页。听松洞的名单，被人抽走了。"
+      },
+      {
+        "id": "cen_officer",
+        "name": "岑警官",
+        "when": {
+          "flagsAll": [
+            "police_file"
+          ]
+        },
+        "text": "QW-SL-0031 的附件不在档案袋里。"
+      },
+      {
+        "id": "xiaowu",
+        "name": "小吴",
+        "when": {
+          "cluesAll": [
+            "qw-clue-morse-lis"
+          ]
+        },
+        "text": "沈听松以前常来面馆，坐最里面那张桌子。"
+      }
+    ],
+    "maxVisible": 1,
+    "closable": true
+  },
+  "stall": {
+    "thresholds": [
+      30,
+      60,
+      90
+    ],
+    "repeatEvery": 60,
+    "maxRepeats": 3,
+    "texts": [
+      "沈听松的档案还在卫生院。",
+      "听松洞的刻痕和讣告都对得上。",
+      "青梧井、松伯、替身名单，三条线还没接上。"
+    ]
+  }
+}

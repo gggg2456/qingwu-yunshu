@@ -1,0 +1,5732 @@
+{
+  "version": 5,
+  "updatedAt": "2026-05-20",
+  "pages": [
+    {
+      "id": "home-index",
+      "siteId": "home",
+      "title": "青梧市数字政务门户",
+      "subtitle": "一站直达 · 掌上青梧",
+      "path": [
+        "青梧云枢",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "门户",
+        "政务服务",
+        "青梧",
+        "归巢礼",
+        "掌上青梧"
+      ],
+      "updatedAt": "2026-04-02",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "青梧云枢汇集全市政务服务、市民问政、官方发布与文旅资讯。本期新增卫生院、警务室、商户端与大学社会学系四个站点。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "notice",
+          "tone": "info",
+          "text": "2026 年「青梧归巢礼」预约登记通道将于 3 月 21 日 9:00 开放，登记对象与材料清单见《关于“青梧归巢礼”预约登记事项的公告》。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "青梧市政务服务网",
+              "to": "site:gov",
+              "hint": "办事大厅 · 通知公告 · 政务公开"
+            },
+            {
+              "label": "青梧市民论坛",
+              "to": "site:forum",
+              "hint": "邻里圈需要通行口令"
+            },
+            {
+              "label": "青梧发布（公众号）",
+              "to": "site:wechat",
+              "hint": "归巢礼推文 · 讣告"
+            },
+            {
+              "label": "青梧文旅",
+              "to": "site:tourism",
+              "hint": "老城漫步 · 听松洞"
+            },
+            {
+              "label": "青梧镇卫生院",
+              "to": "site:clinic",
+              "hint": "病历查询 · 1963 年"
+            },
+            {
+              "label": "青梧面馆 · 商户端",
+              "to": "site:noodle",
+              "hint": "蒲草巷 12 号 · 后台入口"
+            },
+            {
+              "label": "青梧镇警务室",
+              "to": "site:police",
+              "hint": "失踪档案 QW-SL-0031"
+            },
+            {
+              "label": "青梧大学社会学系",
+              "to": "site:university",
+              "hint": "林良的田野报告"
+            },
+            {
+              "label": "最后的选择（集齐四条线后开启）",
+              "to": "final-choice",
+              "hint": "病历 · 档案 · 报告 · 后台"
+            },
+            {
+              "label": "青梧镇气象站",
+              "to": "site:meteo",
+              "hint": "雨量 · 预警 · 2019"
+            },
+            {
+              "label": "青梧镇交通服务站",
+              "to": "site:traffic",
+              "hint": "班车 · 封路"
+            },
+            {
+              "label": "青梧镇供水所",
+              "to": "site:water",
+              "hint": "停水 · 水质"
+            },
+            {
+              "label": "青梧镇供电所",
+              "to": "site:power",
+              "hint": "停电 · 电表"
+            },
+            {
+              "label": "站务公告与操作日志",
+              "to": "home-siteops",
+              "hint": "审计摘要"
+            },
+            {
+              "label": "关于青梧云枢",
+              "to": "home-about",
+              "hint": "虚构声明"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "站点",
+            "入口地址",
+            "本期状态"
+          ],
+          "rows": [
+            [
+              "政务服务网",
+              "zwfw.qingwu.gov.cn",
+              "开放浏览"
+            ],
+            [
+              "市民论坛",
+              "bbs.qingwu.gov.cn",
+              "部分版块需口令"
+            ],
+            [
+              "青梧发布",
+              "公众号 · 青梧发布",
+              "开放浏览"
+            ],
+            [
+              "青梧文旅",
+              "travel.qingwu.gov.cn",
+              "开放浏览"
+            ],
+            [
+              "卫生院 / 警务室",
+              "qwws / qwpcs.qingwu.gov.cn",
+              "查询需实名"
+            ],
+            [
+              "面馆商户端",
+              "qwmian.guan",
+              "后台需登录"
+            ],
+            [
+              "大学社会学系",
+              "soc.qingwu.edu.cn",
+              "开放检索"
+            ]
+          ]
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "平台版本",
+              "v": "0.2.0 · 谜题链与结局一"
+            },
+            {
+              "k": "数据来源",
+              "v": "本地数据表 sites / pages / clues / rules"
+            },
+            {
+              "k": "运行方式",
+              "v": "纯前端静态页面，无后端接口"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final-choice",
+      "siteId": "home",
+      "title": "最后的选择",
+      "subtitle": "四条线交汇的地方",
+      "keywords": [
+        "选择",
+        "结局",
+        "归巢礼",
+        "名单"
+      ],
+      "path": [
+        "青梧云枢",
+        "最后的选择"
+      ],
+      "searchable": false,
+      "updatedAt": "2026-04-02",
+      "requires": {
+        "flagsAll": [
+          "shen_record",
+          "police_file",
+          "lin_report",
+          "noodle_admin"
+        ],
+        "message": "四条线还没接上：病历、档案、报告、后台，缺一条就打不开这页。",
+        "hintPage": "university-index",
+        "hintLabel": "回到大学社会学系继续查"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "你已经把能查的都查了。每 12 年一份名单，名单由平台的返乡登记筛出来；名单上的人，最后都进了后山。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-02"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "雨从下午开始下。门户首页的公告还挂在最上面，倒计时停在那一行。你手里只有一个选择：关掉页面，还是回青梧。"
+        },
+        {
+          "type": "choice",
+          "rule": "final_choice",
+          "title": "你要怎么做",
+          "note": "选择会直接推进结局。第一阶段只做结局一。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ending-1",
+      "siteId": "home",
+      "title": "夜雨青梧 · 钢铁友谊",
+      "subtitle": "结局一 · 第一周目",
+      "keywords": [
+        "结局一",
+        "夜雨青梧",
+        "钢铁友谊"
+      ],
+      "path": [
+        "青梧云枢",
+        "结局一"
+      ],
+      "searchable": false,
+      "ending": true,
+      "updatedAt": "2026-04-02",
+      "requires": {
+        "flagsAll": [
+          "ending_1_reached"
+        ],
+        "message": "这个结局还没有被走到。",
+        "hintPage": "home-index",
+        "hintLabel": "回到门户首页"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "末班车到青梧镇是凌晨一点。雨没停，站台的灯只亮了一半。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-02"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "你把名单打印出来，一式七份，贴在镇政府、卫生院、警务室、面馆、大学、论坛门口，还有听松洞口。天亮之前，全镇都看见了那些名字。"
+        },
+        {
+          "type": "quote",
+          "text": "后来有人问你怕不怕。你说怕，但更怕明年这份名单上又有新的名字。",
+          "cite": "结局一 · 夜雨青梧"
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "第一周目结束。二周目与其余结局尚未开放。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gov-index",
+      "siteId": "gov",
+      "title": "青梧市政务服务网",
+      "subtitle": "办事大厅 · 政务公开",
+      "path": [
+        "青梧市政务服务网",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "政务服务",
+        "办事大厅",
+        "通知公告",
+        "归巢礼"
+      ],
+      "updatedAt": "2026-03-10",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "本网站为青梧市政务服务管理局对外服务窗口的记录页面，集中发布通知公告、办事指南与政务公开信息。"
+        },
+        {
+          "type": "para",
+          "text": "**归巢礼**的公开信息都会留档，**档案室**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-10"
+            },
+            {
+              "k": "来源",
+              "v": "gov"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "关于“青梧归巢礼”预约登记事项的公告",
+              "to": "gov-notice-homing",
+              "hint": "2026-03-04 · 社会事务科"
+            },
+            {
+              "label": "办事指南：高频事项一览",
+              "to": "gov-service-guide",
+              "hint": "窗口、材料、办理时限"
+            },
+            {
+              "label": "政务公开：窗口人员公示",
+              "to": "gov-directory",
+              "hint": "在岗人员与岗位调整"
+            },
+            {
+              "label": "青梧镇卫生院",
+              "to": "site:clinic",
+              "hint": "归巢礼体检定点医院"
+            },
+            {
+              "label": "档案室开放日",
+              "to": "gov-archive",
+              "hint": "每月最后一个周五"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "事项名称",
+            "责任窗口",
+            "承诺时限"
+          ],
+          "rows": [
+            [
+              "青梧归巢礼登记",
+              "3 号综合窗口",
+              "当场办结"
+            ],
+            [
+              "老年优待证申领",
+              "1 号综合窗口",
+              "3 个工作日"
+            ],
+            [
+              "个体工商户备案变更",
+              "5 号综合窗口",
+              "5 个工作日"
+            ]
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "系统维护时间：每周三 22:00—23:00。维护期间页面可浏览，登记类业务暂停。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "zhou_yuan"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "zhou_yuan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gov-notice-homing",
+      "siteId": "gov",
+      "title": "关于“青梧归巢礼”预约登记事项的公告",
+      "subtitle": "政务公开 · 通知公告",
+      "path": [
+        "青梧市政务服务网",
+        "通知公告",
+        "归巢礼公告"
+      ],
+      "searchable": true,
+      "keywords": [
+        "归巢礼",
+        "预约",
+        "登记",
+        "返乡",
+        "公告"
+      ],
+      "updatedAt": "2026-03-04",
+      "clue": "qw-clue-homing",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "为做好清明返乡人员服务，「青梧归巢礼」预约登记通道将于 2026 年 3 月 21 日开放。现将有关事项公告如下。"
+        },
+        {
+          "type": "para",
+          "text": "**归巢礼**的公开信息都会留档，**档案室**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-04"
+            },
+            {
+              "k": "来源",
+              "v": "gov"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "一、登记对象：户籍在青梧市、2025 年 12 月 31 日前外出、清明期间返乡的居民。二、登记材料：本人身份证、返乡车票或行程记录。三、办理方式：线上预约后到 3 号综合窗口确认。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "预约开放：2026-03-21 09:00 至 2026-03-31 17:00",
+            "现场确认：青梧市政务服务大厅 3 号综合窗口",
+            "礼盒领取：确认后三个工作日内，凭回执在 2 号窗口领取",
+            "体检提示：归巢礼登记人员可在青梧镇卫生院免费体检一次"
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warn",
+          "text": "逾期不再补办。因系统升级导致预约记录缺失的，请携带纸质回执到窗口核对。"
+        },
+        {
+          "type": "quote",
+          "text": "归巢礼是一件小事，但对返乡的人来说，是被记住的意思。",
+          "cite": "市政务服务管理局 · 社会事务科"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "论坛讨论：今年的归巢礼还办吗",
+              "to": "forum-thread-homing",
+              "hint": "市民提问与回应"
+            },
+            {
+              "label": "青梧发布：归巢礼推文",
+              "to": "wechat-article-homing",
+              "hint": "评论区有邻里圈口令"
+            },
+            {
+              "label": "青梧镇卫生院",
+              "to": "site:clinic",
+              "hint": "体检与病历查询"
+            },
+            {
+              "label": "窗口人员公示",
+              "to": "gov-directory",
+              "hint": "周予安的岗位调整"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "zhou_yuan"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "zhou_yuan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gov-service-guide",
+      "siteId": "gov",
+      "title": "办事指南：高频事项一览",
+      "subtitle": "办事大厅 · 指南",
+      "path": [
+        "青梧市政务服务网",
+        "办事大厅",
+        "高频事项"
+      ],
+      "searchable": true,
+      "keywords": [
+        "办事指南",
+        "材料",
+        "窗口",
+        "归巢礼",
+        "备案"
+      ],
+      "updatedAt": "2026-03-08",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "以下为窗口咨询量最高的四个事项。清单只说明材料与流程，不代表真实办理依据。"
+        },
+        {
+          "type": "para",
+          "text": "**归巢礼**的公开信息都会留档，**档案室**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-08"
+            },
+            {
+              "k": "来源",
+              "v": "gov"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "事项",
+            "所需材料",
+            "窗口",
+            "时限"
+          ],
+          "rows": [
+            [
+              "归巢礼登记",
+              "身份证、返乡行程记录",
+              "3 号",
+              "当场办结"
+            ],
+            [
+              "老年优待证",
+              "身份证、居住证明",
+              "1 号",
+              "3 个工作日"
+            ],
+            [
+              "个体工商户备案",
+              "营业执照、场所证明",
+              "5 号",
+              "5 个工作日"
+            ],
+            [
+              "流动人口登记",
+              "身份证、租住合同",
+              "4 号",
+              "当场办结"
+            ]
+          ]
+        },
+        {
+          "type": "form",
+          "title": "在线预约（占位）",
+          "note": "本阶段不提供真实提交功能：表单仅在页面上占位，不会向任何服务器发送数据。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "窗口人员公示",
+              "to": "gov-directory",
+              "hint": "谁在窗口、谁调走了"
+            },
+            {
+              "label": "返回公告",
+              "to": "gov-notice-homing",
+              "hint": "归巢礼登记细则"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "zhou_yuan"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "zhou_yuan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gov-directory",
+      "siteId": "gov",
+      "title": "政务公开：窗口人员公示",
+      "subtitle": "政务公开 · 人员名单",
+      "path": [
+        "青梧市政务服务网",
+        "政务公开",
+        "窗口人员公示"
+      ],
+      "searchable": true,
+      "keywords": [
+        "周予安",
+        "窗口",
+        "人员公示",
+        "档案室",
+        "政务公开"
+      ],
+      "updatedAt": "2026-02-27",
+      "clue": "qw-clue-zhouyuan",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "青梧市政务服务大厅在岗人员及岗位调整情况公示（第三期）。公示内容为历史数据。"
+        },
+        {
+          "type": "para",
+          "text": "**归巢礼**的公开信息都会留档，**档案室**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-02-27"
+            },
+            {
+              "k": "来源",
+              "v": "gov"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "姓名",
+            "岗位",
+            "在岗年限",
+            "备注"
+          ],
+          "rows": [
+            [
+              "周予安",
+              "3 号综合窗口 · 经办人",
+              "7 年",
+              "2025 年 9 月起借调档案室"
+            ],
+            [
+              "李棠",
+              "1 号综合窗口 · 经办人",
+              "4 年",
+              "—"
+            ],
+            [
+              "陈述",
+              "5 号综合窗口 · 复核",
+              "11 年",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "3 号窗口的牌子还挂在原处，工位上的水杯没有收走。",
+          "cite": "公示附件 · 窗口调整说明"
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "借调人员仍可在原窗口接受咨询，但不办理登记业务。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "青梧发布：我在青梧当窗口的第七年",
+              "to": "wechat-article-zhouyuan",
+              "hint": "公众号专访"
+            },
+            {
+              "label": "办事指南",
+              "to": "gov-service-guide",
+              "hint": "窗口与材料"
+            },
+            {
+              "label": "邻里圈里的周予安",
+              "to": "forum-neighbor",
+              "hint": "需要邻里圈口令"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "zhou_yuan"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "zhou_yuan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forum-index",
+      "siteId": "forum",
+      "title": "青梧市民论坛",
+      "subtitle": "市民问政 · 城市日常",
+      "path": [
+        "青梧市民论坛",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "论坛",
+        "市民",
+        "问政",
+        "帖子",
+        "邻里圈"
+      ],
+      "updatedAt": "2026-04-01",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "论坛是青梧市民讨论城市事务的地方。发帖、回帖与审核都是记录流程，不接入真实账号体系。"
+        },
+        {
+          "type": "para",
+          "text": "**邻里圈**的公开信息都会留档，**七个人**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-01"
+            },
+            {
+              "k": "来源",
+              "v": "forum"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warn",
+          "text": "「邻里圈」是镇东片区的加密版块，需要通行口令。口令由片区自行发放。"
+        },
+        {
+          "type": "form",
+          "rule": "forum_pass",
+          "title": "邻里圈通行口令",
+          "note": "四个大写字母。来源不明的话，去公众号翻一翻。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "邻里圈 · 周予安发的帖",
+              "to": "forum-neighbor",
+              "hint": "加密版块 · 需口令"
+            },
+            {
+              "label": "青梧面馆的灯还亮着吗？",
+              "to": "forum-thread-noodle",
+              "hint": "街巷商户 版块"
+            },
+            {
+              "label": "今年的归巢礼还办吗",
+              "to": "forum-thread-homing",
+              "hint": "政务咨询 版块"
+            },
+            {
+              "label": "论坛：村广播旧版归档",
+              "to": "forum-broadcast",
+              "hint": "磁带与归档"
+            },
+            {
+              "label": "论坛：二手集市",
+              "to": "forum-market",
+              "hint": "二手 · 招聘 · 失物"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "版块",
+            "今日帖",
+            "最后回复"
+          ],
+          "rows": [
+            [
+              "政务咨询",
+              "12",
+              "8 分钟前"
+            ],
+            [
+              "街巷商户",
+              "7",
+              "1 小时前"
+            ],
+            [
+              "邻里圈（加密）",
+              "3",
+              "昨天"
+            ]
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_02"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forum-neighbor",
+      "siteId": "forum",
+      "title": "邻里圈：周予安发的帖",
+      "subtitle": "加密版块 · 镇东片区",
+      "keywords": [
+        "周予安",
+        "邻里圈",
+        "口令",
+        "账号"
+      ],
+      "path": [
+        "青梧市民论坛",
+        "邻里圈",
+        "帖子"
+      ],
+      "searchable": false,
+      "updatedAt": "2026-03-12",
+      "clue": "qw-clue-zhouyuan-account",
+      "requires": {
+        "flagsAll": [
+          "forum_unlocked"
+        ],
+        "message": "邻里圈是加密版块，需要通行口令。",
+        "hintPage": "forum-index",
+        "hintLabel": "回论坛首页输入口令"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "楼主 · 周予安：调去档案室之后，我很少上来了。有些东西不放在自己手里，心里不踏实。"
+        },
+        {
+          "type": "para",
+          "text": "**邻里圈**的公开信息都会留档，**七个人**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-12"
+            },
+            {
+              "k": "来源",
+              "v": "forum"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "面馆后台的账号我一直替老板留着，还是那个号，从注册那天就没换过：qingwu0512。日志口令他说只有「听得懂的人」才填得对。"
+        },
+        {
+          "type": "quote",
+          "text": "2 楼 · 蒲草巷口：周哥，你去年也说「今年不办了」。",
+          "cite": "回帖 · 记录"
+        },
+        {
+          "type": "para",
+          "text": "3 楼 · 周予安：办不办不归我管。你们看看后山那排新土，就知道今年又要办。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "面馆商户端 · 后台入口",
+              "to": "noodle-admin",
+              "hint": "账号 qingwu0512"
+            },
+            {
+              "label": "青梧发布：窗口的第七年",
+              "to": "wechat-article-zhouyuan",
+              "hint": "公众号专访"
+            },
+            {
+              "label": "政务公开：人员公示",
+              "to": "gov-directory",
+              "hint": "岗位调整记录"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_02"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forum-thread-noodle",
+      "siteId": "forum",
+      "title": "青梧面馆的灯还亮着吗？",
+      "subtitle": "街巷商户 · 帖子",
+      "path": [
+        "青梧市民论坛",
+        "街巷商户",
+        "帖子"
+      ],
+      "searchable": true,
+      "keywords": [
+        "青梧面馆",
+        "面馆",
+        "老城",
+        "歇业",
+        "灯"
+      ],
+      "updatedAt": "2026-03-09",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "楼主 · 蒲草巷口：上个月路过青梧面馆，卷闸门是拉下来的，门口那张手写告示还在。有人知道老板去哪了吗？"
+        },
+        {
+          "type": "para",
+          "text": "**邻里圈**的公开信息都会留档，**七个人**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-09"
+            },
+            {
+              "k": "来源",
+              "v": "forum"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "我在这家店吃了六年面。老板不爱说话，收碗的时候会问一句「今天还顺利吗」。上周我又去了一次，灯亮着，门没开。"
+        },
+        {
+          "type": "quote",
+          "text": "2 楼 · 匿名：告示上写的日期，比政务网那个公告的日期还晚三天。",
+          "cite": "回帖 · 记录"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "青梧面馆（文旅商户页）",
+              "to": "tourism-noodle",
+              "hint": "营业时间与地址"
+            },
+            {
+              "label": "青梧面馆 · 商户端",
+              "to": "noodle-index",
+              "hint": "商户后台入口"
+            },
+            {
+              "label": "老城漫步路线",
+              "to": "tourism-oldtown",
+              "hint": "蒲草巷在第 3 段"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_02"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forum-thread-homing",
+      "siteId": "forum",
+      "title": "今年的归巢礼还办吗",
+      "subtitle": "政务咨询 · 帖子",
+      "path": [
+        "青梧市民论坛",
+        "政务咨询",
+        "帖子"
+      ],
+      "searchable": true,
+      "keywords": [
+        "归巢礼",
+        "预约",
+        "返乡",
+        "咨询"
+      ],
+      "updatedAt": "2026-03-06",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "楼主 · 南塘：人在外地，清明想回去一趟。归巢礼今年还办吗？在哪儿预约？"
+        },
+        {
+          "type": "para",
+          "text": "**邻里圈**的公开信息都会留档，**七个人**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-06"
+            },
+            {
+              "k": "来源",
+              "v": "forum"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "另外想问一下，去年登记过的记录还在不在系统里。去年窗口的人说，记录会一直留着。"
+        },
+        {
+          "type": "quote",
+          "text": "3 楼 · 版主：公告在政务网通知公告栏，3 月 21 日开放预约。窗口咨询以现场为准。",
+          "cite": "回帖 · 记录"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "政务网公告：归巢礼预约登记",
+              "to": "gov-notice-homing",
+              "hint": "登记对象与材料"
+            },
+            {
+              "label": "青梧发布：归巢礼推文",
+              "to": "wechat-article-homing",
+              "hint": "评论区有口令"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_02"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wechat-index",
+      "siteId": "wechat",
+      "title": "青梧发布",
+      "subtitle": "官方公众号 · 文章列表",
+      "path": [
+        "青梧发布",
+        "文章列表"
+      ],
+      "searchable": false,
+      "keywords": [
+        "公众号",
+        "青梧发布",
+        "文章列表"
+      ],
+      "updatedAt": "2026-04-01",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "这里是列表页：只做导航，不进入全站检索结果。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧发布**的公开信息都会留档，**二十三号**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-01"
+            },
+            {
+              "k": "来源",
+              "v": "wechat"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "form",
+          "rule": "buddha_reply",
+          "title": "公众号会话",
+          "note": "试着回复一句很短的话。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "我在青梧当窗口的第七年",
+              "to": "wechat-article-zhouyuan",
+              "hint": "人物 · 3 月 5 日"
+            },
+            {
+              "label": "归巢礼：今年怎么预约",
+              "to": "wechat-article-homing",
+              "hint": "通知 · 3 月 6 日"
+            },
+            {
+              "label": "讣告：沈听松先生",
+              "to": "wechat-obituary",
+              "hint": "讣告 · 3 月 3 日"
+            },
+            {
+              "label": "旧广播稿：归巢礼",
+              "to": "wechat-broadcast",
+              "hint": "未播稿"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "青梧发布 · 主号：每周一、周四更新",
+            "本页为列表占位，内容仅收录三篇推文"
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "qingwu_publish"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "qingwu_publish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wechat-article-zhouyuan",
+      "siteId": "wechat",
+      "title": "我在青梧当窗口的第七年",
+      "subtitle": "青梧发布 · 人物",
+      "path": [
+        "青梧发布",
+        "人物",
+        "第七年"
+      ],
+      "searchable": true,
+      "keywords": [
+        "周予安",
+        "窗口",
+        "人物",
+        "青梧面馆",
+        "第七年"
+      ],
+      "updatedAt": "2026-03-05",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "周予安在 3 号综合窗口坐了七年。今年 9 月，他借调到档案室，工位还留着。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧发布**的公开信息都会留档，**二十三号**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-05"
+            },
+            {
+              "k": "来源",
+              "v": "wechat"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "采访里他提到两件小事：一是归巢礼的礼盒每年都要重新包一遍；二是下班后常去蒲草巷的青梧面馆，老板会给他留一碗最细的面。"
+        },
+        {
+          "type": "quote",
+          "text": "窗口这活儿没什么大事，都是别人的要紧事。",
+          "cite": "周予安 · 引语"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "政务公开：窗口人员公示",
+              "to": "gov-directory",
+              "hint": "岗位调整记录"
+            },
+            {
+              "label": "论坛：邻里圈",
+              "to": "forum-index",
+              "hint": "他的帖子在加密版块"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "qingwu_publish"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "qingwu_publish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wechat-article-homing",
+      "siteId": "wechat",
+      "title": "归巢礼：今年怎么预约",
+      "subtitle": "青梧发布 · 通知",
+      "path": [
+        "青梧发布",
+        "通知",
+        "归巢礼"
+      ],
+      "searchable": true,
+      "keywords": [
+        "归巢礼",
+        "预约",
+        "公众号",
+        "口令"
+      ],
+      "updatedAt": "2026-03-06",
+      "clue": "qw-clue-forum-pass",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "今年归巢礼仍是线上预约、现场确认。和往年不同的是，今年多了一道「返乡意愿登记」，填完才能约。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧发布**的公开信息都会留档，**二十三号**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-06"
+            },
+            {
+              "k": "来源",
+              "v": "wechat"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "登记表最后有一栏：「近三年是否连续在镇居住」。工作人员说这一栏不用填，系统会自动核。"
+        },
+        {
+          "type": "quote",
+          "text": "评论区置顶：邻里圈口令 ZDHC（镇东护村会）。四个大写字母，别问为什么。",
+          "cite": "青梧发布 · 评论区"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "政务网公告",
+              "to": "gov-notice-homing",
+              "hint": "登记对象与材料"
+            },
+            {
+              "label": "论坛首页",
+              "to": "forum-index",
+              "hint": "邻里圈入口"
+            },
+            {
+              "label": "讣告：沈听松先生",
+              "to": "wechat-obituary",
+              "hint": "同期刊发"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "qingwu_publish"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "qingwu_publish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wechat-obituary",
+      "siteId": "wechat",
+      "title": "讣告：沈听松先生",
+      "subtitle": "青梧发布 · 讣告",
+      "path": [
+        "青梧发布",
+        "讣告",
+        "沈听松"
+      ],
+      "searchable": true,
+      "keywords": [
+        "沈听松",
+        "讣告",
+        "松伯",
+        "生年",
+        "摩斯"
+      ],
+      "updatedAt": "2026-03-03",
+      "clues": [
+        "qw-clue-shen-obituary",
+        "qw-clue-morse-ten"
+      ],
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "青梧镇东村沈听松先生，1958 年 3 月 12 日生，2019 年 5 月 12 日因公殉职，享年 61 岁。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧发布**的公开信息都会留档，**二十三号**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-03"
+            },
+            {
+              "k": "来源",
+              "v": "wechat"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "portrait",
+          "caption": "沈听松 · 遗像",
+          "portrait": "shen_tingsong"
+        },
+        {
+          "type": "para",
+          "text": "沈先生一生务农，晚年独居后山。丧事从简，不设灵堂，不收礼金。"
+        },
+        {
+          "type": "table",
+          "head": [
+            "项目",
+            "内容"
+          ],
+          "rows": [
+            [
+              "出生年月",
+              "1958 年 3 月 12 日"
+            ],
+            [
+              "殉职",
+              "2019 年 5 月 12 日"
+            ],
+            [
+              "安葬",
+              "后山 · 不立碑"
+            ]
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "讣告末尾有一行手写小字，本报未能辨认：- . -."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "卫生院：病历查询",
+              "to": "site:clinic",
+              "hint": "姓名 + 出生年月"
+            },
+            {
+              "label": "文旅：听松洞",
+              "to": "tourism-ting-song",
+              "hint": "洞名就是他"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "qingwu_publish"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "qingwu_publish"
+            }
+          ]
+        }
+      ],
+      "onVisit": {
+        "setFlags": {
+          "horror_portrait_fired": true
+        }
+      }
+    },
+    {
+      "id": "tourism-index",
+      "siteId": "tourism",
+      "title": "青梧文旅",
+      "subtitle": "老城漫步 · 街巷商户",
+      "path": [
+        "青梧文旅",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "文旅",
+        "老城",
+        "漫步",
+        "青梧面馆",
+        "听松洞"
+      ],
+      "updatedAt": "2026-04-01",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "青梧的老城不大，一条主街、七条巷子。文旅站收录了可步行的路线、仍在营业的商户，以及山上的那个洞。"
+        },
+        {
+          "type": "para",
+          "text": "**听松洞**的公开信息都会留档，**后山**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-01"
+            },
+            {
+              "k": "来源",
+              "v": "tourism"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "青梧面馆",
+              "to": "tourism-noodle",
+              "hint": "蒲草巷 12 号 · 营业时间疑问"
+            },
+            {
+              "label": "老城漫步路线",
+              "to": "tourism-oldtown",
+              "hint": "四段步行 · 约 2.4 公里"
+            },
+            {
+              "label": "听松洞",
+              "to": "tourism-ting-song",
+              "hint": "后山 · 洞壁有刻痕"
+            },
+            {
+              "label": "听松洞临时维护",
+              "to": "tourism-weather",
+              "hint": "封洞通知"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "路段",
+            "起点",
+            "建议停留"
+          ],
+          "rows": [
+            [
+              "第 1 段",
+              "南门牌坊",
+              "15 分钟"
+            ],
+            [
+              "第 2 段",
+              "市政务大厅旧址",
+              "20 分钟"
+            ],
+            [
+              "第 3 段",
+              "蒲草巷",
+              "30 分钟"
+            ],
+            [
+              "第 4 段",
+              "后山听松洞",
+              "40 分钟"
+            ]
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_01"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tourism-noodle",
+      "siteId": "tourism",
+      "title": "青梧面馆",
+      "subtitle": "文旅商户 · 蒲草巷 12 号",
+      "path": [
+        "青梧文旅",
+        "街巷商户",
+        "青梧面馆"
+      ],
+      "searchable": true,
+      "keywords": [
+        "青梧面馆",
+        "面馆",
+        "蒲草巷",
+        "营业时间",
+        "告示"
+      ],
+      "updatedAt": "2026-03-02",
+      "clue": "qw-clue-noodle",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "青梧面馆开在蒲草巷 12 号，一间门面，六张桌子。招牌是清汤细面，浇头只有三种。"
+        },
+        {
+          "type": "para",
+          "text": "**听松洞**的公开信息都会留档，**后山**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-02"
+            },
+            {
+              "k": "来源",
+              "v": "tourism"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "项目",
+            "内容"
+          ],
+          "rows": [
+            [
+              "地址",
+              "青梧市老城区蒲草巷 12 号"
+            ],
+            [
+              "营业时间",
+              "06:30 — 14:00（商户页最后一次更新：3 月 2 日）"
+            ],
+            [
+              "人均",
+              "12 元"
+            ],
+            [
+              "状态",
+              "营业中 · 信息待商户确认"
+            ]
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warn",
+          "text": "门口贴有一张手写告示，落款日期为 3 月 7 日，内容未在页面展示。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "论坛：青梧面馆的灯还亮着吗？",
+              "to": "forum-thread-noodle",
+              "hint": "市民讨论"
+            },
+            {
+              "label": "面馆商户端（后台入口）",
+              "to": "noodle-index",
+              "hint": "商户后台"
+            },
+            {
+              "label": "老城漫步路线",
+              "to": "tourism-oldtown",
+              "hint": "蒲草巷在第 3 段"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_01"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tourism-oldtown",
+      "siteId": "tourism",
+      "title": "老城漫步路线",
+      "subtitle": "文旅 · 步行导览",
+      "path": [
+        "青梧文旅",
+        "路线",
+        "老城漫步"
+      ],
+      "searchable": true,
+      "keywords": [
+        "老城",
+        "漫步",
+        "路线",
+        "蒲草巷",
+        "导览"
+      ],
+      "updatedAt": "2026-02-28",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "全程约 2.4 公里，四段路，慢慢走大概一个半小时。建议从南门牌坊进，从后山听松洞出。"
+        },
+        {
+          "type": "para",
+          "text": "**听松洞**的公开信息都会留档，**后山**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-02-28"
+            },
+            {
+              "k": "来源",
+              "v": "tourism"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "南门牌坊 —— 青石阶，两侧是修过的旧墙",
+            "市政务大厅旧址 —— 现为档案库房，不对外开放",
+            "蒲草巷 —— 青梧面馆在此，巷口有棵梧桐",
+            "后山听松洞 —— 洞口刻着年份，洞里没有灯"
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "如果走到蒲草巷，不妨看一眼那家面馆的灯。",
+          "cite": "导览词 · 记录"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "青梧面馆",
+              "to": "tourism-noodle",
+              "hint": "蒲草巷 12 号"
+            },
+            {
+              "label": "听松洞",
+              "to": "tourism-ting-song",
+              "hint": "路线第 4 段"
+            },
+            {
+              "label": "政务网：窗口人员公示",
+              "to": "gov-directory",
+              "hint": "旧址现由档案室使用"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_01"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tourism-ting-song",
+      "siteId": "tourism",
+      "title": "听松洞",
+      "subtitle": "文旅 · 后山景点",
+      "path": [
+        "青梧文旅",
+        "后山",
+        "听松洞"
+      ],
+      "searchable": true,
+      "keywords": [
+        "听松洞",
+        "沈听松",
+        "松伯",
+        "摩斯",
+        "后山"
+      ],
+      "updatedAt": "2026-03-20",
+      "clues": [
+        "qw-clue-morse-lis",
+        "qw-clue-noodle-pass"
+      ],
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "听松洞在后山半腰，洞口朝东。名字来自住在山上的沈听松——镇上人叫他松伯。"
+        },
+        {
+          "type": "para",
+          "text": "**听松洞**的公开信息都会留档，**后山**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-20"
+            },
+            {
+              "k": "来源",
+              "v": "tourism"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "洞里没有灯，走进去十几米就能看到内壁的刻痕。最里面一段是规则的短划和点，像有人照着表一格一格敲上去的。"
+        },
+        {
+          "type": "table",
+          "head": [
+            "位置",
+            "内容"
+          ],
+          "rows": [
+            [
+              "内壁东侧",
+              ".-.. .. ... （摩斯，读作 LIS）"
+            ],
+            [
+              "洞口石面",
+              "2019.05.12 ／ 粉笔补字：面馆开业日"
+            ],
+            [
+              "洞底",
+              "新土，踩得很实"
+            ]
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "松伯每年三月都上山住几天。他说洞里听得见松针落地的声音。",
+          "cite": "护林员 · 引语"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "卫生院：病历查询",
+              "to": "site:clinic",
+              "hint": "查沈听松"
+            },
+            {
+              "label": "青梧面馆 · 商户端",
+              "to": "noodle-index",
+              "hint": "密码与洞口的日期有关"
+            },
+            {
+              "label": "讣告：沈听松先生",
+              "to": "wechat-obituary",
+              "hint": "生年与卒年"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_01"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinic-index",
+      "siteId": "clinic",
+      "title": "青梧镇卫生院",
+      "subtitle": "门诊 · 病历查询",
+      "path": [
+        "青梧镇卫生院",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "卫生院",
+        "病历",
+        "沈听松",
+        "体检",
+        "归巢礼"
+      ],
+      "updatedAt": "2026-03-28",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "青梧镇卫生院承担全镇基本医疗与归巢礼体检。历史病历已电子化，可按姓名与出生年月查询。"
+        },
+        {
+          "type": "para",
+          "text": "**叫号屏**的公开信息都会留档，**1963 年**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-28"
+            },
+            {
+              "k": "来源",
+              "v": "clinic"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "查询需要姓名与出生年月两项匹配。姓名可只填姓与名的一部分，出生年月按档案原样。"
+        },
+        {
+          "type": "screen",
+          "label": "门诊叫号",
+          "line": "下一个：你",
+          "foot": "屏幕静态显示，没有连接任何系统。"
+        },
+        {
+          "type": "form",
+          "rule": "clinic_record",
+          "title": "病历查询",
+          "note": "示例：姓名「沈听松」，出生年月「1958-03-12」。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "讣告：沈听松先生",
+              "to": "wechat-obituary",
+              "hint": "生年在这里"
+            },
+            {
+              "label": "政务网：归巢礼公告",
+              "to": "gov-notice-homing",
+              "hint": "体检对象"
+            },
+            {
+              "label": "门诊叫号屏",
+              "to": "clinic-queue",
+              "hint": "静态屏幕"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_04"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_04"
+            }
+          ]
+        }
+      ],
+      "onVisit": {
+        "setFlags": {
+          "horror_queue_fired": true
+        }
+      }
+    },
+    {
+      "id": "clinic-record",
+      "siteId": "clinic",
+      "title": "病历档案：沈听松（1963）",
+      "subtitle": "卫生院 · 历史病历",
+      "keywords": [
+        "病历",
+        "沈听松",
+        "白血病",
+        "1963"
+      ],
+      "path": [
+        "青梧镇卫生院",
+        "病历",
+        "沈听松"
+      ],
+      "searchable": false,
+      "updatedAt": "1963-11-08",
+      "requires": {
+        "flagsAll": [
+          "shen_record"
+        ],
+        "message": "这份病历需要先在首页完成查询。",
+        "hintPage": "clinic-index",
+        "hintLabel": "回卫生院首页查询"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "住院号 63-0174。患者沈听松，男，5 岁。入院日期 1963 年 9 月 28 日。"
+        },
+        {
+          "type": "para",
+          "text": "**叫号屏**的公开信息都会留档，**1963 年**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "1963-11-08"
+            },
+            {
+              "k": "来源",
+              "v": "clinic"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "项目",
+            "记录"
+          ],
+          "rows": [
+            [
+              "诊断",
+              "急性白血病"
+            ],
+            [
+              "住院天数",
+              "41 天"
+            ],
+            [
+              "出院结论",
+              "未愈离院"
+            ],
+            [
+              "家属签字",
+              "（墨水涂抹，无法辨认）"
+            ],
+            [
+              "备注",
+              "1963 年 11 月 8 日后无复诊记录"
+            ]
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warn",
+          "text": "系统提示：出生于 1958 年的患者，在 1963 年应为 5 岁。与讣告「2019 年因公殉职、享年 61 岁」对得上——但 1963 年之后，这个人没有任何就诊记录。"
+        },
+        {
+          "type": "quote",
+          "text": "档案里没有死亡登记。只写了「未愈离院」。",
+          "cite": "卫生院 · 病案室"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "讣告：沈听松先生",
+              "to": "wechat-obituary",
+              "hint": "对照生卒年"
+            },
+            {
+              "label": "警务室",
+              "to": "site:police",
+              "hint": "查 1963 年之后"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "villager_04"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "villager_04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "police-index",
+      "siteId": "police",
+      "title": "青梧镇警务室",
+      "subtitle": "户籍 · 失踪档案",
+      "path": [
+        "青梧镇警务室",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "警务室",
+        "失踪",
+        "档案",
+        "户籍",
+        "协查"
+      ],
+      "updatedAt": "2026-03-25",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "青梧镇警务室负责户籍、流动人口与协查。历史失踪档案按编号归档，可在本页按档案号调阅。"
+        },
+        {
+          "type": "para",
+          "text": "**失踪档案**的公开信息都会留档，**2019 年**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-25"
+            },
+            {
+              "k": "来源",
+              "v": "police"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "form",
+          "rule": "police_file_query",
+          "title": "失踪档案调阅",
+          "note": "档案号格式：QW-SL-XXXX。编号来源请咨询镇档案室。"
+        },
+        {
+          "type": "table",
+          "head": [
+            "年份",
+            "失踪人数",
+            "结案意见"
+          ],
+          "rows": [
+            [
+              "1990",
+              "6",
+              "自行离镇"
+            ],
+            [
+              "2002",
+              "5",
+              "自行离镇"
+            ],
+            [
+              "2014",
+              "7",
+              "自行离镇"
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "论坛：面馆的灯还亮着吗",
+              "to": "forum-thread-noodle",
+              "hint": "市民讨论"
+            },
+            {
+              "label": "政务网：人员公示",
+              "to": "gov-directory",
+              "hint": "档案室借调记录"
+            },
+            {
+              "label": "失物招领台账",
+              "to": "police-lost",
+              "hint": "一只手表"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "cen_officer"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "cen_officer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "police-file",
+      "siteId": "police",
+      "title": "失踪档案 QW-SL-0031",
+      "subtitle": "警务室 · 历史档案",
+      "keywords": [
+        "失踪",
+        "档案",
+        "QW-SL-0031",
+        "2014"
+      ],
+      "path": [
+        "青梧镇警务室",
+        "失踪档案",
+        "QW-SL-0031"
+      ],
+      "searchable": false,
+      "updatedAt": "2014-04-02",
+      "requires": {
+        "flagsAll": [
+          "police_file"
+        ],
+        "message": "档案需要先在首页输入档案号调阅。",
+        "hintPage": "police-index",
+        "hintLabel": "回警务室首页调阅"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "档案号 QW-SL-0031。立案日期 2014 年 3 月 17 日。失踪 7 人，同日、同村、同一时段。"
+        },
+        {
+          "type": "para",
+          "text": "**失踪档案**的公开信息都会留档，**2019 年**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2014-04-02"
+            },
+            {
+              "k": "来源",
+              "v": "police"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "姓名",
+            "年龄",
+            "备注"
+          ],
+          "rows": [
+            [
+              "沈某",
+              "56",
+              "后山住户"
+            ],
+            [
+              "周某",
+              "31",
+              "外出务工返乡"
+            ],
+            [
+              "林某",
+              "19",
+              "在校学生"
+            ],
+            [
+              "（其余 4 人姓名已做涂黑处理）",
+              "—",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warn",
+          "text": "结案意见：「自行离镇」。附件中有一份名单，与论坛帖、政务通告提到的名字重合。"
+        },
+        {
+          "type": "quote",
+          "text": "2014 年 3 月 17 日 23:40，后山有人看见七个人往听松洞方向走。",
+          "cite": "询问笔录 · 记录"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "论坛：今年的归巢礼还办吗",
+              "to": "forum-thread-homing",
+              "hint": "市民提问"
+            },
+            {
+              "label": "政务公开：人员公示",
+              "to": "gov-directory",
+              "hint": "档案室"
+            },
+            {
+              "label": "大学：林良的调研",
+              "to": "site:university",
+              "hint": "名单的研究者"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "cen_officer"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "cen_officer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noodle-index",
+      "siteId": "noodle",
+      "title": "青梧面馆 · 商户端",
+      "subtitle": "蒲草巷 12 号 · 商户后台",
+      "path": [
+        "青梧面馆",
+        "商户端",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "青梧面馆",
+        "面馆",
+        "商户",
+        "后台",
+        "账号"
+      ],
+      "updatedAt": "2026-03-02",
+      "clue": "qw-clue-noodle-account",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "青梧面馆商户端。这里可以维护营业时间、查看预约，以及进入后台日志。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧面馆**的公开信息都会留档，**蒲草巷**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-02"
+            },
+            {
+              "k": "来源",
+              "v": "noodle"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "项目",
+            "内容"
+          ],
+          "rows": [
+            [
+              "商户号",
+              "qingwu0512"
+            ],
+            [
+              "门店状态",
+              "营业中（自 3 月 7 日起未更新）"
+            ],
+            [
+              "最近预约",
+              "0 单"
+            ]
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "商户后台账号 qingwu0512，请勿外传。日志口令按后台提示填写。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "进入后台登录",
+              "to": "noodle-admin",
+              "hint": "商户号 + 密码 + 日志口令"
+            },
+            {
+              "label": "文旅：青梧面馆",
+              "to": "tourism-noodle",
+              "hint": "游客视角"
+            },
+            {
+              "label": "食客点评（2019—2026）",
+              "to": "noodle-review",
+              "hint": "七年短评"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "noodle_customer_01"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "noodle_customer_02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noodle-admin",
+      "siteId": "noodle",
+      "title": "面馆商户后台 · 登录",
+      "subtitle": "商户端 · 后台入口",
+      "keywords": [
+        "面馆",
+        "后台",
+        "登录",
+        "LISTEN"
+      ],
+      "path": [
+        "青梧面馆",
+        "商户端",
+        "后台登录"
+      ],
+      "searchable": false,
+      "updatedAt": "2026-03-07",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "后台需要三项：商户号、密码、日志口令。日志口令不是密码，是「今天该听的那句话」。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧面馆**的公开信息都会留档，**蒲草巷**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-07"
+            },
+            {
+              "k": "来源",
+              "v": "noodle"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "form",
+          "rule": "noodle_admin_login",
+          "title": "后台登录",
+          "note": "账号在商户页与邻里圈里都出现过；密码是听松洞口的日期；日志口令是两段摩斯拼出来的词。"
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "连续输错三次会锁 IP（本地环境不实现，请放心尝试）。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "noodle_customer_01"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "noodle_customer_02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noodle-admin-log",
+      "siteId": "noodle",
+      "title": "后台日志 · 3 月 7 日 23:41",
+      "subtitle": "商户端 · 只读日志",
+      "keywords": [
+        "后台日志",
+        "林良",
+        "松伯",
+        "警务室"
+      ],
+      "path": [
+        "青梧面馆",
+        "商户端",
+        "后台日志"
+      ],
+      "searchable": false,
+      "updatedAt": "2026-03-07",
+      "clue": "qw-clue-conspiracy",
+      "requires": {
+        "flagsAll": [
+          "noodle_admin"
+        ],
+        "message": "后台日志需要先登录。",
+        "hintPage": "noodle-admin",
+        "hintLabel": "去后台登录"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "23:41 的日志只有三行，没有署名，也没有删除记录。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧面馆**的公开信息都会留档，**蒲草巷**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-07"
+            },
+            {
+              "k": "来源",
+              "v": "noodle"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "林良是大学生 —— 别让他再查了，学校那边我们会打招呼。",
+            "松伯在后山 —— 三月十七之前别让外人上去。",
+            "献祭活人有警务室挡着 —— 档案号 QW-SL-0031，结案意见照抄去年。"
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "字段",
+            "值"
+          ],
+          "rows": [
+            [
+              "操作人",
+              "qingwu0512"
+            ],
+            [
+              "日志口令",
+              "LISTEN"
+            ],
+            [
+              "关联档案",
+              "QW-SL-0031"
+            ],
+            [
+              "下一次",
+              "2026-03-17 23:40"
+            ]
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warn",
+          "text": "「下一次」是 3 月 17 日。距离归巢礼预约开放还有四天。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "警务室：调阅 QW-SL-0031",
+              "to": "police-index",
+              "hint": "档案号在这里"
+            },
+            {
+              "label": "大学社会学系",
+              "to": "university-index",
+              "hint": "林良是谁"
+            },
+            {
+              "label": "门户首页",
+              "to": "site:home",
+              "hint": "回总入口"
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "别回头。",
+          "cite": "日志最后一行 · 手写"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "noodle_customer_01"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "noodle_customer_02"
+            }
+          ]
+        }
+      ],
+      "onVisit": {
+        "setFlags": {
+          "horror_log_fired": true
+        }
+      }
+    },
+    {
+      "id": "university-index",
+      "siteId": "university",
+      "title": "青梧大学社会学系",
+      "subtitle": "田野调研 · 校友档案",
+      "path": [
+        "青梧大学社会学系",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "大学",
+        "社会学",
+        "调研",
+        "林良",
+        "归巢礼"
+      ],
+      "updatedAt": "2026-03-30",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "社会学系长期跟踪青梧镇的返乡仪式。2024 届毕业生林良的田野报告曾获系内奖项，报告全文已归档。"
+        },
+        {
+          "type": "para",
+          "text": "**林良**的公开信息都会留档，**田野报告**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-03-30"
+            },
+            {
+              "k": "来源",
+              "v": "university"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "form",
+          "rule": "university_search",
+          "title": "调研检索",
+          "note": "按调研主题检索归档报告。试试镇上的那个仪式。"
+        },
+        {
+          "type": "table",
+          "head": [
+            "年份",
+            "调研人",
+            "主题"
+          ],
+          "rows": [
+            [
+              "2024",
+              "林良",
+              "归巢礼与替身名单"
+            ],
+            [
+              "2016",
+              "（未归档）",
+              "—"
+            ],
+            [
+              "2008",
+              "（未归档）",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "警务室",
+              "to": "site:police",
+              "hint": "失踪档案"
+            },
+            {
+              "label": "政务网：归巢礼公告",
+              "to": "gov-notice-homing",
+              "hint": "仪式本身"
+            },
+            {
+              "label": "档案室合作与捐档协议",
+              "to": "university-archive",
+              "hint": "2019 年"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "lin_liang"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "lin_liang"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "university-lin-report",
+      "siteId": "university",
+      "title": "林良：归巢礼与替身名单",
+      "subtitle": "社会学系 · 田野报告 2024",
+      "keywords": [
+        "林良",
+        "归巢礼",
+        "替身名单",
+        "报告"
+      ],
+      "path": [
+        "青梧大学社会学系",
+        "归档",
+        "林良报告"
+      ],
+      "searchable": false,
+      "updatedAt": "2024-06-20",
+      "requires": {
+        "flagsAll": [
+          "lin_report"
+        ],
+        "message": "报告需要在首页用调研检索调出来。",
+        "hintPage": "university-index",
+        "hintLabel": "回社会学系检索"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "摘要：青梧镇「归巢礼」每 12 年一轮。每轮之前，会有一份名单；名单上的人，会在三月十七日夜里上山。"
+        },
+        {
+          "type": "para",
+          "text": "**林良**的公开信息都会留档，**田野报告**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2024-06-20"
+            },
+            {
+              "k": "来源",
+              "v": "university"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "轮次",
+            "年份",
+            "名单人数"
+          ],
+          "rows": [
+            [
+              "第 1 轮",
+              "1990",
+              "6"
+            ],
+            [
+              "第 2 轮",
+              "2002",
+              "5"
+            ],
+            [
+              "第 3 轮",
+              "2014",
+              "7"
+            ],
+            [
+              "第 4 轮",
+              "2026",
+              "（进行中）"
+            ]
+          ]
+        },
+        {
+          "type": "para",
+          "text": "名单不是抽签产生的。报告比对了三轮名单与平台返乡登记数据，发现筛选逻辑固定为三条：无近亲同住、无连续社保记录、近三年未离镇。平台把这些条件包装成「返乡意愿登记」的一栏。"
+        },
+        {
+          "type": "quote",
+          "text": "我访谈过的每一个人都说，名单是「自己报上去的」。但系统里没有一次提交记录对应他们的名字。",
+          "cite": "林良 · 报告第 4 章"
+        },
+        {
+          "type": "notice",
+          "tone": "warn",
+          "text": "报告页脚有一行备注：本报告提交后，作者于 2024 年 6 月失联。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "警务档案 QW-SL-0031",
+              "to": "police-file",
+              "hint": "2014 年名单"
+            },
+            {
+              "label": "政务公开：人员公示",
+              "to": "gov-directory",
+              "hint": "平台筛选的执行者"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "lin_liang"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "lin_liang"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hidden-songbo",
+      "siteId": "hidden",
+      "title": "松伯的访客",
+      "subtitle": "该站点没有编号",
+      "path": [
+        "未登记站点",
+        "松伯的访客"
+      ],
+      "searchable": false,
+      "keywords": [
+        "松伯",
+        "沈听松",
+        "访客"
+      ],
+      "updatedAt": "—",
+      "requires": {
+        "flagsAll": [
+          "hidden_unlocked"
+        ],
+        "message": "这个站点没有编号，也没有入口。有些名字不该被搜索。",
+        "hintPage": "home-index",
+        "hintLabel": "回门户首页"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "页面很慢才打开。只有一张照片，和一句话。"
+        },
+        {
+          "type": "para",
+          "text": "**松伯**的公开信息都会留档，**空椅子**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "—"
+            },
+            {
+              "k": "来源",
+              "v": "hidden"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "portrait",
+          "caption": "松伯 · 监控截图",
+          "portrait": "song_bo"
+        },
+        {
+          "type": "quote",
+          "text": "你来了。今年是第几轮？",
+          "cite": "页面上的字"
+        },
+        {
+          "type": "para",
+          "text": "照片下面有一行小字：1990、2002、2014、2026。四个年份，最后一个还没有灰。"
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "这是本阶段能打开的最深的页面。再往下，没有内容。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "song_bo"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "song_bo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cycle2-father",
+      "siteId": "home",
+      "title": "二周目 · 要不要告诉周父",
+      "subtitle": "第 2 轮 · 第一个岔路",
+      "path": [
+        "青梧云枢",
+        "二周目",
+        "周父"
+      ],
+      "searchable": false,
+      "keywords": [
+        "二周目",
+        "周父",
+        "周予安",
+        "选择"
+      ],
+      "updatedAt": "2026-04-18",
+      "requires": {
+        "cycleMin": 2,
+        "message": "二周目还没有开始。先走完结局一。",
+        "hintPage": "home-index",
+        "hintLabel": "回门户首页"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "又是那一夜。你回到了平台，所有页面都还在原处，只有你知道后面会发生什么。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-18"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "周予安的父亲住在镇东。号码写在公示栏最后一行，旁边有人用铅笔描过两遍。"
+        },
+        {
+          "type": "notice",
+          "tone": "warn",
+          "text": "告诉他，路会立刻结束在电话那头；不告诉他，你还要选一个目的地。"
+        },
+        {
+          "type": "choice",
+          "rule": "cycle2_father",
+          "title": "你要不要打这个电话",
+          "note": "一次选择，两条路。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cycle2-destination",
+      "siteId": "home",
+      "title": "二周目 · 目的地",
+      "subtitle": "第 2 轮 · 第二个岔路",
+      "path": [
+        "青梧云枢",
+        "二周目",
+        "目的地"
+      ],
+      "searchable": false,
+      "keywords": [
+        "二周目",
+        "目的地",
+        "结局",
+        "选择"
+      ],
+      "updatedAt": "2026-04-18",
+      "requires": {
+        "cycleMin": 2,
+        "flagValues": {
+          "told_father": false
+        },
+        "message": "这一页需要你先做出「不告诉他」的选择。",
+        "hintPage": "cycle2-father",
+        "hintLabel": "回上一个选择"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "你没有拨那个号码。你订了一张票，现在只剩一个问题：去哪里。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-18"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "回公司，把报告发出去；或者按手里的坐标走。两条路都不会有回头键。"
+        },
+        {
+          "type": "choice",
+          "rule": "cycle2_destination",
+          "title": "你去哪里",
+          "note": "目的地决定结局二或结局三/四。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cycle2-coordinate",
+      "siteId": "home",
+      "title": "二周目 · 坐标",
+      "subtitle": "第 2 轮 · 第三个岔路",
+      "path": [
+        "青梧云枢",
+        "二周目",
+        "坐标"
+      ],
+      "searchable": false,
+      "keywords": [
+        "二周目",
+        "坐标",
+        "选择",
+        "挂机"
+      ],
+      "updatedAt": "2026-04-18",
+      "requires": {
+        "cycleMin": 2,
+        "flagValues": {
+          "told_father": false,
+          "destination": "coordinate"
+        },
+        "message": "这一页需要你先选择「去坐标上的那个地方」。",
+        "hintPage": "cycle2-destination",
+        "hintLabel": "回目的地选择"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "坐标指向镇外一片没有名字的坡地。你到了，雨很小。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-18"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "你站在原地。六秒内不做选择，会自动走向第二项。"
+        },
+        {
+          "type": "choice",
+          "rule": "cycle2_coordinate",
+          "title": "三个选项",
+          "note": "第三项会把坐标发出去；另外两项都留在原地。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ending-2",
+      "siteId": "home",
+      "title": "抄送所有人 · 存档失败",
+      "subtitle": "结局二 · 第二周目",
+      "keywords": [
+        "结局二",
+        "抄送",
+        "公司"
+      ],
+      "path": [
+        "青梧云枢",
+        "结局二"
+      ],
+      "searchable": false,
+      "ending": true,
+      "updatedAt": "2026-04-18",
+      "requires": {
+        "flagsAll": [
+          "ending_2_reached"
+        ],
+        "message": "这个结局还没有被走到。",
+        "hintPage": "home-index",
+        "hintLabel": "回门户首页"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "你回到公司，把报告抄送给了所有能抄送的人：市政务、镇卫生院、警务室、大学、还有论坛的举报邮箱。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-18"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "三天后，报告在各个系统里都变成了「已阅」。第五天，你的账号被停用，理由是「异常登录」。"
+        },
+        {
+          "type": "quote",
+          "text": "存档失败。但邮件已经发出去了，总有人会看见。",
+          "cite": "结局二 · 抄送所有人"
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "第二周目 · 结局二已记录。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ending-3",
+      "siteId": "home",
+      "title": "坐标之外 · 第三项",
+      "subtitle": "结局三 · 第二周目",
+      "keywords": [
+        "结局三",
+        "坐标",
+        "第三项"
+      ],
+      "path": [
+        "青梧云枢",
+        "结局三"
+      ],
+      "searchable": false,
+      "ending": true,
+      "updatedAt": "2026-04-18",
+      "requires": {
+        "flagsAll": [
+          "ending_3_reached"
+        ],
+        "message": "这个结局还没有被走到。",
+        "hintPage": "home-index",
+        "hintLabel": "回门户首页"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "你按下了发送。坐标在几分钟内出现在七个群里，包括镇东护村会的内部群。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-18"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "天亮之前，坡地上来了很多人。有人带着相机，有人带着铁锹。你站在最外面，没有人看你。"
+        },
+        {
+          "type": "quote",
+          "text": "第三项不是逃跑，是把所有人一起叫来。",
+          "cite": "结局三 · 坐标之外"
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "第二周目 · 结局三已记录。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ending-4",
+      "siteId": "home",
+      "title": "原地等雨 · 第二项",
+      "subtitle": "结局四 · 第二周目",
+      "keywords": [
+        "结局四",
+        "原地",
+        "挂机"
+      ],
+      "path": [
+        "青梧云枢",
+        "结局四"
+      ],
+      "searchable": false,
+      "ending": true,
+      "updatedAt": "2026-04-18",
+      "requires": {
+        "flagsAll": [
+          "ending_4_reached"
+        ],
+        "message": "这个结局还没有被走到。",
+        "hintPage": "home-index",
+        "hintLabel": "回门户首页"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "你什么也没做。雨从很小下到很大，又慢慢停下来。天亮了。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-18"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "坡地上什么也没有。你等到中午，才想起来自己根本没吃东西。回程的车上，你睡着了。"
+        },
+        {
+          "type": "quote",
+          "text": "有些结局不是选择，是没选。",
+          "cite": "结局四 · 原地等雨"
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "第二周目 · 结局四已记录（含挂机默认第二项）。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ending-5",
+      "siteId": "home",
+      "title": "电话那头 · 白发送黑发",
+      "subtitle": "结局五 · 第二周目",
+      "keywords": [
+        "结局五",
+        "电话",
+        "周父"
+      ],
+      "path": [
+        "青梧云枢",
+        "结局五"
+      ],
+      "searchable": false,
+      "ending": true,
+      "updatedAt": "2026-04-18",
+      "requires": {
+        "flagsAll": [
+          "ending_5_reached"
+        ],
+        "message": "这个结局还没有被走到。",
+        "hintPage": "home-index",
+        "hintLabel": "回门户首页"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "你告诉了他。电话那头很久没有声音，只有电视里的天气预报。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧镇**的公开信息都会留档，**2019 年 5 月 12 日**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-18"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "para",
+          "text": "他说：我知道了。然后挂了。你后来才知道，他当晚就去了档案室，在门口坐到天亮。"
+        },
+        {
+          "type": "quote",
+          "text": "他连儿子最后一面都没见到。你至少让他知道了。",
+          "cite": "结局五 · 电话那头"
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "第二周目 · 结局五已记录。坐标页不会再有入口。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "xiaowu_avatar"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buddha",
+      "siteId": "wechat",
+      "title": "佛曰",
+      "subtitle": "青梧发布 · 自动回复",
+      "path": [
+        "青梧发布",
+        "自动回复"
+      ],
+      "searchable": false,
+      "keywords": [
+        "佛曰",
+        "彩蛋",
+        "自动回复"
+      ],
+      "updatedAt": "—",
+      "requires": {
+        "flagsAll": [
+          "buddha_decoded"
+        ],
+        "message": "公众号没有这条自动回复。",
+        "hintPage": "wechat-index",
+        "hintLabel": "回公众号首页"
+      },
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "页面是黑的。只有一行字，白得像刚刷上去的漆。"
+        },
+        {
+          "type": "para",
+          "text": "**青梧发布**的公开信息都会留档，**二十三号**之后又补过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "—"
+            },
+            {
+              "k": "来源",
+              "v": "wechat"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "佛曰：不可说。",
+          "cite": "自动回复"
+        },
+        {
+          "type": "para",
+          "text": "你退出去，再点进来，链接已经失效了。像是有人在你身后把门轻轻带上。"
+        },
+        {
+          "type": "notice",
+          "tone": "quiet",
+          "text": "彩蛋页 · 本地跳转 #/buddha，不请求任何外部内容。"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "三天前",
+              "text": "页面还在，但总觉得少了点什么。",
+              "avatar": "qingwu_publish"
+            },
+            {
+              "author": "匿名",
+              "time": "昨天",
+              "text": "你也是顺着一个链接找过来的吧。",
+              "avatar": "qingwu_publish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meteo-index",
+      "siteId": "meteo",
+      "title": "青梧镇气象站",
+      "subtitle": "雨量 · 预警 · 历史记录",
+      "path": [
+        "青梧镇气象站",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "气象",
+        "雨量",
+        "预警",
+        "2019"
+      ],
+      "updatedAt": "2026-05-20",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "气象站每天 **06:00** 与 **18:00** 各发一次观测，历史台账只保留纸质件。"
+        },
+        {
+          "type": "para",
+          "text": "近三年的雨量记录已经电子化，但 **2019 年 5 月** 那几页是后来补拍的。"
+        },
+        {
+          "type": "para",
+          "text": "值班员说，补拍是因为原件受潮，字迹晕开了。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-20"
+            },
+            {
+              "k": "来源",
+              "v": "meteo"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "值班员",
+              "time": "上周",
+              "text": "补拍的那几页，编号对不上。",
+              "avatar": "villager_03"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "历史记录：2019-05-12",
+              "to": "meteo-history",
+              "hint": "手写台账"
+            },
+            {
+              "label": "暴雨黄色预警",
+              "to": "meteo-rain",
+              "hint": "当前预警"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meteo-rain",
+      "siteId": "meteo",
+      "title": "暴雨黄色预警",
+      "subtitle": "预警 · 2026-05-20 16:00",
+      "path": [
+        "青梧镇气象站",
+        "预警"
+      ],
+      "searchable": true,
+      "keywords": [
+        "暴雨",
+        "预警",
+        "交通",
+        "听松洞"
+      ],
+      "updatedAt": "2026-05-20",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "预计未来 6 小时降雨量 **30—50 毫米**，山区道路可能临时封闭。"
+        },
+        {
+          "type": "para",
+          "text": "听松洞路段已列入 **重点巡查**，交通站会在封路前同步班车调整。"
+        },
+        {
+          "type": "para",
+          "text": "预警解除时间以现场雨量为准。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-20"
+            },
+            {
+              "k": "来源",
+              "v": "meteo"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "暴雨黄色预警（附件 1）",
+              "meta": "PDF · 本地占位"
+            },
+            {
+              "label": "暴雨黄色预警（附件 2）",
+              "meta": "图片 · 本地占位"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "过路人",
+              "time": "2 小时前",
+              "text": "洞口已经拉了绳子。",
+              "avatar": "villager_03"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "交通：封路通知",
+              "to": "traffic-road",
+              "hint": "山区路段"
+            },
+            {
+              "label": "返回气象站",
+              "to": "meteo-index",
+              "hint": "首页"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meteo-history",
+      "siteId": "meteo",
+      "title": "历史记录：2019-05-12",
+      "subtitle": "手写台账 · 第 63 页",
+      "path": [
+        "青梧镇气象站",
+        "历史"
+      ],
+      "searchable": true,
+      "keywords": [
+        "2019",
+        "雨量",
+        "台账",
+        "23:47"
+      ],
+      "updatedAt": "2019-05-12",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "第 63 页记录了 **2019 年 5 月 12 日** 的全天雨量，最后一行是夜班补记。"
+        },
+        {
+          "type": "para",
+          "text": "手写栏写着：**23:40—23:55 降雨量 0.0 毫米**，备注「听到水声」。"
+        },
+        {
+          "type": "para",
+          "text": "同一页的页脚有另一支笔留下的日期，比正文晚了两年。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2019-05-12"
+            },
+            {
+              "k": "来源",
+              "v": "meteo"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "caption": "历史记录：2019-05-12 · 现场图",
+          "note": "示意图，由页面样式绘制。",
+          "tone": "glitch"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "档案室",
+              "time": "去年",
+              "text": "这页是补拍的，原件已经不在了。",
+              "avatar": "villager_03"
+            },
+            {
+              "author": "匿名",
+              "time": "3 天前",
+              "text": "那天没有下雨。",
+              "avatar": "villager_03"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "卫生院：叫号屏",
+              "to": "clinic-queue",
+              "hint": "同一天的记录"
+            },
+            {
+              "label": "供水所：停水通知",
+              "to": "water-notice",
+              "hint": "23:30"
+            }
+          ]
+        }
+      ],
+      "clue": "qw-clue-rain-record"
+    },
+    {
+      "id": "traffic-index",
+      "siteId": "traffic",
+      "title": "青梧镇交通服务站",
+      "subtitle": "班车 · 封路 · 台账",
+      "path": [
+        "青梧镇交通服务站",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "交通",
+        "班车",
+        "封路"
+      ],
+      "updatedAt": "2026-05-19",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "镇内两条班线，末班车 **18:40** 从南门发车，节假日加开一班。"
+        },
+        {
+          "type": "para",
+          "text": "封路信息由气象预警触发，**听松洞路段** 是常年第一个封的。"
+        },
+        {
+          "type": "para",
+          "text": "司机交接单不归档到站里，只留在车上。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-19"
+            },
+            {
+              "k": "来源",
+              "v": "traffic"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "昨天",
+              "text": "末班车最近都没什么人。",
+              "avatar": "villager_03"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "班车时刻与台账",
+              "to": "traffic-bus",
+              "hint": "末班车"
+            },
+            {
+              "label": "封路通知",
+              "to": "traffic-road",
+              "hint": "山区路段"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traffic-bus",
+      "siteId": "traffic",
+      "title": "班车时刻与交接单",
+      "subtitle": "台账 · 末班车",
+      "path": [
+        "青梧镇交通服务站",
+        "班车"
+      ],
+      "searchable": true,
+      "keywords": [
+        "班车",
+        "末班车",
+        "交接单",
+        "2019"
+      ],
+      "updatedAt": "2026-05-19",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "末班车 **18:40** 发车，全程 11 公里，途经 **蒲草巷** 与后山路口。"
+        },
+        {
+          "type": "para",
+          "text": "2019 年 5 月 12 日的交接单写着实载 **0 人**，备注却是「七人，后山方向」。"
+        },
+        {
+          "type": "para",
+          "text": "站长说那天司机第二周就辞职了，交接单一直没人认领。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-19"
+            },
+            {
+              "k": "来源",
+              "v": "traffic"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "班车时刻与交接单（附件 1）",
+              "meta": "PDF · 本地占位"
+            },
+            {
+              "label": "班车时刻与交接单（附件 2）",
+              "meta": "图片 · 本地占位"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "老乘客",
+              "time": "上周",
+              "text": "那天我在站台等到十一点，车没来。",
+              "avatar": "villager_03"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "封路通知",
+              "to": "traffic-road",
+              "hint": "后山方向"
+            },
+            {
+              "label": "返程：交通站",
+              "to": "traffic-index",
+              "hint": "首页"
+            }
+          ]
+        }
+      ],
+      "clue": "qw-clue-bus-last"
+    },
+    {
+      "id": "traffic-road",
+      "siteId": "traffic",
+      "title": "封路通知：听松洞路段",
+      "subtitle": "通知 · 山区道路",
+      "path": [
+        "青梧镇交通服务站",
+        "通知"
+      ],
+      "searchable": true,
+      "keywords": [
+        "封路",
+        "听松洞",
+        "暴雨"
+      ],
+      "updatedAt": "2026-05-20",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "因 **暴雨预警**，听松洞路段自今日 18:00 起临时封闭，禁止车辆通行。"
+        },
+        {
+          "type": "para",
+          "text": "步行上山不受限，但洞口有 **值守人员** 登记。"
+        },
+        {
+          "type": "para",
+          "text": "解封时间另行通知，班车改走南线。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-20"
+            },
+            {
+              "k": "来源",
+              "v": "traffic"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "护林员",
+              "time": "1 小时前",
+              "text": "今晚别上山。",
+              "avatar": "villager_03"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "气象：暴雨预警",
+              "to": "meteo-rain",
+              "hint": "预警原文"
+            },
+            {
+              "label": "文旅：听松洞",
+              "to": "tourism-ting-song",
+              "hint": "景点页"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water-index",
+      "siteId": "water",
+      "title": "青梧镇供水所",
+      "subtitle": "停水 · 水质 · 抢修",
+      "path": [
+        "青梧镇供水所",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "供水",
+        "停水",
+        "水质"
+      ],
+      "updatedAt": "2026-05-18",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "全镇供水由 **蒲草巷水厂** 负责，停水通知提前 24 小时发布。"
+        },
+        {
+          "type": "para",
+          "text": "水质公示每季度一次，**2019 年第二季度** 的报告缺了一页。"
+        },
+        {
+          "type": "para",
+          "text": "抢修进度只在站内通知里更新，不单独发短信。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-18"
+            },
+            {
+              "k": "来源",
+              "v": "water"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "蒲草巷",
+              "time": "前天",
+              "text": "水压这两天一直不稳。",
+              "avatar": "villager_02"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "停水通知",
+              "to": "water-notice",
+              "hint": "5 月 12 日"
+            },
+            {
+              "label": "水质公示",
+              "to": "water-quality",
+              "hint": "季度报告"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water-notice",
+      "siteId": "water",
+      "title": "停水通知：5 月 12 日",
+      "subtitle": "通知 · 23:30—05:00",
+      "path": [
+        "青梧镇供水所",
+        "通知"
+      ],
+      "searchable": true,
+      "keywords": [
+        "停水",
+        "通知",
+        "2019",
+        "23:30"
+      ],
+      "updatedAt": "2026-05-18",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "因管网改造，**5 月 12 日 23:30 至次日 05:00** 全镇停水。"
+        },
+        {
+          "type": "para",
+          "text": "通知落款是 2019 年，但今年又原样发了一次，**年份没有改**。"
+        },
+        {
+          "type": "para",
+          "text": "有居民说，那天夜里水龙头一直有水。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-18"
+            },
+            {
+              "k": "来源",
+              "v": "water"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "西街",
+              "time": "昨天",
+              "text": "停水那天我在洗菜，水没停。",
+              "avatar": "villager_02"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "供水所首页",
+              "to": "water-index",
+              "hint": "返回"
+            },
+            {
+              "label": "气象：2019-05-12",
+              "to": "meteo-history",
+              "hint": "同一天"
+            }
+          ]
+        }
+      ],
+      "clue": "qw-clue-water-cut"
+    },
+    {
+      "id": "water-quality",
+      "siteId": "water",
+      "title": "水质公示（2026 年第一季度）",
+      "subtitle": "公示 · 季度报告",
+      "path": [
+        "青梧镇供水所",
+        "公示"
+      ],
+      "searchable": true,
+      "keywords": [
+        "水质",
+        "公示",
+        "检测"
+      ],
+      "updatedAt": "2026-04-02",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "本季度抽检 **12 个点位**，浑浊度与余氯均在限值内。"
+        },
+        {
+          "type": "para",
+          "text": "报告附表里，**蒲草巷水厂** 的采样时间写着凌晨 02:10。"
+        },
+        {
+          "type": "para",
+          "text": "上一季度的报告只有封面，没有内页。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-02"
+            },
+            {
+              "k": "来源",
+              "v": "water"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "匿名",
+              "time": "上周",
+              "text": "凌晨两点采样，谁在场？",
+              "avatar": "villager_02"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "供水所首页",
+              "to": "water-index",
+              "hint": "返回"
+            },
+            {
+              "label": "卫生院：门诊",
+              "to": "site:clinic",
+              "hint": "相关"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power-index",
+      "siteId": "power",
+      "title": "青梧镇供电所",
+      "subtitle": "停电计划 · 电表异常",
+      "path": [
+        "青梧镇供电所",
+        "首页"
+      ],
+      "searchable": true,
+      "keywords": [
+        "电力",
+        "停电",
+        "电表"
+      ],
+      "updatedAt": "2026-05-17",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "本周停电计划涉及 **蒲草巷** 与后山养殖场，每次不超过 4 小时。"
+        },
+        {
+          "type": "para",
+          "text": "电表异常工单需要户号与时间点，**反向读数** 会被单独标注。"
+        },
+        {
+          "type": "para",
+          "text": "后山养殖场的户号在 2019 年后换过一次。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-17"
+            },
+            {
+              "k": "来源",
+              "v": "power"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "养殖场",
+              "time": "3 天前",
+              "text": "电表又跳了。",
+              "avatar": "villager_01"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "停电计划",
+              "to": "power-outage",
+              "hint": "本周"
+            },
+            {
+              "label": "电表异常工单",
+              "to": "power-meter",
+              "hint": "反向读数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power-outage",
+      "siteId": "power",
+      "title": "本周停电计划",
+      "subtitle": "计划 · 蒲草巷 / 后山",
+      "path": [
+        "青梧镇供电所",
+        "计划"
+      ],
+      "searchable": true,
+      "keywords": [
+        "停电",
+        "计划",
+        "后山"
+      ],
+      "updatedAt": "2026-05-17",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "**蒲草巷** 周二 09:00—12:00 检修；后山养殖场周四 14:00—16:00 换表。"
+        },
+        {
+          "type": "para",
+          "text": "换表期间 **冷藏设备** 需要自行准备备用电源。"
+        },
+        {
+          "type": "para",
+          "text": "计划如遇暴雨顺延，不另行通知。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-17"
+            },
+            {
+              "k": "来源",
+              "v": "power"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "面馆",
+              "time": "前天",
+              "text": "周二上午没法营业了。",
+              "avatar": "villager_01"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "供电所首页",
+              "to": "power-index",
+              "hint": "返回"
+            },
+            {
+              "label": "气象：预警",
+              "to": "meteo-rain",
+              "hint": "顺延依据"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power-meter",
+      "siteId": "power",
+      "title": "电表异常工单 #2019-0512",
+      "subtitle": "工单 · 反向读数",
+      "path": [
+        "青梧镇供电所",
+        "工单"
+      ],
+      "searchable": true,
+      "keywords": [
+        "电表",
+        "工单",
+        "2019",
+        "反向"
+      ],
+      "updatedAt": "2019-05-13",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "工单记录：后山养殖场电表在 **2019 年 5 月 12 日 23:41** 出现反向读数，持续 **11 秒**。"
+        },
+        {
+          "type": "para",
+          "text": "处理意见栏写着「设备老化，已复位」，**没有更换记录**。"
+        },
+        {
+          "type": "para",
+          "text": "同一户号在 2019 年 6 月注销，又在一个月后重新开户。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2019-05-13"
+            },
+            {
+              "k": "来源",
+              "v": "power"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "caption": "电表异常工单 #2019-0512 · 现场图",
+          "note": "示意图，由页面样式绘制。",
+          "tone": "glitch"
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "抄表员",
+              "time": "去年",
+              "text": "那块表我到现在还记得。",
+              "avatar": "villager_01"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "供电所首页",
+              "to": "power-index",
+              "hint": "返回"
+            },
+            {
+              "label": "大学：捐档协议",
+              "to": "university-archive",
+              "hint": "同一时期"
+            }
+          ]
+        }
+      ],
+      "clue": "qw-clue-power-meter"
+    },
+    {
+      "id": "forum-broadcast",
+      "siteId": "forum",
+      "title": "村广播旧版归档",
+      "subtitle": "归档 · 第 47 号磁带",
+      "path": [
+        "青梧市民论坛",
+        "归档"
+      ],
+      "searchable": true,
+      "keywords": [
+        "广播",
+        "磁带",
+        "归档",
+        "归巢礼"
+      ],
+      "updatedAt": "2026-05-02",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "村广播的旧磁带在 2020 年统一转存，**第 47 号** 的标签是后贴的。"
+        },
+        {
+          "type": "para",
+          "text": "标签写着「**归巢礼·勿播**」，盒子里却是空的。"
+        },
+        {
+          "type": "para",
+          "text": "转存清单上，这一号的时长栏被划掉了。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-02"
+            },
+            {
+              "k": "来源",
+              "v": "forum"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "村广播旧版归档（附件 1）",
+              "meta": "PDF · 本地占位"
+            },
+            {
+              "label": "村广播旧版归档（附件 2）",
+              "meta": "图片 · 本地占位"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "老广播员",
+              "time": "上个月",
+              "text": "那盘带子我亲手装过，不可能是空的。",
+              "avatar": "villager_02"
+            },
+            {
+              "author": "匿名",
+              "time": "前天",
+              "text": "勿播的意思是，播过。",
+              "avatar": "villager_02"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "论坛首页",
+              "to": "forum-index",
+              "hint": "返回"
+            },
+            {
+              "label": "公众号：旧广播稿",
+              "to": "wechat-broadcast",
+              "hint": "文字版"
+            }
+          ]
+        }
+      ],
+      "clue": "qw-clue-broadcast-tape"
+    },
+    {
+      "id": "forum-market",
+      "siteId": "forum",
+      "title": "二手集市 · 招聘 · 失物",
+      "subtitle": "集市 · 镇东片区",
+      "path": [
+        "青梧市民论坛",
+        "集市"
+      ],
+      "searchable": true,
+      "keywords": [
+        "二手",
+        "招聘",
+        "失物",
+        "手表"
+      ],
+      "updatedAt": "2026-05-19",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "集市置顶三条：**二手** 缝纫机、**招聘** 夜班理货、**失物** 一只女士手表。"
+        },
+        {
+          "type": "para",
+          "text": "手表的描述写着「表停在 **23:47**，表背刻着一个字」。"
+        },
+        {
+          "type": "para",
+          "text": "帖子发布者的账号已经注销，联系方式是空的。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-19"
+            },
+            {
+              "k": "来源",
+              "v": "forum"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "版主",
+              "time": "昨天",
+              "text": "失物帖先别删，有人来问过。",
+              "avatar": "villager_02"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "论坛首页",
+              "to": "forum-index",
+              "hint": "返回"
+            },
+            {
+              "label": "警务室：失物招领",
+              "to": "police-lost",
+              "hint": "同一只表"
+            }
+          ]
+        }
+      ],
+      "clue": "qw-clue-market-watch"
+    },
+    {
+      "id": "home-siteops",
+      "siteId": "home",
+      "title": "站务公告与操作日志",
+      "subtitle": "站务 · 审计",
+      "path": [
+        "青梧云枢",
+        "站务"
+      ],
+      "searchable": true,
+      "keywords": [
+        "站务",
+        "日志",
+        "公告",
+        "23:41"
+      ],
+      "updatedAt": "2026-05-20",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "站务公告记录站点变更、数据迁移与 **操作日志** 摘要。"
+        },
+        {
+          "type": "para",
+          "text": "3 月 7 日 23:41 的一条记录显示，管理员把「归巢礼」公告的发布时间改成了 **2019 年**。"
+        },
+        {
+          "type": "para",
+          "text": "操作人一栏是空的，**审计编号** 也对不上。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-20"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "站务公告与操作日志（附件 1）",
+              "meta": "PDF · 本地占位"
+            },
+            {
+              "label": "站务公告与操作日志（附件 2）",
+              "meta": "图片 · 本地占位"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "匿名",
+              "time": "上周",
+              "text": "这条记录现在还在。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "门户首页",
+              "to": "home-index",
+              "hint": "返回"
+            },
+            {
+              "label": "关于本站",
+              "to": "home-about",
+              "hint": "说明"
+            }
+          ]
+        }
+      ],
+      "clue": "qw-clue-siteops-log"
+    },
+    {
+      "id": "home-about",
+      "siteId": "home",
+      "title": "关于青梧云枢",
+      "subtitle": "说明",
+      "path": [
+        "青梧云枢",
+        "关于"
+      ],
+      "searchable": true,
+      "keywords": [
+        "关于",
+        "说明",
+        "虚构"
+      ],
+      "updatedAt": "2026-05-20",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "**青梧云枢**是青梧市政务信息发布与办事入口，所有站点、人名与档案号均为创作内容。"
+        },
+        {
+          "type": "para",
+          "text": "页面内容来自**本地数据表**，不连接任何真实业务系统，也不申请任何真实权限。"
+        },
+        {
+          "type": "para",
+          "text": "如果你在某个页面看到不该出现的东西，那大概是缓存。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-20"
+            },
+            {
+              "k": "来源",
+              "v": "home"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "维护者",
+              "time": "长期",
+              "text": "仅供记录。",
+              "avatar": "xiaowu_avatar"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "门户首页",
+              "to": "home-index",
+              "hint": "返回"
+            },
+            {
+              "label": "站务公告",
+              "to": "home-siteops",
+              "hint": "日志"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gov-archive",
+      "siteId": "gov",
+      "title": "档案室开放日",
+      "subtitle": "通知 · 每月最后一个周五",
+      "path": [
+        "青梧市政务服务网",
+        "通知"
+      ],
+      "searchable": true,
+      "keywords": [
+        "档案",
+        "开放日",
+        "调阅"
+      ],
+      "updatedAt": "2026-05-06",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "档案室每月 **最后一个周五** 开放，调阅需要提前一天登记。"
+        },
+        {
+          "type": "para",
+          "text": "可调阅范围为 **2014 年以后** 的文书档案，1958—1963 年的病历不在其中。"
+        },
+        {
+          "type": "para",
+          "text": "登记表上要写调阅用途，**用途不明** 的申请会被退回。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-06"
+            },
+            {
+              "k": "来源",
+              "v": "gov"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "南塘",
+              "time": "上周",
+              "text": "登记表最后一栏是空的。",
+              "avatar": "zhou_yuan"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "政务网首页",
+              "to": "gov-index",
+              "hint": "返回"
+            },
+            {
+              "label": "窗口人员公示",
+              "to": "gov-directory",
+              "hint": "档案室借调"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clinic-queue",
+      "siteId": "clinic",
+      "title": "门诊叫号屏",
+      "subtitle": "叫号 · 静态屏幕",
+      "path": [
+        "青梧镇卫生院",
+        "叫号"
+      ],
+      "searchable": true,
+      "keywords": [
+        "叫号",
+        "屏幕",
+        "门诊",
+        "2019"
+      ],
+      "updatedAt": "2026-05-20",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "门诊叫号屏只显示当前号码与下一个号码，**不连接** 任何叫号系统。"
+        },
+        {
+          "type": "para",
+          "text": "屏幕上现在显示 **A-000**，值班护士说这台机器从 **2019 年** 起就没换过号。"
+        },
+        {
+          "type": "para",
+          "text": "屏幕右下角有一行小字，写着「下一个：你」。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-20"
+            },
+            {
+              "k": "来源",
+              "v": "clinic"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "候诊者",
+              "time": "今天",
+              "text": "等了半小时，一个号都没叫。",
+              "avatar": "villager_04"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "卫生院首页",
+              "to": "clinic-index",
+              "hint": "返回"
+            },
+            {
+              "label": "历史病历（需查询）",
+              "to": "clinic-record",
+              "hint": "1963 年"
+            }
+          ]
+        },
+        {
+          "type": "screen",
+          "label": "门诊叫号",
+          "line": "下一个：你",
+          "foot": "屏幕静态显示，没有连接任何系统。"
+        }
+      ],
+      "clue": "qw-clue-clinic-queue"
+    },
+    {
+      "id": "tourism-weather",
+      "siteId": "tourism",
+      "title": "听松洞临时维护通知",
+      "subtitle": "通知 · 后山",
+      "path": [
+        "青梧文旅",
+        "通知"
+      ],
+      "searchable": true,
+      "keywords": [
+        "听松洞",
+        "维护",
+        "封洞"
+      ],
+      "updatedAt": "2026-05-20",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "听松洞内壁 **刻痕保护** 施工，即日起暂停入洞，洞口可停留。"
+        },
+        {
+          "type": "para",
+          "text": "施工方在现场拉了绳子，**没有说明** 恢复日期。"
+        },
+        {
+          "type": "para",
+          "text": "文旅站提醒：雨天路滑，后山路段以交通站通知为准。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-20"
+            },
+            {
+              "k": "来源",
+              "v": "tourism"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "护林员",
+              "time": "今天",
+              "text": "洞里在刷一层东西。",
+              "avatar": "villager_01"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "听松洞",
+              "to": "tourism-ting-song",
+              "hint": "景点页"
+            },
+            {
+              "label": "交通：封路",
+              "to": "traffic-road",
+              "hint": "后山路段"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wechat-broadcast",
+      "siteId": "wechat",
+      "title": "旧广播稿：归巢礼",
+      "subtitle": "青梧发布 · 档案",
+      "path": [
+        "青梧发布",
+        "档案"
+      ],
+      "searchable": true,
+      "keywords": [
+        "广播稿",
+        "归巢礼",
+        "档案"
+      ],
+      "updatedAt": "2026-04-28",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "公众号翻出一份旧广播稿，开头是「**各位村民**，今晚的归巢礼照常举行」。"
+        },
+        {
+          "type": "para",
+          "text": "稿子的第三段被整段划掉，**只剩标点**。"
+        },
+        {
+          "type": "para",
+          "text": "编辑在文末留了一句：「此稿未播。」"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-04-28"
+            },
+            {
+              "k": "来源",
+              "v": "wechat"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "老读者",
+              "time": "上周",
+              "text": "我听过这一版。",
+              "avatar": "qingwu_publish"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "公众号首页",
+              "to": "wechat-index",
+              "hint": "返回"
+            },
+            {
+              "label": "论坛：广播归档",
+              "to": "forum-broadcast",
+              "hint": "磁带"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noodle-review",
+      "siteId": "noodle",
+      "title": "食客点评（2019—2026）",
+      "subtitle": "点评 · 商户页",
+      "path": [
+        "青梧面馆 · 商户端",
+        "点评"
+      ],
+      "searchable": true,
+      "keywords": [
+        "点评",
+        "面馆",
+        "2019",
+        "七个人"
+      ],
+      "updatedAt": "2026-05-18",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "点评区保留了七年来的短评，最早一条是 **2019 年 5 月**。"
+        },
+        {
+          "type": "para",
+          "text": "有一条评论写：「老板说，面要等 **七个人** 到齐才下锅。」账号已注销。"
+        },
+        {
+          "type": "para",
+          "text": "最新一条只有三个字：**别回头**。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-18"
+            },
+            {
+              "k": "来源",
+              "v": "noodle"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "常客",
+              "time": "昨天",
+              "text": "灯还亮着，门没开。",
+              "avatar": "noodle_customer_01"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "面馆商户端",
+              "to": "noodle-index",
+              "hint": "返回"
+            },
+            {
+              "label": "文旅：面馆",
+              "to": "tourism-noodle",
+              "hint": "游客视角"
+            }
+          ]
+        }
+      ],
+      "clue": "qw-clue-noodle-review"
+    },
+    {
+      "id": "police-lost",
+      "siteId": "police",
+      "title": "失物招领台账",
+      "subtitle": "台账 · 2026",
+      "path": [
+        "青梧镇警务室",
+        "失物"
+      ],
+      "searchable": true,
+      "keywords": [
+        "失物",
+        "招领",
+        "手表"
+      ],
+      "updatedAt": "2026-05-19",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "失物招领按月登记，本月收到 **三件**：雨伞、钥匙、一只手表。"
+        },
+        {
+          "type": "para",
+          "text": "手表的登记栏写着「表停 23:47，表背刻字」，**认领人** 一栏空着。"
+        },
+        {
+          "type": "para",
+          "text": "值班民警说，这只表和 2019 年那份失踪档案「放在同一个抽屉」。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-19"
+            },
+            {
+              "k": "来源",
+              "v": "police"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "值班民警",
+              "time": "昨天",
+              "text": "没人来认领。",
+              "avatar": "cen_officer"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "警务室首页",
+              "to": "police-index",
+              "hint": "返回"
+            },
+            {
+              "label": "论坛：失物帖",
+              "to": "forum-market",
+              "hint": "同一只表"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "university-archive",
+      "siteId": "university",
+      "title": "档案室合作与捐档协议",
+      "subtitle": "合作 · 2019",
+      "path": [
+        "青梧大学社会学系",
+        "合作"
+      ],
+      "searchable": true,
+      "keywords": [
+        "档案",
+        "捐赠",
+        "2019",
+        "台账"
+      ],
+      "updatedAt": "2026-05-10",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "社会学系与镇档案室合作整理 **返乡登记原始台账**，协议签于 2019 年 6 月。"
+        },
+        {
+          "type": "para",
+          "text": "捐赠条件是 **12 年内不得公开**，协议编号以 QW 开头。"
+        },
+        {
+          "type": "para",
+          "text": "附件里有一页移交清单，签字人一栏被裁掉了。"
+        },
+        {
+          "type": "meta",
+          "items": [
+            {
+              "k": "更新于",
+              "v": "2026-05-10"
+            },
+            {
+              "k": "来源",
+              "v": "university"
+            },
+            {
+              "k": "状态",
+              "v": "已归档"
+            }
+          ]
+        },
+        {
+          "type": "attachments",
+          "items": [
+            {
+              "label": "档案室合作与捐档协议（附件 1）",
+              "meta": "PDF · 本地占位"
+            },
+            {
+              "label": "档案室合作与捐档协议（附件 2）",
+              "meta": "图片 · 本地占位"
+            }
+          ]
+        },
+        {
+          "type": "comments",
+          "items": [
+            {
+              "author": "系办",
+              "time": "上月",
+              "text": "协议原件不在系里。",
+              "avatar": "lin_liang"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "社会学系首页",
+              "to": "university-index",
+              "hint": "返回"
+            },
+            {
+              "label": "林良报告",
+              "to": "university-lin-report",
+              "hint": "需要检索"
+            }
+          ]
+        }
+      ],
+      "clue": "qw-clue-university-donate"
+    }
+  ]
+}

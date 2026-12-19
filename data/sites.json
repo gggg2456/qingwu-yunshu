@@ -1,0 +1,161 @@
+{
+  "version": 5,
+  "updatedAt": "2026-05-20",
+  "sites": [
+    {
+      "id": "home",
+      "name": "青梧云枢",
+      "shortName": "门户",
+      "urlLabel": "portal.qingwu.gov.cn",
+      "theme": "home",
+      "layout": "desktop",
+      "homePage": "home-index",
+      "navOrder": 1,
+      "blurb": "全市政务服务总入口"
+    },
+    {
+      "id": "gov",
+      "name": "青梧市政务服务网",
+      "shortName": "政务",
+      "urlLabel": "zwfw.qingwu.gov.cn",
+      "theme": "gov",
+      "layout": "desktop",
+      "homePage": "gov-index",
+      "navOrder": 2,
+      "blurb": "办事、公开、公告"
+    },
+    {
+      "id": "forum",
+      "name": "青梧市民论坛",
+      "shortName": "论坛",
+      "urlLabel": "bbs.qingwu.gov.cn",
+      "theme": "forum",
+      "layout": "desktop",
+      "homePage": "forum-index",
+      "navOrder": 3,
+      "blurb": "市民发帖与讨论"
+    },
+    {
+      "id": "wechat",
+      "name": "青梧发布",
+      "shortName": "公众号",
+      "urlLabel": "公众号 · 青梧发布",
+      "theme": "wechat",
+      "layout": "mobile",
+      "homePage": "wechat-index",
+      "navOrder": 4,
+      "blurb": "官方公众号推文"
+    },
+    {
+      "id": "tourism",
+      "name": "青梧文旅",
+      "shortName": "文旅",
+      "urlLabel": "travel.qingwu.gov.cn",
+      "theme": "tourism",
+      "layout": "desktop",
+      "homePage": "tourism-index",
+      "navOrder": 5,
+      "blurb": "老街、面馆与山上的洞"
+    },
+    {
+      "id": "clinic",
+      "name": "青梧镇卫生院",
+      "shortName": "卫生院",
+      "urlLabel": "qwws.qingwu.gov.cn",
+      "theme": "clinic",
+      "layout": "desktop",
+      "homePage": "clinic-index",
+      "navOrder": 6,
+      "blurb": "门诊、病历查询与死亡登记"
+    },
+    {
+      "id": "police",
+      "name": "青梧镇警务室",
+      "shortName": "警务",
+      "urlLabel": "qwpcs.qingwu.gov.cn",
+      "theme": "police",
+      "layout": "desktop",
+      "homePage": "police-index",
+      "navOrder": 7,
+      "blurb": "户籍、失踪档案与协查"
+    },
+    {
+      "id": "noodle",
+      "name": "青梧面馆 · 商户端",
+      "shortName": "面馆",
+      "urlLabel": "qwmian.guan",
+      "theme": "noodle",
+      "layout": "desktop",
+      "homePage": "noodle-index",
+      "navOrder": 8,
+      "blurb": "蒲草巷 12 号 · 后台入口"
+    },
+    {
+      "id": "university",
+      "name": "青梧大学社会学系",
+      "shortName": "大学",
+      "urlLabel": "soc.qingwu.edu.cn",
+      "theme": "university",
+      "layout": "desktop",
+      "homePage": "university-index",
+      "navOrder": 9,
+      "blurb": "田野调研与校友档案"
+    },
+    {
+      "id": "hidden",
+      "name": "未登记站点",
+      "shortName": "???",
+      "urlLabel": "—",
+      "theme": "hidden",
+      "layout": "desktop",
+      "homePage": "hidden-songbo",
+      "navOrder": 99,
+      "hidden": true,
+      "blurb": "没有编号的页面"
+    },
+    {
+      "id": "meteo",
+      "name": "青梧镇气象站",
+      "shortName": "气象",
+      "urlLabel": "qwqx.qingwu.gov.cn",
+      "theme": "meteo",
+      "layout": "desktop",
+      "homePage": "meteo-index",
+      "navOrder": 10,
+      "blurb": "雨量、预警与历史记录"
+    },
+    {
+      "id": "traffic",
+      "name": "青梧镇交通服务站",
+      "shortName": "交通",
+      "urlLabel": "qwjt.qingwu.gov.cn",
+      "theme": "traffic",
+      "layout": "desktop",
+      "homePage": "traffic-index",
+      "navOrder": 11,
+      "blurb": "班车、封路与末班车"
+    },
+    {
+      "id": "water",
+      "name": "青梧镇供水所",
+      "shortName": "供水",
+      "urlLabel": "qwsg.qingwu.gov.cn",
+      "theme": "water",
+      "layout": "desktop",
+      "homePage": "water-index",
+      "navOrder": 12,
+      "blurb": "停水通知与水质公示"
+    },
+    {
+      "id": "power",
+      "name": "青梧镇供电所",
+      "shortName": "电力",
+      "urlLabel": "qwgd.qingwu.gov.cn",
+      "theme": "power",
+      "layout": "desktop",
+      "homePage": "power-index",
+      "navOrder": 13,
+      "blurb": "停电计划与电表异常"
+    }
+  ]
+}

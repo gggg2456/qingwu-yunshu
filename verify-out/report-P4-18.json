@@ -1,0 +1,8 @@
+{
+  "id": "P4-18",
+  "name": "五画面按序推进",
+  "result": "PASS",
+  "detail": "lock→chat→preview→loading→loading",
+  "generatedAt": "2026-12-19T09:40:07+0800",
+  "note": "单独运行，非全量套件内；原始输出见 verify-out/p4-18.log"
+}

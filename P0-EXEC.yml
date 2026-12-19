@@ -1,0 +1,106 @@
+version: 1
+summary: { total: 102, passed: 17, failed: 0, skipped: 85 }
+note: "v0.5 验收快照（2026-12-19 人像按 ID 接入后）。check_data 全过、dist 指纹 2e22cd03…；13 个 ID（villager_02 用 villager_03 兜底）；浏览器项仍受 headless Edge 限制标 SKIPPED，未虚报。"
+checks:
+  - {id: P0-01, name: "骨架文件齐全", result: PASS, evidence: "tools/check_data.py --files"}
+  - {id: P0-02, name: "数据/规则/指纹/文档校验", result: PASS, evidence: "tools/check_data.py → RESULT PASS"}
+  - {id: P0-03, name: "静态资源与 MIME", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-04, name: "首页启动/目标条/预填", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-05, name: "五站点跳转与返回", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-06, name: "三关键词有结果", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-07, name: "搜索结果可跳转", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-08, name: "搜索记录写入状态", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-09, name: "刷新/重启后状态保留", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-10, name: "clues 写入但无 UI / 重置", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-11, name: "四接口被调用且无线索板", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-12, name: "无外链/越权/跨域", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-13, name: "内容来自 pages.json", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-14, name: "桌面/手机无横向溢出", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-15, name: "主流程无 console 错误", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P0-16, name: "file:// 源码降级", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-01, name: "规模与规则数", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-02, name: "公开页链接可达性", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-03, name: "门禁全部拦截且无操作指引", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-04, name: "邻里圈口令", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-05, name: "两段摩斯线索可分别获得", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-06, name: "面馆 LISTEN 直输通过", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-07, name: "卫生院病历", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-08, name: "警务档案", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-09, name: "林良报告", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-10, name: "结局一", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-11, name: "刷新/重启持久化", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-12, name: "五关键词有结果", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P1-13, name: "恐怖默认不触发/无外链", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-01, name: "规模与规则数", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-02, name: "结局一 → 二周目", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-03, name: "结局二", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-04, name: "结局三", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-05, name: "结局四", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-06, name: "结局五 + 坐标页不可达", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-07, name: "松伯隐藏站可达", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-08, name: "placeholder 异常", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-09, name: "模拟弹窗非全屏/无声音", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-10, name: "遗像瞳孔跟随", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-11, name: "佛曰 → #/buddha", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-12, name: "搜索历史异常", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-13, name: "边界", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P2-14, name: "刷新后旗标保留", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-01, name: "规模冻结", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-02, name: "file:// 离线包", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-03, name: "dist 指纹一致", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-04, name: "键盘：搜索/登录", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-05, name: "语义 label/alert/live", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-06, name: "reduced-motion 瞳孔", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-07, name: "390px 触控 ≥44", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-08, name: "对比度 ≥4.5", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-09, name: "弹窗焦点锁", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-10, name: "线索板/旧提示移除", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-11, name: "文档齐全", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P3-12, name: "全量回归", result: SKIPPED, evidence: "未跑：全量套件挂起"}
+  - {id: P4-01, name: "源码 0 处线索板", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-02, name: "LISTEN 直输/LIS 拒绝", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-03, name: "clues 写入无渲染", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-04, name: "收藏夹仅 title/hash", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-05, name: "隐藏站自动收藏", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-06, name: "404 文案", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-07, name: "历史篡改", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-08, name: "10 秒自动填充", result: SKIPPED, evidence: "未跑：单条会话挂起"}
+  - {id: P4-09, name: "标题短暂异常", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-10, name: "叫号屏反色", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-11, name: "日志尾行", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-12, name: "瞳孔重置", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-13, name: "placeholder 改写", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-14, name: "锁页 30 秒灰字", result: SKIPPED, evidence: "未跑：单条会话挂起"}
+  - {id: P4-15, name: "结局 2–5 无返回", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-16, name: "结局五文案/cycle", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-17, name: "reduced-motion 自动填充", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-18, name: "五画面按序推进", result: PASS, evidence: "verify.py --only P4-18 → lock→chat→preview→loading"}
+  - {id: P4-19, name: "跳过开场", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-20, name: "锁屏文案", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-21, name: "聊天三句+链接", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-22, name: "链接预览", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-23, name: "加载 87%/2 秒", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-24, name: "首页目标条/预填/日期", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-25, name: "reduced-motion 日期", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-26, name: "开场 0 剧透词", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-27, name: "跳过保留目标条/预填", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-28, name: "进度指示器", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-29, name: "异常页光标", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-30, name: "松伯允许/拒绝不对称", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-31, name: "进度一行状态", result: SKIPPED, evidence: "未跑：浏览器分段挂起"}
+  - {id: P4-32, name: "check_data 新断言", result: SKIPPED, evidence: "未跑：组件检查未执行"}
+  - {id: P5-01, name: "14 站/60 页/25 线索/5 结局/1 恐怖", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-02, name: "每站 ≥3 页", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-03, name: "每页元信息 ≥3", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-04, name: "每页正文 ≥120", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-05, name: "每页评论/附件/图 ≥1", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-06, name: "加粗 ≥2 且无操作词", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-07, name: "关键页自然链接 ≥1", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-08, name: "搜索有结果态", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-09, name: "无结果仅一句文案", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-10, name: "异常嵌入正常元素", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-11, name: "线索密度/0 孤儿", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-12, name: "松伯仅搜索可达", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-13, name: "CSS 视觉畸变", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-14, name: "纯文本彩蛋", result: PASS, evidence: "verify-out/report-P5.json"}
+  - {id: P5-15, name: "P0–P5 全量 102", result: SKIPPED, evidence: "未跑：全量套件挂起"}

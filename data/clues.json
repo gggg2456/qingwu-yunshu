@@ -1,0 +1,281 @@
+{
+  "version": 5,
+  "updatedAt": "2026-04-02",
+  "clues": [
+    {
+      "id": "qw-clue-homing",
+      "title": "归巢礼登记细则",
+      "text": "归巢礼的预约登记与礼盒领取分开办理：先在 3 号窗口确认，再凭回执到 2 号窗口领取。公告写着「逾期不再补办」，但没说记录保留多久。",
+      "sourcePageId": "gov-notice-homing",
+      "tags": [
+        "公告",
+        "归巢礼",
+        "窗口"
+      ]
+    },
+    {
+      "id": "qw-clue-zhouyuan",
+      "title": "周予安的工位",
+      "text": "周予安在 3 号窗口坐了七年，2025 年 9 月起借调档案室。公示附件写着：工位上的水杯没有收走，窗口牌子还挂着。",
+      "sourcePageId": "gov-directory",
+      "tags": [
+        "人员",
+        "档案室",
+        "窗口"
+      ]
+    },
+    {
+      "id": "qw-clue-noodle",
+      "title": "面馆门口的手写告示",
+      "text": "青梧面馆页面最后一次更新是 3 月 2 日，门口那张手写告示落款却是 3 月 7 日。比公告晚三天。",
+      "sourcePageId": "tourism-noodle",
+      "tags": [
+        "面馆",
+        "告示",
+        "日期"
+      ]
+    },
+    {
+      "id": "qw-clue-zhouyuan-account",
+      "title": "周予安的平台账号",
+      "text": "邻里圈帖子里留着联系方式：青梧云枢平台账号 qingwu0512。他说这个号「从注册那天就没换过」。",
+      "sourcePageId": "forum-neighbor",
+      "tags": [
+        "账号",
+        "周予安",
+        "邻里圈"
+      ]
+    },
+    {
+      "id": "qw-clue-forum-pass",
+      "title": "邻里圈通行口令 ZDHC",
+      "text": "公众号推文末尾压着一行小字：「邻里圈口令见评论区置顶：ZDHC（镇东护村会）」。四个大写字母。",
+      "sourcePageId": "wechat-article-homing",
+      "tags": [
+        "口令",
+        "论坛",
+        "镇东护村会"
+      ]
+    },
+    {
+      "id": "qw-clue-morse-lis",
+      "title": "摩斯 LIS",
+      "text": "听松洞内壁刻着一段摩斯：.-.. .. ... 。对照表读出来是 LIS。刻痕很新，像是这两年被谁补上的。",
+      "sourcePageId": "tourism-ting-song",
+      "tags": [
+        "摩斯",
+        "洞穴",
+        "LIS"
+      ]
+    },
+    {
+      "id": "qw-clue-morse-ten",
+      "title": "摩斯 TEN",
+      "text": "讣告末尾有一行手写小字：- . -. 。摩斯表里读作 TEN。和洞里那段不是同一个人的笔迹。",
+      "sourcePageId": "wechat-obituary",
+      "tags": [
+        "摩斯",
+        "讣告",
+        "TEN"
+      ]
+    },
+    {
+      "id": "qw-clue-listen",
+      "title": "LISTEN",
+      "text": "LIS + TEN 拼成 LISTEN。—— 这不是一个词，是一句口令：面馆后台的日志栏要填的就是它。",
+      "sourcePageId": "noodle-admin",
+      "tags": [
+        "合并",
+        "口令",
+        "LISTEN"
+      ]
+    },
+    {
+      "id": "qw-clue-noodle-account",
+      "title": "面馆后台账号",
+      "text": "青梧面馆商户页底部写着：商户后台账号 qingwu0512，请勿外传。",
+      "sourcePageId": "noodle-index",
+      "tags": [
+        "面馆",
+        "账号",
+        "后台"
+      ]
+    },
+    {
+      "id": "qw-clue-noodle-pass",
+      "title": "面馆密码 20190512",
+      "text": "听松洞口的石头上刻着一串数字：2019.05.12。旁边用粉笔补了一句「面馆开业日」。",
+      "sourcePageId": "tourism-ting-song",
+      "tags": [
+        "面馆",
+        "密码",
+        "日期"
+      ]
+    },
+    {
+      "id": "qw-clue-shen-record",
+      "title": "沈听松病历（1963）",
+      "text": "1963 年 5 岁，急性白血病，住院 41 天，出院结论一栏写着「未愈离院」，家属签字处被墨水涂掉。",
+      "sourcePageId": "clinic-record",
+      "tags": [
+        "病历",
+        "沈听松",
+        "1963"
+      ]
+    },
+    {
+      "id": "qw-clue-shen-obituary",
+      "title": "沈听松讣告",
+      "text": "讣告写：沈听松，1958 年生，青梧镇东村人，2026 年 3 月 2 日于家中辞世，享年 68。末尾压着一行摩斯。",
+      "sourcePageId": "wechat-obituary",
+      "tags": [
+        "讣告",
+        "沈听松",
+        "生年"
+      ]
+    },
+    {
+      "id": "qw-clue-lin-report",
+      "title": "林良的田野报告",
+      "text": "《归巢礼与替身名单》：每 12 年一轮，名单由平台的返乡登记筛选——无近亲、无社保连续记录、近三年未离镇。报告附了 1990、2002、2014 三份名单。",
+      "sourcePageId": "university-lin-report",
+      "tags": [
+        "林良",
+        "报告",
+        "替身名单"
+      ]
+    },
+    {
+      "id": "qw-clue-police-file",
+      "title": "警务档案 QW-SL-0031",
+      "text": "失踪档案 QW-SL-0031：2014 年 3 月，青梧镇东村 7 人同日失踪，结案意见「自行离镇」。附件里的名单与论坛帖提到的名字重合。",
+      "sourcePageId": "police-file",
+      "tags": [
+        "档案",
+        "失踪",
+        "2014"
+      ]
+    },
+    {
+      "id": "qw-clue-conspiracy",
+      "title": "全村共谋碎片",
+      "text": "面馆后台日志：「林良是大学生」「松伯在后山」「献祭活人有警务室挡着」。三条并排写在同一个时间戳下。",
+      "sourcePageId": "noodle-admin-log",
+      "tags": [
+        "后台",
+        "共谋",
+        "日志"
+      ]
+    },
+    {
+      "id": "qw-clue-rain-record",
+      "title": "2019-05-12 的雨量",
+      "text": "气象站手写记录：2019 年 5 月 12 日 23:40—23:55 降雨量 0.0 毫米，但值班表上写着「听到水声」。",
+      "sourcePageId": "meteo-history",
+      "tags": [
+        "气象",
+        "2019",
+        "记录"
+      ]
+    },
+    {
+      "id": "qw-clue-bus-last",
+      "title": "末班车乘客数",
+      "text": "交通站台账：2019-05-12 末班车实载 0 人，司机却在交接单上写「七人，后山方向」。",
+      "sourcePageId": "traffic-bus",
+      "tags": [
+        "交通",
+        "末班车",
+        "2019"
+      ]
+    },
+    {
+      "id": "qw-clue-water-cut",
+      "title": "停水通知的时间",
+      "text": "供水所通知写「5 月 12 日 23:30 至次日 05:00 停水」，可那天全镇都在洗菜。",
+      "sourcePageId": "water-notice",
+      "tags": [
+        "供水",
+        "停水",
+        "通知"
+      ]
+    },
+    {
+      "id": "qw-clue-power-meter",
+      "title": "电表倒转",
+      "text": "供电所工单：后山养殖场电表在 5 月 12 日 23:41 记录到一次反向读数，持续 11 秒。",
+      "sourcePageId": "power-meter",
+      "tags": [
+        "电力",
+        "电表",
+        "异常"
+      ]
+    },
+    {
+      "id": "qw-clue-broadcast-tape",
+      "title": "旧广播磁带",
+      "text": "村广播旧版归档：第 47 号磁带标签写着「归巢礼·勿播」，盒子里却是空的。",
+      "sourcePageId": "forum-broadcast",
+      "tags": [
+        "广播",
+        "磁带",
+        "归档"
+      ]
+    },
+    {
+      "id": "qw-clue-market-watch",
+      "title": "失物招领：一只手表",
+      "text": "二手集市置顶：捡到女士手表一只，表停在 23:47，表背刻着「安」。",
+      "sourcePageId": "forum-market",
+      "tags": [
+        "失物",
+        "手表",
+        "23:47"
+      ]
+    },
+    {
+      "id": "qw-clue-siteops-log",
+      "title": "站务操作日志",
+      "text": "站务公告附件：3 月 7 日 23:41，管理员账号把「归巢礼」公告的发布时间改成了 2019 年。",
+      "sourcePageId": "home-siteops",
+      "tags": [
+        "站务",
+        "日志",
+        "公告"
+      ]
+    },
+    {
+      "id": "qw-clue-clinic-queue",
+      "title": "叫号屏编号",
+      "text": "卫生院叫号屏停在 A-000，值班护士说这台机器「从 2019 年起就没换过号」。",
+      "sourcePageId": "clinic-queue",
+      "tags": [
+        "卫生院",
+        "叫号",
+        "2019"
+      ]
+    },
+    {
+      "id": "qw-clue-noodle-review",
+      "title": "点评里的账号",
+      "text": "面馆点评区有条 2019 年的评论：「老板说，面要等七个人到齐才下锅。」账号已注销。",
+      "sourcePageId": "noodle-review",
+      "tags": [
+        "面馆",
+        "点评",
+        "账号"
+      ]
+    },
+    {
+      "id": "qw-clue-university-donate",
+      "title": "捐档协议",
+      "text": "大学档案室协议：2019 年 6 月，一位匿名校友捐出「青梧镇返乡登记原始台账」，条件是 12 年内不得公开。",
+      "sourcePageId": "university-archive",
+      "tags": [
+        "大学",
+        "档案",
+        "捐赠"
+      ]
+    }
+  ]
+}

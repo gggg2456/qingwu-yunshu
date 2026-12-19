@@ -1,0 +1,72 @@
+{
+  "version": 3,
+  "generatedAt": "2026-12-19T12:21:49+0800",
+  "note": "以 assets/portraits 的人工命名文件为准；villager_02 暂用 villager_03 兜底。",
+  "portraits": {
+    "shen_tingsong": {
+      "file": "assets/portraits/shen_tingsong.jpg",
+      "size": 320,
+      "eyes": {
+        "left": [
+          38,
+          44
+        ],
+        "right": [
+          62,
+          44
+        ]
+      }
+    },
+    "zhou_yuan": {
+      "file": "assets/portraits/zhou_yuan.jpg",
+      "size": 320
+    },
+    "lin_liang": {
+      "file": "assets/portraits/lin_liang.jpg",
+      "size": 320
+    },
+    "cen_officer": {
+      "file": "assets/portraits/cen_officer.jpg",
+      "size": 320
+    },
+    "song_bo": {
+      "file": "assets/portraits/song_bo.jpg",
+      "size": 320
+    },
+    "villager_01": {
+      "file": "assets/portraits/villager_01.jpg",
+      "size": 320
+    },
+    "villager_03": {
+      "file": "assets/portraits/villager_03.jpg",
+      "size": 320
+    },
+    "villager_04": {
+      "file": "assets/portraits/villager_04.jpg",
+      "size": 320
+    },
+    "noodle_customer_01": {
+      "file": "assets/portraits/noodle_customer_01.jpg",
+      "size": 320
+    },
+    "noodle_customer_02": {
+      "file": "assets/portraits/noodle_customer_02.jpg",
+      "size": 320
+    },
+    "xiaowu_avatar": {
+      "file": "assets/portraits/xiaowu_avatar.jpg",
+      "kind": "icon",
+      "size": 320
+    },
+    "qingwu_publish": {
+      "file": "assets/portraits/qingwu_publish.jpg",
+      "kind": "logo",
+      "size": 320
+    },
+    "villager_02": {
+      "file": "assets/portraits/villager_03.jpg",
+      "size": 320,
+      "duplicate_of": "villager_03"
+    }
+  }
+}
