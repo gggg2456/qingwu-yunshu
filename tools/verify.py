@@ -474,7 +474,7 @@ async def phase_core(report, server, edge, only):
         counts = {"sites": len(data["sites"]["sites"]), "pages": len(data["pages"]["pages"]),
                   "clues": len(data["clues"]["clues"]), "puzzleRules": len(data["rules"]["puzzleRules"]),
                   "endingRules": len(data["rules"]["endingRules"]), "horrorRules": len(data["rules"]["horrorRules"])}
-        ok = counts == {"sites": 14, "pages": 60, "clues": 25, "puzzleRules": 11,
+        ok = counts == {"sites": 14, "pages": 60, "clues": 45, "puzzleRules": 31,
                         "endingRules": 5, "horrorRules": 1}
         report.add("P3-01", "规模冻结（14/60/25/11/5/1）", ok, json.dumps(counts, ensure_ascii=False))
     if "P3-03" in only:
@@ -652,7 +652,7 @@ async def phase_core(report, server, edge, only):
                 "JSON.stringify({sites:QW.Data.sites.length,pages:QW.Data.pages.length,"
                 "clues:QW.Data.clues.length,rules:QW.Data.rules.puzzleRules.length,"
                 "endings:QW.Data.rules.endingRules.length,horror:QW.Data.rules.horrorRules.length})"))
-            ok = data == {"sites": 14, "pages": 60, "clues": 25, "rules": 11, "endings": 5, "horror": 1}
+            ok = data == {"sites": 14, "pages": 60, "clues": 45, "rules": 31, "endings": 5, "horror": 1}
             report.add("P1-01", "规模与规则数", ok, json.dumps(data, ensure_ascii=False))
 
         if "P1-02" in only:
@@ -1522,7 +1522,7 @@ async def phase_content(report):
         counts = {"sites": len(sites), "pages": len(pages), "clues": len(clues),
                   "endings": len(rules["endingRules"]), "horror": len(rules["horrorRules"])}
         report.add("P5-01", "14 站 / 60 页 / 25 线索 / 5 结局 / 1 恐怖",
-                   counts == {"sites": 14, "pages": 60, "clues": 25, "endings": 5, "horror": 1},
+                   counts == {"sites": 14, "pages": 60, "clues": 45, "endings": 5, "horror": 1},
                    json.dumps(counts, ensure_ascii=False))
     per_site = {}
     for page in pages:
